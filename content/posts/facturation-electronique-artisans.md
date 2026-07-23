@@ -1,0 +1,41 @@
+---
+title: "Facturation électronique : ce que les artisans doivent savoir"
+category: "reglementation"
+excerpt: "La généralisation de la facture électronique avance par étapes. Où en est le calendrier pour les artisans ?"
+publishedAt: "2026-01-10"
+seoTitle: "Facturation électronique artisans : calendrier et obligations"
+seoDescription: "Calendrier de déploiement, choix d'une plateforme, sanctions : le guide de la facturation électronique pour les artisans."
+---
+
+La réforme de la facturation électronique interentreprises transforme la façon dont les
+artisans émettent et reçoivent leurs factures. Voici où en est le déploiement.
+
+## Le calendrier
+
+Toutes les entreprises doivent pouvoir **recevoir** des factures électroniques. L'obligation
+d'**émettre** au format électronique est progressive selon la taille de l'entreprise — les
+TPE et micro-entreprises artisanales sont concernées en dernier, mais mieux vaut anticiper
+plutôt que subir la bascule dans l'urgence.
+
+## Choisir une plateforme
+
+Deux options existent :
+
+- **Plateforme de dématérialisation partenaire (PDP)** : solution privée, souvent intégrée
+  à votre logiciel de devis/facturation existant.
+- **Portail public de facturation** : solution gratuite mise à disposition par
+  l'administration, plus basique.
+
+Pour un artisan qui facture déjà via un logiciel de gestion, la PDP intégrée reste la
+solution la plus simple à mettre en place.
+
+## Ce qui ne change pas
+
+Les mentions légales obligatoires sur une facture (SIRET, TVA le cas échéant, mentions
+d'assurance décennale) restent identiques. Seul le format et le canal de transmission
+évoluent.
+
+## Anticiper sans stress
+
+Testez votre logiciel de facturation dès maintenant pour vérifier qu'il propose déjà
+l'export au format électronique requis (Factur-X notamment).
