@@ -103,6 +103,18 @@ export async function getPostsByCategory(category: string): Promise<Post[]> {
   return posts.filter((p) => p.category === category)
 }
 
+/**
+ * Same-category posts, excluding the current one, newest first.
+ * Falls back to the most recent posts so an article is never a dead end.
+ */
+export async function getRelatedPosts(slug: string, category: string, limit = 3): Promise<Post[]> {
+  const posts = await getAllPosts()
+  const others = posts.filter((p) => p.slug !== slug)
+  const sameCategory = others.filter((p) => p.category === category)
+  const filler = others.filter((p) => p.category !== category)
+  return [...sameCategory, ...filler].slice(0, limit)
+}
+
 export async function getAllCategories(): Promise<string[]> {
   const posts = await getAllPosts()
   return Array.from(new Set(posts.map((p) => p.category))).filter(Boolean)
@@ -176,4 +188,33 @@ export function getArtisanBySlug(slug: string): Artisan | null {
 
 export function getArtisansByRegionMetier(region: string, metier: string): Artisan[] {
   return getAllArtisans().filter((a) => a.region === region && a.metier === metier)
+}
+
+export type RegionMetier = { region: string; metier: string; count: number }
+
+/**
+ * Every region/metier combination that has at least one artisan — the exact set
+ * of `/annuaire/[region]/[metier]` routes, so listings can be linked from the
+ * directory instead of existing only in the sitemap.
+ */
+export function getRegionMetierPairs(): RegionMetier[] {
+  const counts = new Map<string, RegionMetier>()
+  for (const a of getAllArtisans()) {
+    const key = `${a.region}|${a.metier}`
+    const existing = counts.get(key)
+    if (existing) existing.count += 1
+    else counts.set(key, { region: a.region, metier: a.metier, count: 1 })
+  }
+  return Array.from(counts.values()).sort(
+    (a, b) => a.metier.localeCompare(b.metier) || a.region.localeCompare(b.region)
+  )
+}
+
+/** Artisans sharing the metier or the region, excluding the current one. */
+export function getRelatedArtisans(artisan: Artisan, limit = 3): Artisan[] {
+  const others = getAllArtisans().filter((a) => a.slug !== artisan.slug)
+  const sameMetier = others.filter((a) => a.metier === artisan.metier)
+  const sameRegion = others.filter((a) => a.metier !== artisan.metier && a.region === artisan.region)
+  const rest = others.filter((a) => a.metier !== artisan.metier && a.region !== artisan.region)
+  return [...sameMetier, ...sameRegion, ...rest].slice(0, limit)
 }

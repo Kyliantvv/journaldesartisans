@@ -3,8 +3,8 @@ title: "5 aides financières pour artisans en 2026"
 category: "aides-etat"
 excerpt: "Tour d'horizon des principales aides accessibles aux artisans cette année."
 publishedAt: "2026-01-15"
-seoTitle: "Aides financières artisans 2026 : le guide complet"
-seoDescription: "Découvrez les 5 aides financières les plus utiles pour les artisans en 2026 : conditions, montants, démarches."
+seoTitle: "Aides financières artisans 2026 : les 5 à connaître"
+seoDescription: "Subventions, crédits d'impôt, prêts garantis : les 5 aides financières les plus utiles aux artisans en 2026, avec conditions, montants et démarches."
 relatedGuides: ["digitaliser-son-activite-artisan", "devenir-artisan-rge-guide-complet"]
 ---
 
@@ -13,7 +13,9 @@ souvent la différence pour un artisan. Voici cinq dispositifs à connaître.
 
 ## 1. MaPrimeRénov'
 
-Destinée aux artisans RGE réalisant des travaux de rénovation énergétique.
+Destinée aux artisans RGE réalisant des travaux de rénovation énergétique. Si vous n'êtes pas
+encore certifié, notre guide détaille [comment devenir artisan RGE](/guides/devenir-artisan-rge-guide-complet)
+étape par étape, et [ce qui change sur le label en 2026](/blog/rge-obligations-2026).
 
 ## 2. Aide à l'embauche d'apprentis
 
@@ -29,4 +31,6 @@ Pour les dirigeants qui suivent une formation professionnelle.
 
 ## 5. Aides régionales à la digitalisation
 
-De nombreuses régions cofinancent la création d'un site web professionnel.
+De nombreuses régions cofinancent la création d'un site web professionnel. Avant de déposer un
+dossier, lisez notre guide pour [digitaliser son activité d'artisan](/guides/digitaliser-son-activite-artisan) :
+il détaille les postes réellement utiles à financer.

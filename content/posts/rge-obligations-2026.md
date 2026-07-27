@@ -3,14 +3,16 @@ title: "Label RGE en 2026 : ce qui change pour les artisans du bâtiment"
 category: "reglementation"
 excerpt: "Contrôles renforcés, nouvelles catégories de travaux : le point sur les évolutions du label RGE."
 publishedAt: "2026-01-28"
-seoTitle: "Label RGE 2026 : nouvelles obligations pour les artisans"
-seoDescription: "Contrôles, renouvellement, nouvelles catégories : tout ce qu'un artisan du bâtiment doit savoir sur le label RGE en 2026."
+seoTitle: "Label RGE 2026 : ce qui change pour les artisans"
+seoDescription: "Contrôles renforcés, renouvellement, nouvelles catégories de travaux : toutes les obligations RGE 2026 pour les artisans du bâtiment, expliquées simplement."
 relatedGuides: ["devenir-artisan-rge-guide-complet"]
 ---
 
 Le label Reconnu Garant de l'Environnement (RGE) conditionne l'accès à la quasi-totalité
-des aides à la rénovation énergétique. Sans lui, un client ne peut pas mobiliser
-MaPrimeRénov' ou l'éco-PTZ pour vos chantiers.
+des [aides à la rénovation énergétique](/blog/5-aides-financieres-artisans-2026). Sans lui,
+un client ne peut pas mobiliser MaPrimeRénov' ou l'éco-PTZ pour vos chantiers. Si vous
+démarrez la démarche, commencez par notre guide
+[devenir artisan RGE](/guides/devenir-artisan-rge-guide-complet).
 
 ## Contrôles renforcés
 

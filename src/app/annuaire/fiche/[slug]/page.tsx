@@ -1,9 +1,12 @@
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { Globe, MapPin, Phone } from 'lucide-react'
-import { getAllArtisans, getArtisanBySlug } from '@/lib/content'
+import Link from 'next/link'
+import { ArrowRight, Globe, MapPin, Phone } from 'lucide-react'
+import { getAllArtisans, getArtisanBySlug, getRelatedArtisans } from '@/lib/content'
 import { JsonLd } from '@/components/JsonLd'
 import { Icon } from '@/components/Icon'
+import { ArtisanCard } from '@/components/ArtisanCard'
+import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { getMetierIcon } from '@/lib/metiers'
 
 export async function generateStaticParams() {
@@ -14,13 +17,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const artisan = getArtisanBySlug(slug)
   if (!artisan) return {}
-  const title = `${artisan.name} — ${artisan.metier} ${artisan.ville ?? artisan.region}`
+  const lieu = artisan.ville ?? artisan.region
+  const metier = artisan.metier.charAt(0).toUpperCase() + artisan.metier.slice(1)
+  const title = `${artisan.name} — ${metier} à ${lieu}`
+  const description =
+    artisan.description ??
+    `${artisan.name}, ${artisan.metier} à ${lieu} (${artisan.region}). Coordonnées et présentation sur l'annuaire du Journal des Artisans.`
   return {
-    title,
-    description: artisan.description,
+    title: { absolute: title },
+    description,
     alternates: { canonical: `/annuaire/fiche/${slug}` },
-    openGraph: { type: 'profile', title, description: artisan.description },
-    twitter: { card: 'summary', title, description: artisan.description },
+    openGraph: { type: 'profile', url: `/annuaire/fiche/${slug}`, title, description },
+    twitter: { card: 'summary', title, description },
   }
 }
 
@@ -28,6 +36,9 @@ export default async function ArtisanPage({ params }: { params: Promise<{ slug: 
   const { slug } = await params
   const artisan = getArtisanBySlug(slug)
   if (!artisan) notFound()
+
+  const relatedArtisans = getRelatedArtisans(artisan, 3)
+  const listingHref = `/annuaire/${encodeURIComponent(artisan.region)}/${encodeURIComponent(artisan.metier)}`
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-16 sm:px-6">
@@ -43,14 +54,23 @@ export default async function ArtisanPage({ params }: { params: Promise<{ slug: 
           url: artisan.website,
         }}
       />
-      <div className="flex items-start gap-5">
+      <Breadcrumbs
+        items={[
+          { name: 'Annuaire', href: '/annuaire' },
+          { name: `${artisan.metier} en ${artisan.region}`, href: listingHref },
+          { name: artisan.name },
+        ]}
+      />
+      <div className="mt-6 flex items-start gap-5">
         <span className="hard-shadow flex h-16 w-16 shrink-0 items-center justify-center rounded-full border-2 border-border bg-accent text-accent-foreground">
           <Icon icon={getMetierIcon(artisan.metier)} className="h-8 w-8" strokeWidth={2} />
         </span>
         <div>
           <h1 className="font-display text-3xl font-black uppercase text-foreground sm:text-4xl">{artisan.name}</h1>
-          <p className="mt-2 flex items-center gap-1.5 font-medium text-muted-foreground">
-            <span className="capitalize">{artisan.metier}</span>
+          <p className="mt-2 flex flex-wrap items-center gap-1.5 font-medium text-muted-foreground">
+            <Link href={listingHref} className="capitalize font-bold text-primary hover:underline">
+              {artisan.metier}
+            </Link>
             <span aria-hidden="true">·</span>
             <MapPin className="h-4 w-4" strokeWidth={2} />
             {artisan.ville ? `${artisan.ville}, ` : ''}
@@ -82,6 +102,39 @@ export default async function ArtisanPage({ params }: { params: Promise<{ slug: 
           </a>
         )}
       </div>
+
+      <Link
+        href={listingHref}
+        className="mt-8 inline-flex items-center gap-1.5 text-sm font-bold uppercase text-primary hover:underline"
+      >
+        Voir tous les {artisan.metier}s en {artisan.region}
+        <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
+      </Link>
+
+      {relatedArtisans.length > 0 && (
+        <section className="mt-12 border-t-2 border-border pt-8">
+          <h2 className="mb-4 font-display text-xl font-black uppercase text-foreground">
+            Autres artisans de l&apos;annuaire
+          </h2>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {relatedArtisans.map((a) => (
+              <ArtisanCard key={a.slug} artisan={a} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      <p className="mt-12 text-sm font-medium text-muted-foreground">
+        Vous êtes artisan et souhaitez figurer dans l&apos;
+        <Link href="/annuaire" className="font-bold text-primary hover:underline">
+          annuaire
+        </Link>{' '}
+        ?{' '}
+        <Link href="/contact" className="font-bold text-primary hover:underline">
+          Contactez la rédaction
+        </Link>
+        .
+      </p>
     </main>
   )
 }

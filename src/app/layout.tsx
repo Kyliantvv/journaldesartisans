@@ -5,6 +5,8 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Hammer, Mail } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
+import { CATEGORY_SLUGS, getCategoryLabel } from "@/lib/categories";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -19,28 +21,26 @@ const inter = Inter({
   weight: ["400", "500", "600", "700"],
 });
 
-const SITE_NAME = "Journal des Artisans";
-const SITE_DESCRIPTION =
-  "Conseils, actualités et digitalisation pour les artisans français.";
-
 export const metadata: Metadata = {
   title: {
-    default: SITE_NAME,
+    default: `${SITE_NAME} : conseils, aides et digitalisation`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
-  metadataBase: new URL("https://journaldesartisans.fr"),
-  alternates: { canonical: "/" },
+  metadataBase: new URL(SITE_URL),
+  // No `alternates.canonical` here on purpose: a canonical set on the root
+  // layout is inherited by every page that does not override it, which would
+  // point whole sections at the homepage. Each page declares its own.
   openGraph: {
     type: "website",
     locale: "fr_FR",
     siteName: SITE_NAME,
-    title: SITE_NAME,
+    title: `${SITE_NAME} : conseils, aides et digitalisation`,
     description: SITE_DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: SITE_NAME,
+    title: `${SITE_NAME} : conseils, aides et digitalisation`,
     description: SITE_DESCRIPTION,
   },
 };
@@ -68,7 +68,7 @@ export default function RootLayout({
             "@context": "https://schema.org",
             "@type": "Organization",
             name: SITE_NAME,
-            url: "https://journaldesartisans.fr",
+            url: SITE_URL,
             description: SITE_DESCRIPTION,
           }}
         />
@@ -117,7 +117,7 @@ export default function RootLayout({
                 </div>
                 <p className="mt-3 max-w-sm text-sm text-muted-foreground">{SITE_DESCRIPTION}</p>
               </div>
-              <div className="flex gap-10 text-sm">
+              <div className="flex flex-wrap gap-10 text-sm">
                 <div className="flex flex-col gap-2">
                   <span className="font-display font-bold uppercase tracking-wide text-foreground">Explorer</span>
                   {NAV_LINKS.map((link) => (
@@ -127,9 +127,24 @@ export default function RootLayout({
                   ))}
                 </div>
                 <div className="flex flex-col gap-2">
+                  <span className="font-display font-bold uppercase tracking-wide text-foreground">Thématiques</span>
+                  {CATEGORY_SLUGS.map((slug) => (
+                    <Link
+                      key={slug}
+                      href={`/categorie/${slug}`}
+                      className="text-muted-foreground hover:text-primary"
+                    >
+                      {getCategoryLabel(slug)}
+                    </Link>
+                  ))}
+                </div>
+                <div className="flex flex-col gap-2">
                   <span className="font-display font-bold uppercase tracking-wide text-foreground">Contact</span>
                   <Link href="/contact" className="text-muted-foreground hover:text-primary">
                     Nous écrire
+                  </Link>
+                  <Link href="/a-propos" className="text-muted-foreground hover:text-primary">
+                    Qui sommes-nous ?
                   </Link>
                 </div>
               </div>

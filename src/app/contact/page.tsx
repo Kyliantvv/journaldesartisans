@@ -1,9 +1,16 @@
+import type { Metadata } from 'next'
 import { Mail } from 'lucide-react'
+import { CONTACT_EMAIL } from '@/lib/site'
 
-export const metadata = {
-  title: 'Contact',
-  description: 'Contactez la rédaction du Journal des Artisans.',
+const TITLE = 'Contact'
+const DESCRIPTION =
+  "Une question, une suggestion d'article ou une demande d'inscription à l'annuaire ? Contactez la rédaction du Journal des Artisans."
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: '/contact' },
+  openGraph: { url: '/contact', title: `${TITLE} | Journal des Artisans`, description: DESCRIPTION },
 }
 
 export default function ContactPage() {
@@ -17,11 +24,11 @@ export default function ContactPage() {
         Une question, une suggestion d&apos;article, envie de figurer dans l&apos;annuaire ? Écrivez-nous.
       </p>
       <a
-        href="mailto:contact@journaldesartisans.fr"
+        href={`mailto:${CONTACT_EMAIL}`}
         className="hard-shadow hard-press mt-6 inline-flex items-center gap-2 border-2 border-border bg-accent px-5 py-3 text-sm font-bold uppercase text-accent-foreground"
       >
         <Mail className="h-4 w-4" strokeWidth={2.5} />
-        contact@journaldesartisans.fr
+        {CONTACT_EMAIL}
       </a>
     </main>
   )

@@ -2,11 +2,13 @@ import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { CalendarDays } from 'lucide-react'
-import { getAllPosts, getPostBySlug, getGuideBySlug } from '@/lib/content'
+import { getAllPosts, getPostBySlug, getGuideBySlug, getRelatedPosts } from '@/lib/content'
 import { JsonLd } from '@/components/JsonLd'
 import { CoverArt } from '@/components/CoverArt'
 import { GuideCard } from '@/components/GuideCard'
-import { getCategoryIcon } from '@/lib/categories'
+import { ArticleCard } from '@/components/ArticleCard'
+import { Breadcrumbs } from '@/components/Breadcrumbs'
+import { getCategoryIcon, getCategoryLabel } from '@/lib/categories'
 
 export async function generateStaticParams() {
   const posts = await getAllPosts()
@@ -20,11 +22,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const title = post.seoTitle || post.title
   const description = post.seoDescription || post.excerpt
   return {
-    title,
+    // `absolute` skips the "| Journal des Artisans" template: SEO titles are
+    // already written to fill the ~60-character SERP budget on their own.
+    title: { absolute: title },
     description,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: {
       type: 'article',
+      url: `/blog/${slug}`,
       title,
       description,
       publishedTime: post.publishedAt,
@@ -38,9 +43,12 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const post = await getPostBySlug(slug)
   if (!post) notFound()
 
-  const relatedGuides = (
-    await Promise.all((post.relatedGuides ?? []).map((s) => getGuideBySlug(s)))
-  ).filter((g) => g !== null)
+  const [relatedGuides, relatedPosts] = await Promise.all([
+    Promise.all((post.relatedGuides ?? []).map((s) => getGuideBySlug(s))).then((guides) =>
+      guides.filter((g) => g !== null)
+    ),
+    getRelatedPosts(post.slug, post.category, 3),
+  ])
 
   return (
     <main>
@@ -56,13 +64,22 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
       />
       <CoverArt seed={post.slug} Icon={getCategoryIcon(post.category)} className="h-56 w-full border-b-2 border-border sm:h-72" />
       <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
-        <div className="flex flex-wrap items-center gap-3">
+        <Breadcrumbs
+          items={[
+            { name: 'Blog', href: '/blog' },
+            ...(post.category
+              ? [{ name: getCategoryLabel(post.category), href: `/categorie/${post.category}` }]
+              : []),
+            { name: post.title },
+          ]}
+        />
+        <div className="mt-4 flex flex-wrap items-center gap-3">
           {post.category && (
             <Link
               href={`/categorie/${post.category}`}
-              className="border-2 border-border bg-accent px-3 py-1 text-xs font-bold uppercase capitalize text-accent-foreground"
+              className="border-2 border-border bg-accent px-3 py-1 text-xs font-bold uppercase text-accent-foreground"
             >
-              {post.category.replace(/-/g, ' ')}
+              {getCategoryLabel(post.category)}
             </Link>
           )}
           {post.publishedAt && (
@@ -89,6 +106,33 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             </div>
           </aside>
         )}
+
+        {relatedPosts.length > 0 && (
+          <aside className="mt-12 border-t-2 border-border pt-8">
+            <h2 className="mb-4 font-display text-xl font-black uppercase text-foreground">
+              À lire aussi
+            </h2>
+            <div className="grid gap-4 sm:grid-cols-3">
+              {relatedPosts.map((p) => (
+                <ArticleCard key={p.slug} post={p} />
+              ))}
+            </div>
+          </aside>
+        )}
+
+        <aside className="hard-shadow mt-12 border-2 border-border bg-muted p-5">
+          <p className="text-sm font-medium text-foreground">
+            Vous cherchez un professionnel ? Consultez l&apos;
+            <Link href="/annuaire" className="font-bold text-primary hover:underline">
+              annuaire des artisans
+            </Link>{' '}
+            par métier et par région, ou parcourez{' '}
+            <Link href="/guides" className="font-bold text-primary hover:underline">
+              tous nos guides
+            </Link>
+            .
+          </p>
+        </aside>
       </article>
     </main>
   )

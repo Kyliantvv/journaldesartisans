@@ -1,13 +1,31 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, BadgeCheck, BookOpen, Users } from 'lucide-react'
 import { getAllPosts, getAllGuides, getAllArtisans } from '@/lib/content'
 import { ArticleCard } from '@/components/ArticleCard'
 import { GuideCard } from '@/components/GuideCard'
 import { ArtisanCard } from '@/components/ArtisanCard'
+import { CategoryNav } from '@/components/CategoryNav'
+import { Icon } from '@/components/Icon'
+import { getMetierIcon } from '@/lib/metiers'
+import { getRegionMetierPairs } from '@/lib/content'
+import { SITE_DESCRIPTION, SITE_NAME } from '@/lib/site'
+
+export const metadata: Metadata = {
+  title: { absolute: `${SITE_NAME} : conseils, aides et digitalisation` },
+  description: SITE_DESCRIPTION,
+  alternates: { canonical: '/' },
+  openGraph: {
+    url: '/',
+    title: `${SITE_NAME} : conseils, aides et digitalisation`,
+    description: SITE_DESCRIPTION,
+  },
+}
 
 export default async function Home() {
   const [posts, guides] = await Promise.all([getAllPosts(), getAllGuides()])
   const artisans = getAllArtisans()
+  const regionMetiers = getRegionMetierPairs()
   const latestPosts = posts.slice(0, 6)
   const featuredGuides = guides.slice(0, 2)
   const featuredArtisans = artisans.slice(0, 3)
@@ -74,6 +92,15 @@ export default async function Home() {
         </div>
       </section>
 
+      <section className="border-b-2 border-border bg-card">
+        <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+          <h2 className="mb-4 font-display text-sm font-black uppercase tracking-wide text-muted-foreground">
+            Explorer par thématique
+          </h2>
+          <CategoryNav />
+        </div>
+      </section>
+
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <div className="mb-8 flex items-end justify-between">
           <h2 className="font-display text-2xl font-black uppercase text-foreground">Derniers articles</h2>
@@ -126,6 +153,25 @@ export default async function Home() {
               <ArtisanCard key={artisan.slug} artisan={artisan} />
             ))}
           </div>
+          {regionMetiers.length > 0 && (
+            <div className="mt-8">
+              <p className="mb-3 text-sm font-bold uppercase tracking-wide text-muted-foreground">
+                Recherches fréquentes
+              </p>
+              <div className="flex flex-wrap gap-3">
+                {regionMetiers.map(({ region, metier }) => (
+                  <Link
+                    key={`${region}-${metier}`}
+                    href={`/annuaire/${encodeURIComponent(region)}/${encodeURIComponent(metier)}`}
+                    className="hard-shadow-sm hard-press inline-flex items-center gap-2 border-2 border-border bg-card px-3 py-1.5 text-xs font-bold uppercase tracking-wide text-foreground"
+                  >
+                    <Icon icon={getMetierIcon(metier)} className="h-3.5 w-3.5" strokeWidth={2.5} />
+                    {metier} en {region}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
       )}
     </main>

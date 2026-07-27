@@ -1,9 +1,15 @@
+import type { Metadata } from 'next'
 import { Hammer, Newspaper, Users } from 'lucide-react'
 
-export const metadata = {
-  title: 'À propos',
-  description: "Le Journal des Artisans accompagne les artisans français : conseils, actualités et digitalisation.",
+const TITLE = 'Qui sommes-nous ? Le média des artisans français'
+const DESCRIPTION =
+  "Le Journal des Artisans est un média indépendant dédié aux artisans français : conseils pratiques, actualités du secteur et visibilité locale."
+
+export const metadata: Metadata = {
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: { canonical: '/a-propos' },
+  openGraph: { url: '/a-propos', title: TITLE, description: DESCRIPTION },
 }
 
 const VALUES = [
