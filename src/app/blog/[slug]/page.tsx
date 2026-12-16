@@ -122,11 +122,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
 
         <aside className="hard-shadow mt-12 border-2 border-border bg-muted p-5">
           <p className="text-sm font-medium text-foreground">
-            Vous cherchez un professionnel ? Consultez l&apos;
-            <Link href="/annuaire" className="font-bold text-primary hover:underline">
-              annuaire des artisans
-            </Link>{' '}
-            par métier et par région, ou parcourez{' '}
+            Tu veux aller plus loin ? Parcours{' '}
             <Link href="/guides" className="font-bold text-primary hover:underline">
               tous nos guides
             </Link>

@@ -50,8 +50,8 @@ export default async function Home() {
             </h1>
             <p className="mt-6 max-w-xl text-lg font-medium text-foreground/80">
               Le Journal des Artisans accompagne menuisiers, plombiers, maçons, électriciens et
-              peintres avec des articles pratiques, des guides complets et un annuaire pour
-              gagner en visibilité.
+              peintres avec des articles pratiques, et des guides complets pour
+              gagner du temps et développer ton activité.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
@@ -61,12 +61,14 @@ export default async function Home() {
                 Lire les articles
                 <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
               </Link>
-              <Link
-                href="/annuaire"
-                className="hard-shadow hard-press inline-flex items-center gap-2 border-2 border-border bg-card px-6 py-3 text-sm font-bold uppercase text-foreground"
-              >
-                Voir l&apos;annuaire
-              </Link>
+              {artisans.length > 0 && (
+                <Link
+                  href="/annuaire"
+                  className="hard-shadow hard-press inline-flex items-center gap-2 border-2 border-border bg-card px-6 py-3 text-sm font-bold uppercase text-foreground"
+                >
+                  Voir l&apos;annuaire
+                </Link>
+              )}
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4">
@@ -79,6 +81,7 @@ export default async function Home() {
                 <p className="text-sm font-medium text-muted-foreground">contenus publiés</p>
               </div>
             </div>
+{artisans.length > 0 && (
             <div className="hard-shadow col-span-2 flex items-center gap-4 border-2 border-border bg-card p-5">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-border bg-primary text-primary-foreground">
                 <Users className="h-5 w-5" strokeWidth={2.5} />
@@ -88,6 +91,7 @@ export default async function Home() {
                 <p className="text-sm font-medium text-muted-foreground">artisans référencés</p>
               </div>
             </div>
+            )}
           </div>
         </div>
       </section>
