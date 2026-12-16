@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getAllPosts, getAllGuides, getAllArtisans, getAllCategories } from '@/lib/content'
 import { SITE_URL as baseUrl } from '@/lib/site'
-import { getAllPartners } from '@/lib/partners'
+import { getRealPartners } from '@/lib/partners'
 
 function lastModified(updatedAt?: string, publishedAt?: string) {
   const value = updatedAt ?? publishedAt
@@ -16,7 +16,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ])
   const artisans = getAllArtisans()
   // The Partenaires section stays out of the sitemap until a first real partner exists.
-  const partners = getAllPartners()
+  const partners = getRealPartners()
   const latest = posts[0] ? lastModified(posts[0].updatedAt, posts[0].publishedAt) : undefined
 
   const regionMetiers = Array.from(new Set(artisans.map((a) => `${a.region}|${a.metier}`))).map((key) => {

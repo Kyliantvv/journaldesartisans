@@ -93,6 +93,11 @@ export default function RootLayout({
                   {link.label}
                 </Link>
               ))}
+              {showPartners && (
+                <Link href="/partenaires" className="transition-colors hover:text-white">
+                  Partenaires
+                </Link>
+              )}
             </div>
             <Link
               href="/contact"

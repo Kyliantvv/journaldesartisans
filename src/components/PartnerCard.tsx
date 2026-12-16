@@ -1,16 +1,16 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
-import { SponsoredLabel } from '@/components/SponsoredLabel'
+import { DemoLabel, SponsoredLabel } from '@/components/SponsoredLabel'
 import { getSectorLabel, SPONSORED_REL, type PartnerSummary } from '@/lib/partners'
 
 function Initials({ name }: { name: string }) {
   const letters = name
     .split(/\s+/)
-    .filter(Boolean)
+    .filter((w) => /^\p{L}/u.test(w) && w.length > 2)
     .slice(0, 2)
     .map((w) => w[0]!.toUpperCase())
-    .join('')
+    .join('') || name.slice(0, 1).toUpperCase()
   return (
     <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-primary font-display text-xl font-bold text-primary-foreground">
       {letters}
@@ -36,7 +36,10 @@ export function PartnerCard({ partner }: { partner: PartnerSummary }) {
     <article className="flex h-full flex-col rounded-xl border border-border bg-card p-5 shadow-sm transition-shadow hover:shadow-md">
       <div className="flex items-start justify-between gap-3">
         <PartnerLogo partner={partner} />
-        <SponsoredLabel />
+        <div className="flex flex-col items-end gap-1.5">
+          <SponsoredLabel />
+          {partner.demo && <DemoLabel />}
+        </div>
       </div>
       <p className="mt-4 text-xs font-bold uppercase tracking-wide text-muted-foreground">
         {getSectorLabel(partner.sector)}

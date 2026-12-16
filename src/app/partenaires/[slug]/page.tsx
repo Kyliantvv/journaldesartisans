@@ -5,7 +5,7 @@ import { ArrowUpRight } from 'lucide-react'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { PartnerCard, PartnerLogo } from '@/components/PartnerCard'
 import { PartnerCta } from '@/components/PartnerCta'
-import { SponsoredLabel } from '@/components/SponsoredLabel'
+import { DemoLabel, SponsoredLabel } from '@/components/SponsoredLabel'
 import { getAllPartners, getPartnerBySlug, getSectorLabel, SPONSORED_REL } from '@/lib/partners'
 import { PROSE_CLASSES } from '@/lib/prose'
 
@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description,
     alternates: { canonical: `/partenaires/${slug}` },
     openGraph: { url: `/partenaires/${slug}`, title, description },
+    ...(partner.demo && { robots: { index: false, follow: false } }),
   }
 }
 
@@ -55,6 +56,7 @@ export default async function PartnerPage({ params }: { params: Promise<{ slug: 
           <PartnerLogo partner={partner} size={72} />
           <div>
             <SponsoredLabel />
+            {partner.demo && <DemoLabel className="ml-2" />}
             <p className="mt-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">
               {getSectorLabel(partner.sector)}
             </p>
