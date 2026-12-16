@@ -5,6 +5,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { JsonLd } from "@/components/JsonLd";
 import { CATEGORY_SLUGS, getCategoryColor, getCategoryLabel } from "@/lib/categories";
+import { hasPartners } from "@/lib/partners";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -66,6 +67,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // The Partenaires section shows up in the footer only once a real partner exists.
+  const showPartners = hasPartners();
   return (
     <html lang="fr" className={`${serif.variable} ${manrope.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-background text-foreground">
@@ -160,6 +163,11 @@ export default function RootLayout({
                   <Link href="/feed.xml" className="hover:text-white">
                     Flux RSS
                   </Link>
+                  {showPartners && (
+                    <Link href="/partenaires" className="hover:text-white">
+                      Partenaires
+                    </Link>
+                  )}
                 </div>
                 <div className="flex flex-col gap-2">
                   <span className="font-bold text-white">Informations</span>

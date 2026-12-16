@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getAllPosts, getAllGuides, getAllArtisans, getAllCategories } from '@/lib/content'
 import { SITE_URL as baseUrl } from '@/lib/site'
+import { getAllPartners } from '@/lib/partners'
 
 function lastModified(updatedAt?: string, publishedAt?: string) {
   const value = updatedAt ?? publishedAt
@@ -14,6 +15,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getAllCategories(),
   ])
   const artisans = getAllArtisans()
+  // The Partenaires section stays out of the sitemap until a first real partner exists.
+  const partners = getAllPartners()
   const latest = posts[0] ? lastModified(posts[0].updatedAt, posts[0].publishedAt) : undefined
 
   const regionMetiers = Array.from(new Set(artisans.map((a) => `${a.region}|${a.metier}`))).map((key) => {
@@ -56,5 +59,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.4,
     })),
     ...artisans.map((a) => ({ url: `${baseUrl}/annuaire/fiche/${a.slug}`, changeFrequency: 'monthly' as const, priority: 0.5 })),
+    ...(partners.length > 0
+      ? [
+          { url: `${baseUrl}/partenaires`, changeFrequency: 'monthly' as const, priority: 0.3 },
+          { url: `${baseUrl}/partenaires/comment-ca-marche`, changeFrequency: 'yearly' as const, priority: 0.1 },
+          ...partners.map((p) => ({
+            url: `${baseUrl}/partenaires/${p.slug}`,
+            changeFrequency: 'monthly' as const,
+            priority: 0.3,
+          })),
+        ]
+      : []),
   ]
 }
