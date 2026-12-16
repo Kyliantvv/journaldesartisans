@@ -27,6 +27,9 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   metadataBase: new URL(SITE_URL),
+  alternates: {
+    types: { "application/rss+xml": [{ url: "/feed.xml", title: `${SITE_NAME} : derniers articles` }] },
+  },
   // No `alternates.canonical` here on purpose: a canonical set on the root
   // layout is inherited by every page that does not override it, which would
   // point whole sections at the homepage. Each page declares its own.
@@ -114,12 +117,15 @@ export default function RootLayout({
                 </Link>
               );
             })}
-            <Link
-              href="/blog"
-              className="shrink-0 border-b-[3px] border-transparent px-4 py-3.5 text-sm font-bold text-muted-foreground md:hidden"
-            >
-              Tous les articles
-            </Link>
+            {NAV_LINKS.slice(0, 2).map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="shrink-0 border-b-[3px] border-transparent px-4 py-3.5 text-sm font-bold text-muted-foreground md:hidden"
+              >
+                {link.label}
+              </Link>
+            ))}
           </nav>
         </div>
 
@@ -150,6 +156,18 @@ export default function RootLayout({
                   ))}
                   <Link href="/contact" className="hover:text-white">
                     Contact
+                  </Link>
+                  <Link href="/feed.xml" className="hover:text-white">
+                    Flux RSS
+                  </Link>
+                </div>
+                <div className="flex flex-col gap-2">
+                  <span className="font-bold text-white">Informations</span>
+                  <Link href="/mentions-legales" className="hover:text-white">
+                    Mentions légales
+                  </Link>
+                  <Link href="/confidentialite" className="hover:text-white">
+                    Confidentialité
                   </Link>
                 </div>
               </div>
