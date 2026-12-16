@@ -22,13 +22,13 @@ export default async function BlogPage() {
   const [posts, guides] = await Promise.all([getAllPosts(), getAllGuides()])
 
   return (
-    <main className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-      <Breadcrumbs items={[{ name: 'Blog' }]} />
+    <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <Breadcrumbs items={[{ name: 'Articles' }]} />
       <div className="mb-8 mt-4">
-        <h1 className="font-display text-3xl font-black uppercase text-foreground sm:text-4xl">Blog</h1>
-        <p className="mt-2 max-w-2xl font-medium text-muted-foreground">
+        <h1 className="font-display text-3xl font-bold text-foreground sm:text-4xl">Tous les articles</h1>
+        <p className="mt-2 max-w-2xl text-muted-foreground">
           Conseils pratiques et actualités pour les artisans français. Pour aller plus loin, nos{' '}
-          <Link href="/guides" className="font-bold text-primary hover:underline">
+          <Link href="/guides" className="font-bold text-link hover:underline">
             guides complets
           </Link>{' '}
           détaillent chaque sujet étape par étape.
@@ -40,7 +40,7 @@ export default async function BlogPage() {
       {posts.length === 0 ? (
         <p className="text-muted-foreground">Aucun article publié pour le moment.</p>
       ) : (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-x-7 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
           {posts.map((post) => (
             <ArticleCard key={post.slug} post={post} />
           ))}
@@ -48,15 +48,15 @@ export default async function BlogPage() {
       )}
 
       {guides.length > 0 && (
-        <section className="mt-16 border-t-2 border-border pt-10">
+        <section className="mt-16 border-t border-border pt-10">
           <div className="mb-6 flex items-end justify-between">
-            <h2 className="font-display text-2xl font-black uppercase text-foreground">Nos guides complets</h2>
-            <Link href="/guides" className="flex items-center gap-1 text-sm font-bold uppercase text-primary hover:underline">
+            <h2 className="font-display text-2xl font-bold text-foreground">Nos guides complets</h2>
+            <Link href="/guides" className="flex items-center gap-1 text-sm font-bold text-link hover:underline">
               Tout voir
               <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
             </Link>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {guides.slice(0, 2).map((guide) => (
               <GuideCard key={guide.slug} guide={guide} />
             ))}

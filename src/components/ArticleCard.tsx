@@ -1,29 +1,41 @@
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
 import { CoverArt } from './CoverArt'
-import { getCategoryIcon } from '@/lib/categories'
+import { CategoryLabel } from './CategoryLabel'
+import { getCategoryColor, getCategoryIcon } from '@/lib/categories'
+import { formatDate, readingTime } from '@/lib/format'
 import type { Post } from '@/lib/content'
 
-export function ArticleCard({ post }: { post: Pick<Post, 'slug' | 'title' | 'excerpt' | 'category'> }) {
+type CardPost = Pick<Post, 'slug' | 'title' | 'excerpt' | 'category' | 'publishedAt' | 'html'>
+
+export function ArticleCard({ post, showLabel = true }: { post: CardPost; showLabel?: boolean }) {
   return (
-    <Link
-      href={`/blog/${post.slug}`}
-      className="hard-shadow hard-press group flex flex-col border-2 border-border bg-card"
-    >
-      <CoverArt seed={post.slug} Icon={getCategoryIcon(post.category)} className="h-40 w-full" />
-      <div className="flex flex-1 flex-col gap-2 p-5">
-        {post.category && (
-          <span className="w-fit border-2 border-border bg-accent px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide text-accent-foreground">
-            {post.category.replace(/-/g, ' ')}
-          </span>
-        )}
-        <h3 className="font-display text-lg font-bold leading-snug text-foreground">{post.title}</h3>
-        {post.excerpt && <p className="text-sm text-muted-foreground line-clamp-2">{post.excerpt}</p>}
-        <span className="mt-auto flex items-center gap-1 text-sm font-bold uppercase text-primary">
-          Lire l&apos;article
-          <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" strokeWidth={2.5} />
-        </span>
+    <Link href={`/blog/${post.slug}`} className="group flex flex-col">
+      <CoverArt
+        Icon={getCategoryIcon(post.category)}
+        color={getCategoryColor(post.category)}
+        className="h-40 w-full rounded-lg"
+      />
+      <div className="mt-3 flex flex-1 flex-col gap-2">
+        {showLabel && post.category && <CategoryLabel slug={post.category} />}
+        <h3 className="font-display text-lg font-semibold leading-snug text-foreground group-hover:text-link">
+          {post.title}
+        </h3>
+        <p className="text-sm text-muted-foreground">
+          {[formatDate(post.publishedAt), `${readingTime(post.html)} min de lecture`].filter(Boolean).join(' · ')}
+        </p>
       </div>
+    </Link>
+  )
+}
+
+/** Compact headline row, used under the first card of a rubrique column. */
+export function ArticleRow({ post }: { post: CardPost }) {
+  return (
+    <Link href={`/blog/${post.slug}`} className="group block border-t border-border py-4">
+      <h3 className="font-display text-base font-semibold leading-snug text-foreground group-hover:text-link">
+        {post.title}
+      </h3>
+      <p className="mt-1 text-sm text-muted-foreground">{readingTime(post.html)} min de lecture</p>
     </Link>
   )
 }

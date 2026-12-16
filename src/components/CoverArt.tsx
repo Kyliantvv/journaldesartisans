@@ -1,34 +1,27 @@
-import { getCoverBlock } from '@/lib/metiers'
 import type { LucideIcon } from 'lucide-react'
-import { Hammer } from 'lucide-react'
+import { Newspaper } from 'lucide-react'
 
+/**
+ * Placeholder visual until articles get real photos: a soft tile in the
+ * rubrique colour with its icon.
+ */
 export function CoverArt({
-  seed,
-  Icon = Hammer,
+  Icon = Newspaper,
+  color = { soft: '#e2e8f0', text: '#0f2744' },
   className = '',
 }: {
-  seed: string
   Icon?: LucideIcon
+  color?: { soft: string; text: string }
   className?: string
 }) {
-  const { bg, fg } = getCoverBlock(seed)
-
   return (
     <div
       className={`relative flex shrink-0 items-center justify-center overflow-hidden ${className}`}
-      style={{ background: bg }}
+      style={{ background: `linear-gradient(135deg, ${color.soft}, #ffffff)` }}
       aria-hidden="true"
     >
-      <div
-        className="absolute -right-6 -top-6 h-20 w-20 rounded-full border-2 border-border"
-        style={{ background: fg === '#141414' ? '#ffffff' : '#f0c020' }}
-      />
-      <div
-        className="relative flex h-14 w-14 items-center justify-center rounded-full border-2 border-border"
-        style={{ background: fg === '#141414' ? '#141414' : '#ffffff', color: fg === '#141414' ? '#ffffff' : bg }}
-      >
-        <Icon className="h-6 w-6" strokeWidth={2} />
-      </div>
+      <div className="absolute -right-8 -top-8 h-28 w-28 rounded-full opacity-40" style={{ background: color.soft }} />
+      <Icon className="relative h-10 w-10" style={{ color: color.text }} strokeWidth={1.5} />
     </div>
   )
 }

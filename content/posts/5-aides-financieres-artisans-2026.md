@@ -1,6 +1,6 @@
 ---
 title: "5 aides financières pour artisans en 2026"
-category: "aides-etat"
+category: "aides-financement"
 excerpt: "Tour d'horizon des principales aides accessibles aux artisans cette année."
 publishedAt: "2026-01-15"
 seoTitle: "Aides financières artisans 2026 : les 5 à connaître"

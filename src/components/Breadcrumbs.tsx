@@ -31,12 +31,12 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
         }}
       />
       <nav aria-label="Fil d'Ariane">
-        <ol className="flex flex-wrap items-center gap-1 text-xs font-bold uppercase tracking-wide text-muted-foreground">
+        <ol className="flex flex-wrap items-center gap-1 text-sm text-muted-foreground">
           {trail.map((crumb, index) => (
             <li key={crumb.name} className="flex items-center gap-1">
               {index > 0 && <ChevronRight className="h-3.5 w-3.5 shrink-0" strokeWidth={2.5} aria-hidden="true" />}
               {crumb.href ? (
-                <Link href={crumb.href} className="hover:text-primary">
+                <Link href={crumb.href} className="hover:text-link">
                   {crumb.name}
                 </Link>
               ) : (

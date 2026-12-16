@@ -20,14 +20,14 @@ export default async function GuidesPage() {
   const guides = await getAllGuides()
 
   return (
-    <main className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+    <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
       <Breadcrumbs items={[{ name: 'Guides' }]} />
       <div className="mb-10 mt-4">
-        <h1 className="font-display text-3xl font-black uppercase text-foreground sm:text-4xl">Guides</h1>
-        <p className="mt-2 max-w-2xl font-medium text-muted-foreground">
+        <h1 className="font-display text-3xl font-bold text-foreground sm:text-4xl">Guides</h1>
+        <p className="mt-2 max-w-2xl text-muted-foreground">
           Des guides complets pour approfondir un sujet en profondeur. Pour l&apos;actualité au fil
           de l&apos;eau, direction le{' '}
-          <Link href="/blog" className="font-bold text-primary hover:underline">
+          <Link href="/blog" className="font-bold text-link hover:underline">
             blog
           </Link>
           .
@@ -43,8 +43,8 @@ export default async function GuidesPage() {
         </div>
       )}
 
-      <section className="mt-16 border-t-2 border-border pt-10">
-        <h2 className="mb-6 font-display text-2xl font-black uppercase text-foreground">
+      <section className="mt-16 border-t border-border pt-10">
+        <h2 className="mb-6 font-display text-2xl font-bold text-foreground">
           Explorer par thématique
         </h2>
         <CategoryNav />

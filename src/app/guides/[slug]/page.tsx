@@ -1,10 +1,8 @@
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { BookOpen } from 'lucide-react'
 import { getAllGuides, getGuideBySlug, getPostBySlug } from '@/lib/content'
 import { JsonLd } from '@/components/JsonLd'
-import { CoverArt } from '@/components/CoverArt'
 import { ArticleCard } from '@/components/ArticleCard'
 import { GuideCard } from '@/components/GuideCard'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
@@ -55,22 +53,21 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           author: { '@type': 'Organization', name: 'Journal des Artisans' },
         }}
       />
-      <CoverArt seed={guide.slug} Icon={BookOpen} className="h-56 w-full border-b-2 border-border sm:h-72" />
-      <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+      <article className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
         <Breadcrumbs items={[{ name: 'Guides', href: '/guides' }, { name: guide.title }]} />
-        <span className="mt-4 inline-block border-2 border-border bg-secondary px-3 py-1 text-xs font-bold uppercase text-secondary-foreground">
+        <span className="mt-6 inline-block rounded-md bg-primary px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-primary-foreground">
           Guide complet
         </span>
-        <h1 className="mt-4 font-display text-3xl font-black uppercase leading-tight text-foreground sm:text-4xl">
+        <h1 className="mt-4 font-display text-3xl font-bold leading-tight text-foreground sm:text-[2.6rem]">
           {guide.title}
         </h1>
         <div
-          className="prose prose-neutral dark:prose-invert mt-8 max-w-none prose-headings:font-display prose-headings:uppercase prose-a:text-primary prose-a:font-bold"
+          className="prose prose-slate mt-8 max-w-none prose-headings:font-display prose-headings:font-bold prose-h2:mt-10 prose-a:text-link prose-a:font-semibold prose-table:text-sm prose-th:bg-muted prose-th:px-3 prose-td:px-3 prose-p:leading-relaxed"
           dangerouslySetInnerHTML={{ __html: guide.html }}
         />
         {relatedPosts.length > 0 && (
-          <aside className="mt-12 border-t-2 border-border pt-8">
-            <h2 className="mb-4 font-display text-xl font-black uppercase text-foreground">Articles liés</h2>
+          <aside className="mt-12 border-t border-border pt-8">
+            <h2 className="mb-4 font-display text-2xl font-bold text-foreground">Articles liés</h2>
             <div className="grid gap-6 sm:grid-cols-2">
               {relatedPosts.map((p) => (
                 <ArticleCard key={p.slug} post={p} />
@@ -80,8 +77,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         )}
 
         {otherGuides.length > 0 && (
-          <aside className="mt-12 border-t-2 border-border pt-8">
-            <h2 className="mb-4 font-display text-xl font-black uppercase text-foreground">
+          <aside className="mt-12 border-t border-border pt-8">
+            <h2 className="mb-4 font-display text-2xl font-bold text-foreground">
               Autres guides
             </h2>
             <div className="grid gap-4">
@@ -92,13 +89,13 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           </aside>
         )}
 
-        <p className="mt-12 text-sm font-medium text-muted-foreground">
+        <p className="mt-12 text-sm text-muted-foreground">
           Retour à{' '}
-          <Link href="/guides" className="font-bold text-primary hover:underline">
+          <Link href="/guides" className="font-bold text-link hover:underline">
             tous les guides
           </Link>{' '}
           ou aux{' '}
-          <Link href="/blog" className="font-bold text-primary hover:underline">
+          <Link href="/blog" className="font-bold text-link hover:underline">
             derniers articles du blog
           </Link>
           .

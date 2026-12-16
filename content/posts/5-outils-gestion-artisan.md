@@ -1,6 +1,6 @@
 ---
 title: "5 outils numériques qui font gagner du temps aux artisans"
-category: "digitalisation"
+category: "gestion"
 excerpt: "Devis, planning, comptabilité : ces outils simples permettent de reprendre la main sur la gestion quotidienne."
 publishedAt: "2025-12-18"
 seoTitle: "5 outils de gestion pour artisans : devis, planning, compta"
