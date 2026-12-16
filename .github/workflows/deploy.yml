@@ -2,9 +2,12 @@ name: Deploy Vercel
 on:
   push:
     branches: [main]
+  # Lets anyone with write access redeploy from the Actions tab.
+  workflow_dispatch:
 jobs:
   deploy:
-    if: github.actor != 'kyliantvv'
+    # Kylian's own pushes already deploy through the Vercel Git integration.
+    if: github.event_name == 'workflow_dispatch' || github.actor != 'kyliantvv'
     runs-on: ubuntu-latest
     steps:
       - run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}"
