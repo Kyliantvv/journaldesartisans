@@ -28,14 +28,14 @@ export default function AnnuairePage() {
   const pairs = getRegionMetierPairs()
 
   return (
-    <main className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+    <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
       <Breadcrumbs items={[{ name: 'Annuaire' }]} />
       <div className="mb-10 mt-4">
-        <h1 className="font-display text-3xl font-black uppercase text-foreground sm:text-4xl">Annuaire des artisans</h1>
-        <p className="mt-2 max-w-2xl font-medium text-muted-foreground">
+        <h1 className="font-display text-3xl font-bold text-foreground sm:text-4xl">Annuaire des artisans</h1>
+        <p className="mt-2 max-w-2xl text-muted-foreground">
           Trouvez un artisan de confiance près de chez vous. Vous êtes artisan et souhaitez y
           figurer ?{' '}
-          <Link href="/contact" className="font-bold text-primary hover:underline">
+          <Link href="/contact" className="font-bold text-link hover:underline">
             Écrivez-nous
           </Link>
           .
@@ -44,7 +44,7 @@ export default function AnnuairePage() {
 
       {pairs.length > 0 && (
         <section className="mb-12">
-          <h2 className="mb-4 font-display text-xl font-black uppercase text-foreground">
+          <h2 className="mb-4 font-display text-xl font-bold text-foreground">
             Rechercher par métier et région
           </h2>
           <div className="flex flex-wrap gap-3">
@@ -63,13 +63,13 @@ export default function AnnuairePage() {
         </section>
       )}
 
-      <h2 className="mb-4 font-display text-xl font-black uppercase text-foreground">
+      <h2 className="mb-4 font-display text-xl font-bold text-foreground">
         Tous les artisans référencés
       </h2>
       {artisans.length === 0 ? (
         <p className="text-muted-foreground">
           L&apos;annuaire ouvre bientôt. Tu es artisan et tu veux y figurer ?{' '}
-          <Link href="/contact" className="font-bold text-primary hover:underline">
+          <Link href="/contact" className="font-bold text-link hover:underline">
             Écris-nous
           </Link>
           .
@@ -82,14 +82,14 @@ export default function AnnuairePage() {
         </div>
       )}
 
-      <p className="mt-12 flex items-center gap-2 text-sm font-medium text-muted-foreground">
+      <p className="mt-12 flex items-center gap-2 text-sm text-muted-foreground">
         <MapPin className="h-4 w-4 shrink-0" strokeWidth={2} />
         Besoin de conseils pour développer votre activité ? Consultez nos{' '}
-        <Link href="/guides" className="font-bold text-primary hover:underline">
+        <Link href="/guides" className="font-bold text-link hover:underline">
           guides
         </Link>{' '}
         et le{' '}
-        <Link href="/blog" className="font-bold text-primary hover:underline">
+        <Link href="/blog" className="font-bold text-link hover:underline">
           blog
         </Link>
         .

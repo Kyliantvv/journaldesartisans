@@ -7,6 +7,6 @@ export const SITE_URL = 'https://www.lejournaldesartisans.fr'
 export const SITE_NAME = 'Journal des Artisans'
 
 export const SITE_DESCRIPTION =
-  "Le média des artisans français : actualités, aides financières, réglementation et conseils pour digitaliser et développer votre activité."
+  "Le journal des artisans du bâtiment : aides, réglementation, gestion et visibilité, expliquées simplement et vérifiées sur les sources officielles."
 
 export const CONTACT_EMAIL = 'contact@lejournaldesartisans.fr'

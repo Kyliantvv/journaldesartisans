@@ -1,27 +1,25 @@
 import Link from 'next/link'
-import { Icon } from '@/components/Icon'
-import { CATEGORY_SLUGS, getCategoryIcon, getCategoryLabel } from '@/lib/categories'
+import { CATEGORY_SLUGS, getCategoryColor, getCategoryLabel } from '@/lib/categories'
 
-/**
- * Sibling links across every editorial category. Rendered on /blog and on each
- * category page so the four hubs are reachable in one click from anywhere in
- * the editorial section.
- */
+/** Coloured rubrique pills, used on /blog and on each rubrique page. */
 export function CategoryNav({ activeSlug }: { activeSlug?: string }) {
   return (
-    <nav aria-label="Catégories" className="flex flex-wrap gap-3">
+    <nav aria-label="Rubriques" className="flex flex-wrap gap-2">
       {CATEGORY_SLUGS.map((slug) => {
         const isActive = slug === activeSlug
+        const color = getCategoryColor(slug)
         return (
           <Link
             key={slug}
             href={`/categorie/${slug}`}
             aria-current={isActive ? 'page' : undefined}
-            className={`hard-shadow-sm hard-press inline-flex items-center gap-2 border-2 border-border px-3 py-1.5 text-xs font-bold uppercase tracking-wide ${
-              isActive ? 'bg-primary text-primary-foreground' : 'bg-card text-foreground'
-            }`}
+            className="rounded-md px-3.5 py-2 text-sm font-bold transition-opacity hover:opacity-80"
+            style={
+              isActive
+                ? { background: color.solid, color: '#ffffff' }
+                : { background: color.soft, color: color.text }
+            }
           >
-            <Icon icon={getCategoryIcon(slug)} className="h-3.5 w-3.5" strokeWidth={2.5} />
             {getCategoryLabel(slug)}
           </Link>
         )

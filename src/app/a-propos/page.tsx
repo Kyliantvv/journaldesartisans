@@ -1,9 +1,11 @@
 import type { Metadata } from 'next'
-import { Hammer, Newspaper, Users } from 'lucide-react'
+import Link from 'next/link'
+import { BadgeCheck, CalendarClock, Users } from 'lucide-react'
+import { Breadcrumbs } from '@/components/Breadcrumbs'
 
-const TITLE = 'Qui sommes-nous ? Le média des artisans français'
+const TITLE = 'Qui sommes-nous ? Le Journal des Artisans, édité par Legend Web'
 const DESCRIPTION =
-  "Le Journal des Artisans est un média indépendant dédié aux artisans français : conseils pratiques, actualités du secteur et visibilité locale."
+  "Le Journal des Artisans est un média gratuit pour les artisans du bâtiment, édité par Legend Web : aides, réglementation, gestion et visibilité, vérifiées sur les sources officielles."
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -12,48 +14,64 @@ export const metadata: Metadata = {
   openGraph: { url: '/a-propos', title: TITLE, description: DESCRIPTION },
 }
 
-const VALUES = [
+const PRINCIPES = [
   {
-    icon: Newspaper,
-    title: 'Contenu utile',
-    text: "Des articles et guides pratiques, sans jargon, écrits pour des artisans, pas pour des marketeurs.",
+    icon: BadgeCheck,
+    title: 'Des infos vérifiées',
+    text: "Chaque chiffre, date ou montant est vérifié sur une source officielle (service-public.fr, impots.gouv.fr, URSSAF, Bpifrance…), citée en bas d'article.",
+  },
+  {
+    icon: CalendarClock,
+    title: 'Des articles datés et mis à jour',
+    text: "Les aides et les règles changent souvent. Chaque article affiche sa date et on le met à jour quand la règle évolue.",
   },
   {
     icon: Users,
-    title: 'Communauté locale',
-    text: "Un annuaire pour aider les artisans à gagner en visibilité auprès de leurs clients.",
-  },
-  {
-    icon: Hammer,
-    title: 'Tous les métiers',
-    text: "Menuiserie, plomberie, maçonnerie, électricité, peinture — chaque métier a sa place ici.",
+    title: 'Écrit pour les artisans',
+    text: 'Pas de jargon : des réponses courtes, des exemples par métier et des étapes concrètes, pour les artisans seuls ou en petite équipe.',
   },
 ]
 
 export default function AProposPage() {
   return (
-    <main className="mx-auto max-w-3xl px-4 py-16 sm:px-6">
-      <span className="hard-shadow flex h-14 w-14 items-center justify-center rounded-full border-2 border-border bg-primary text-primary-foreground">
-        <Hammer className="h-6 w-6" strokeWidth={2.5} />
-      </span>
-      <h1 className="mt-6 font-display text-3xl font-black uppercase text-foreground sm:text-4xl">À propos</h1>
-      <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-        Le Journal des Artisans est un média dédié aux artisans français : conseils pratiques,
-        actualités du secteur, aides et digitalisation. Notre mission est d&apos;aider les artisans
-        à développer leur activité, y compris leur présence en ligne.
+    <main className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
+      <Breadcrumbs items={[{ name: 'À propos' }]} />
+      <h1 className="mt-6 font-display text-3xl font-bold text-foreground sm:text-4xl">Qui sommes-nous ?</h1>
+      <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
+        Le Journal des Artisans est un média gratuit pour les artisans du bâtiment : plombiers, électriciens,
+        maçons, menuisiers, peintres… On y explique les aides, les obligations, la gestion de l&apos;entreprise et
+        les moyens de trouver des clients, simplement et sans jargon.
       </p>
 
-      <div className="mt-12 grid gap-6 sm:grid-cols-3">
-        {VALUES.map(({ icon: Icon, title, text }) => (
-          <div key={title} className="hard-shadow border-2 border-border bg-card p-5">
-            <span className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-border bg-accent text-accent-foreground">
-              <Icon className="h-4 w-4" strokeWidth={2.5} />
-            </span>
-            <p className="mt-3 font-display font-bold uppercase text-foreground">{title}</p>
-            <p className="mt-1 text-sm text-muted-foreground">{text}</p>
+      <div className="mt-10 grid gap-5 sm:grid-cols-3">
+        {PRINCIPES.map(({ icon: Icon, title, text }) => (
+          <div key={title} className="rounded-lg border border-border p-5">
+            <Icon className="h-6 w-6 text-link" strokeWidth={2} />
+            <p className="mt-3 font-bold text-foreground">{title}</p>
+            <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{text}</p>
           </div>
         ))}
       </div>
+
+      <h2 className="mt-12 font-display text-2xl font-bold text-foreground">Qui édite le journal ?</h2>
+      <p className="mt-3 leading-relaxed text-foreground/85">
+        Le Journal des Artisans est édité par{' '}
+        <a href="https://legendweb.fr" className="font-bold text-link hover:underline">
+          Legend Web
+        </a>
+        , une entreprise qui aide les professionnels à être trouvés sur Google et dans les réponses des
+        intelligences artificielles. Quand un article parle de visibilité en ligne, il peut citer Legend Web parmi
+        d&apos;autres solutions : on le fait toujours de façon transparente.
+      </p>
+
+      <h2 className="mt-10 font-display text-2xl font-bold text-foreground">Une question, une erreur, un sujet ?</h2>
+      <p className="mt-3 leading-relaxed text-foreground/85">
+        Si tu repères une erreur ou si tu veux qu&apos;on traite un sujet,{' '}
+        <Link href="/contact" className="font-bold text-link hover:underline">
+          écris-nous
+        </Link>
+        . On corrige vite et on lit toutes les suggestions.
+      </p>
     </main>
   )
 }

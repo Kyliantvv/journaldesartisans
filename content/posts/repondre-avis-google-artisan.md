@@ -1,6 +1,6 @@
 ---
 title: "Comment répondre aux avis Google en tant qu'artisan"
-category: "marketing"
+category: "visibilite"
 excerpt: "Un avis négatif n'est pas une fatalité. Voici comment y répondre pour rassurer vos futurs clients."
 publishedAt: "2026-02-03"
 seoTitle: "Répondre aux avis Google : le guide de l'artisan"
