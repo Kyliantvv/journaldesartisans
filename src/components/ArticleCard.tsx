@@ -1,19 +1,22 @@
 import Link from 'next/link'
-import { CoverArt } from './CoverArt'
+import { EditorialMedia } from './EditorialMedia'
 import { CategoryLabel } from './CategoryLabel'
 import { getCategoryColor, getCategoryIcon } from '@/lib/categories'
 import { formatDate, readingTime } from '@/lib/format'
 import type { Post } from '@/lib/content'
 
-type CardPost = Pick<Post, 'slug' | 'title' | 'excerpt' | 'category' | 'publishedAt' | 'html'>
+type CardPost = Pick<Post, 'slug' | 'title' | 'excerpt' | 'category' | 'publishedAt' | 'html' | 'image' | 'imageAlt'>
 
 export function ArticleCard({ post, showLabel = true }: { post: CardPost; showLabel?: boolean }) {
   return (
     <Link href={`/blog/${post.slug}`} className="group flex flex-col">
-      <CoverArt
+      <EditorialMedia
+        image={post.image}
+        alt={post.imageAlt}
         Icon={getCategoryIcon(post.category)}
         color={getCategoryColor(post.category)}
         className="h-40 w-full rounded-lg"
+        sizes="(min-width: 1024px) 270px, (min-width: 640px) 50vw, 100vw"
       />
       <div className="mt-3 flex flex-1 flex-col gap-2">
         {showLabel && post.category && <CategoryLabel slug={post.category} />}

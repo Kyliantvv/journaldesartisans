@@ -2,9 +2,9 @@ import Link from 'next/link'
 import { CATEGORY_SLUGS, getCategoryColor, getCategoryLabel } from '@/lib/categories'
 
 /** Coloured rubrique pills, used on /blog and on each rubrique page. */
-export function CategoryNav({ activeSlug }: { activeSlug?: string }) {
+export function CategoryNav({ activeSlug, className = '' }: { activeSlug?: string; className?: string }) {
   return (
-    <nav aria-label="Rubriques" className="flex flex-wrap gap-2">
+    <nav aria-label="Rubriques" className={`flex flex-wrap gap-2 ${className}`}>
       {CATEGORY_SLUGS.map((slug) => {
         const isActive = slug === activeSlug
         const color = getCategoryColor(slug)

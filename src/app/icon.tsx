@@ -13,11 +13,11 @@ export default function Icon() {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          background: '#d02020',
-          color: 'white',
-          fontSize: 18,
-          fontWeight: 900,
-          border: '2px solid #141414',
+          background: '#0f2744',
+          color: '#fbbf24',
+          fontSize: 17,
+          fontWeight: 800,
+          borderRadius: 7,
         }}
       >
         JA
