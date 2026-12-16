@@ -1,0 +1,10 @@
+name: Deploy Vercel
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    if: github.actor != 'kyliantvv'
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}"
