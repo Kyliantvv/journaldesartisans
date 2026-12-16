@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "5 outils de gestion pour artisans : devis, planning, compta"
 seoDescription: "Logiciel de devis et facture compatible facture électronique, planning chantier, photos, comptabilité, prise de rendez-vous : les 5 outils qui font gagner du temps aux artisans, et comment les choisir."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/5-outils-gestion-artisan.jpg"
+imageAlt: "Mains sur un ordinateur portable au milieu des outils d'un atelier"
+imageCredit: "Photo : Anton Savinov / Unsplash"
 ---
 
 **En bref :** l'outil le plus urgent pour un artisan, c'est un **logiciel de devis et de facturation** relié à une plateforme agréée, parce que la **facture électronique** devient obligatoire à l'émission pour les TPE et micro-entreprises au **1er septembre 2027**. Viennent ensuite un **agenda partagé**, un **classement des photos de chantier**, un outil de **comptabilité** simple et, si tu reçois beaucoup d'appels, la **prise de rendez-vous en ligne**. Commence par un seul outil, celui qui règle ta plus grosse perte de temps.

@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Taux de TVA travaux 2026 : 5,5 %, 10 % ou 20 % ?"
 seoDescription: "TVA 5,5 % rénovation énergétique, 10 % amélioration et entretien, 20 % neuf et chaudières fossiles : les règles pour les artisans, et la mention sur devis qui remplace l'attestation depuis 2025."
 relatedGuides: ["devenir-artisan-rge-guide-complet"]
+image: "/images/articles/tva-travaux-taux-reduit-artisan.jpg"
+imageAlt: "Cuisine en rénovation, meubles protégés par des bâches"
+imageCredit: "Photo : immo RENOVATION / Unsplash"
 ---
 
 **En bref :** dans un logement achevé depuis **plus de deux ans**, tu factures en général la TVA à **10 %** pour les travaux d'amélioration, d'aménagement et d'entretien, et à **5,5 %** pour les travaux de **rénovation énergétique** (isolation, pompe à chaleur, chauffe-eau solaire…). Le taux normal de **20 %** s'applique au neuf, aux agrandissements et, depuis le 1er mars 2025, aux **chaudières à énergie fossile**. Depuis février 2025, l'attestation TVA du client est **supprimée** : elle est remplacée par une **mention sur le devis ou la facture**.

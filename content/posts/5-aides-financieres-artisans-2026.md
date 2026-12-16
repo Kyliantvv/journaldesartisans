@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Aides financières artisans fin 2026 : montants et conditions"
 seoDescription: "Aide à l'embauche d'un apprenti (jusqu'à 5 000 €), ACRE recentrée, prêt d'honneur à 0 %, aides régionales : les aides vérifiées pour les artisans fin 2026, et ce qui change en 2027."
 relatedGuides: ["devenir-artisan-rge-guide-complet", "digitaliser-son-activite-artisan"]
+image: "/images/articles/5-aides-financieres-artisans-2026.jpg"
+imageAlt: "Portefeuille, pièces et billets en euros posés sur un plateau en bois"
+imageCredit: "Photo : Jakub Żerdzicki / Unsplash"
 ---
 
 **En bref :** fin 2026, les aides les plus utiles pour un artisan sont l'**aide à l'embauche d'un apprenti** (jusqu'à 5 000 € la première année pour un CAP ou un bac pro dans une entreprise de moins de 250 salariés), le **prêt d'honneur à taux zéro** pour créer ou reprendre une entreprise, l'**ACRE** (désormais réservée à certains créateurs) et les **aides de ta région**. Attention : plusieurs aides ont été réduites ou supprimées ces deux dernières années. Le crédit d'impôt pour la formation des dirigeants, par exemple, n'existe plus.

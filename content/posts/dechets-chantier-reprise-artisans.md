@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Déchets de chantier artisan : reprise, coûts et REP 2027"
 seoDescription: "Filière REP bâtiment (PMCB) : reprise sans frais des déchets triés, matériaux matures et non matures, hausse des éco-contributions, mention des déchets sur le devis. Ce que les artisans doivent savoir."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/dechets-chantier-reprise-artisans.jpg"
+imageAlt: "Pelleteuse devant des tas de gravats et de ferraille"
+imageCredit: "Photo : Marek Studzinski / Unsplash"
 ---
 
 **En bref :** depuis 2023, une filière dite « REP bâtiment » (ou REP PMCB) organise la reprise des déchets de chantier, financée par une **éco-contribution** payée sur les matériaux neufs. Aujourd'hui, les déchets **triés** peuvent être repris **sans frais** dans les points de collecte partenaires des éco-organismes. Une **refonte** de la filière est prévue pour 2027 : elle rendrait la reprise **payante pour le bois, les métaux, les gravats et le plâtre**, mais elle la garderait gratuite pour les isolants, plastiques et vitrages. À la mi-décembre 2026, les textes ne semblaient pas encore publiés : vérifie auprès de ton point de collecte avant chaque gros chantier.

@@ -6,6 +6,9 @@ author: "La rédaction"
 seoTitle: "Devenir artisan RGE en 2027 : étapes, formation, audits"
 seoDescription: "Le parcours complet pour obtenir le label RGE : choix de l'organisme (Qualibat, Qualit'EnR, Qualifelec), formation FEEBat RENOPERF, dossier, audits, renouvellement et RGE par l'expérience."
 relatedPosts: ["rge-obligations-2026", "maprimerenov-2027-ce-qui-change-artisans", "5-aides-financieres-artisans-2026"]
+image: "/images/articles/devenir-artisan-rge-guide-complet.jpg"
+imageAlt: "Mains gantées qui fixent un rail et des câbles sur un toit en tuiles"
+imageCredit: "Photo : Jimmy Nilsson Masth / Unsplash"
 ---
 
 **En bref :** pour devenir RGE, il faut (1) choisir la **qualification** qui correspond à tes travaux et l'organisme qui la délivre, (2) faire suivre une **formation** (souvent FEEBat RENOPERF) à la personne qui sera le **référent technique** de l'entreprise, (3) déposer un **dossier** avec tes références de chantiers, puis (4) réussir les **audits de chantier**. La qualification se renouvelle environ tous les quatre ans. À partir du 1er mars 2027, une seconde voie, par l'expérience de chantier, doit s'ouvrir.

@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Être recommandé par ChatGPT quand on est artisan"
 seoDescription: "ChatGPT, Gemini, Perplexity : comment les IA choisissent les artisans qu'elles citent, et 6 actions concrètes pour être recommandé (fiche Google, avis, site, annuaires, cohérence des infos)."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/etre-cite-par-chatgpt-artisan.jpg"
+imageAlt: "Personne qui tape une question sur son smartphone"
+imageCredit: "Photo : freestocks / Unsplash"
 ---
 
 **En bref :** quand un particulier demande à ChatGPT, Gemini ou Perplexity « un bon plombier à Nantes », l'IA s'appuie sur ce qu'elle trouve en ligne : **fiches Google, avis clients, sites internet, annuaires, articles de presse locale**. Pour être recommandé, il faut donc que ces sources parlent de toi, avec des **informations cohérentes** (même nom, même métier, même zone) et des **avis récents**. C'est ce qu'on appelle le **GEO** (pour *generative engine optimization*), le cousin du référencement Google.

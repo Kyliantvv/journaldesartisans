@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Chômage intempéries BTP : règles, indemnisation, démarches"
 seoDescription: "Gel, neige, verglas, pluie : quand arrêter un chantier, 75 % du salaire indemnisé, carence, plafond de 55 jours, déclaration en 5 jours à la caisse de congés payés du BTP. Le mode d'emploi."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/chantier-hiver-chomage-intemperies.jpg"
+imageAlt: "Ouvrier en gilet orange sur une rue enneigée, près d'une pelleteuse"
+imageCredit: "Photo : X F / Unsplash"
 ---
 
 **En bref :** quand le gel, la neige, le verglas, la pluie ou le vent rendent le travail **dangereux ou impossible**, tu peux arrêter le chantier et mettre tes salariés en **chômage intempéries**. Ils touchent jusqu'à **75 % de leur salaire**, à partir de la **2e heure perdue**, dans la limite de **55 jours par an**. Tu avances l'indemnité, puis la **caisse de congés payés du BTP** te rembourse en grande partie. Attention au délai : la déclaration provisoire doit partir **dans les 5 jours**.

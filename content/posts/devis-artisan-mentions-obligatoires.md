@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Devis artisan : mentions obligatoires et règles en 2027"
 seoDescription: "Devis obligatoire pour les dépannages, mentions à faire figurer, attestation décennale jointe, déchets, acompte ou arrhes, rétractation de 14 jours : la check-list du devis d'artisan."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/devis-artisan-mentions-obligatoires.jpg"
+imageAlt: "Professionnel qui trace un plan sur une table, avec une règle"
+imageCredit: "Photo : Daniel McCullough / Unsplash"
 ---
 
 **En bref :** pour un particulier, le devis est **obligatoire** pour les dépannages, réparations et travaux d'entretien dans la plupart des métiers du bâtiment (plomberie, électricité, maçonnerie, serrurerie, couverture…). Il doit contenir une liste de **mentions précises** (détail des prestations, taux horaire, TVA, durée de validité, gestion des déchets…) et être accompagné de ton **attestation d'assurance décennale**. Sans devis, tu risques une amende jusqu'à 3 000 € (15 000 € pour une société). Une fois signé avec « bon pour accord », le devis devient un contrat.

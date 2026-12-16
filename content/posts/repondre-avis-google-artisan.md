@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Répondre aux avis Google quand on est artisan : méthode"
 seoDescription: "Avis positif ou négatif : exemples de réponses pour artisans, comment demander des avis sans enfreindre les règles de Google, et les sanctions prévues pour les faux avis."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/repondre-avis-google-artisan.jpg"
+imageAlt: "Homme en chemise blanche qui utilise son smartphone"
+imageCredit: "Photo : NordWood Themes / Unsplash"
 ---
 
 **En bref :** réponds à **tous** tes avis Google, positifs comme négatifs, de façon courte, polie et personnalisée. Face à un avis négatif, reste factuel, propose de régler le problème en privé et ne t'énerve jamais en public. Pour avoir plus d'avis, **demande-les systématiquement** à la fin du chantier, avec un lien direct, mais sans rien offrir en échange : c'est interdit par Google et, pour les faux avis, sanctionné par la loi.

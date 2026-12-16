@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Recrutement BTP 2026 : métiers en tension et solutions"
 seoDescription: "Enquête BMO 2026 de France Travail : 65 % des recrutements jugés difficiles dans la construction, couvreurs et charpentiers parmi les plus durs à trouver. Les solutions pour recruter quand on est artisan."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/metiers-batiment-recrutement-2026.jpg"
+imageAlt: "Équipe d'ouvriers casqués vue de dos, en train de monter un escalier"
+imageCredit: "Photo : sol / Unsplash"
 ---
 
 **En bref :** selon l'enquête Besoins en main-d'œuvre 2026 de France Travail, les entreprises de la construction prévoient environ **139 500 recrutements** cette année, en **baisse de 16 %**, mais **65 %** d'entre eux sont jugés **difficiles**, contre 44 % tous secteurs confondus. Couvreurs, charpentiers, maçons qualifiés, plombiers-chauffagistes et électriciens restent parmi les profils les plus recherchés. Pour un artisan, les meilleures pistes sont l'**apprentissage**, le **réseau local**, **France Travail** et une **offre d'emploi bien écrite**.

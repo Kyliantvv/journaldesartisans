@@ -6,6 +6,9 @@ publishedAt: "2026-12-16"
 seoTitle: "Facturation électronique artisan : dates et démarches 2027"
 seoDescription: "Réception obligatoire depuis septembre 2026, émission au 1er septembre 2027 pour les TPE et micro-entreprises : ce que la facture électronique change pour un artisan et comment s'y préparer."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/facturation-electronique-artisans.jpg"
+imageAlt: "Personne qui tient des factures papier devant un ordinateur portable"
+imageCredit: "Photo : SumUp / Unsplash"
 ---
 
 **En bref :** depuis le 1er septembre 2026, toutes les entreprises, artisans compris, doivent pouvoir **recevoir** des factures électroniques. À partir du **1er septembre 2027**, les TPE, PME et micro-entreprises devront aussi **émettre** leurs factures en électronique, via une **plateforme agréée par l'État**. Le plus simple : vérifier dès maintenant que ton logiciel de facturation est relié à une plateforme agréée.
