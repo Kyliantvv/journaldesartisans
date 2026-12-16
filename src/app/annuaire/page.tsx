@@ -11,11 +11,16 @@ const TITLE = 'Annuaire des artisans en France par métier et région'
 const DESCRIPTION =
   "Trouvez un artisan de confiance près de chez vous : menuisier, plombier, maçon, électricien ou peintre, avec coordonnées et zone d'intervention."
 
-export const metadata: Metadata = {
-  title: { absolute: TITLE },
-  description: DESCRIPTION,
-  alternates: { canonical: '/annuaire' },
-  openGraph: { url: '/annuaire', title: TITLE, description: DESCRIPTION },
+export function generateMetadata(): Metadata {
+  // An empty directory is a thin page: keep it out of search results until real listings exist.
+  const isEmpty = getAllArtisans().length === 0
+  return {
+    title: { absolute: TITLE },
+    description: DESCRIPTION,
+    alternates: { canonical: '/annuaire' },
+    openGraph: { url: '/annuaire', title: TITLE, description: DESCRIPTION },
+    ...(isEmpty && { robots: { index: false, follow: true } }),
+  }
 }
 
 export default function AnnuairePage() {
@@ -62,7 +67,13 @@ export default function AnnuairePage() {
         Tous les artisans référencés
       </h2>
       {artisans.length === 0 ? (
-        <p className="text-muted-foreground">Aucun artisan référencé pour le moment.</p>
+        <p className="text-muted-foreground">
+          L&apos;annuaire ouvre bientôt. Tu es artisan et tu veux y figurer ?{' '}
+          <Link href="/contact" className="font-bold text-primary hover:underline">
+            Écris-nous
+          </Link>
+          .
+        </p>
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {artisans.map((a) => (

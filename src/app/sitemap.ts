@@ -21,7 +21,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: baseUrl, changeFrequency: 'weekly', priority: 1 },
     { url: `${baseUrl}/blog`, changeFrequency: 'daily', priority: 0.8 },
     { url: `${baseUrl}/guides`, changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/annuaire`, changeFrequency: 'weekly', priority: 0.7 },
+    ...(artisans.length > 0
+      ? [{ url: `${baseUrl}/annuaire`, changeFrequency: 'weekly' as const, priority: 0.7 }]
+      : []),
     { url: `${baseUrl}/a-propos`, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/contact`, changeFrequency: 'yearly', priority: 0.3 },
     ...posts.map((p) => ({
