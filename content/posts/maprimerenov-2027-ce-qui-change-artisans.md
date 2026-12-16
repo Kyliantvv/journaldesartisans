@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "MaPrimeRénov' 2027 : fin du par geste, l'impact pour les artisans"
 seoDescription: "MaPrimeRénov' réservée aux rénovations d'ampleur en 2027, travaux par geste renvoyés vers les CEE, RGE obligatoire pour l'entreprise qui facture : ce que les artisans doivent savoir."
 relatedGuides: ["devenir-artisan-rge-guide-complet"]
+image: "/images/articles/maprimerenov-2027-ce-qui-change-artisans.jpg"
+imageAlt: "Maison ancienne entourée d'échafaudages pendant une rénovation"
+imageCredit: "Photo : Gennifer Miller / Unsplash"
 ---
 
 **En bref :** à partir de 2027, MaPrimeRénov' ne devrait plus financer que les **rénovations d'ampleur** (plusieurs travaux qui font gagner au moins deux classes au DPE). Les travaux **« par geste »**, comme une pompe à chaleur seule, ne seront plus pris en charge par MaPrimeRénov' : ils passeront par les **primes CEE** versées par les fournisseurs d'énergie. Autre changement au 1er janvier 2027 : l'entreprise qui **facture** des travaux aidés devra elle-même être **RGE**, même si elle sous-traite la pose.

@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Réforme RGE 2026-2027 : contrôles, sanctions, VAE"
 seoDescription: "Arrêté du 23 juin 2026, sous-traitance au 1er janvier 2027, RGE par l'expérience au 1er mars 2027 : toutes les évolutions du label RGE expliquées simplement aux artisans."
 relatedGuides: ["devenir-artisan-rge-guide-complet"]
+image: "/images/articles/rge-obligations-2026.jpg"
+imageAlt: "Installateur qui pose un panneau solaire sur un toit"
+imageCredit: "Photo : Bill Mead / Unsplash"
 ---
 
 **En bref :** le label RGE a été réformé en profondeur par un **arrêté du 23 juin 2026**. Depuis fin juillet 2026, les **contrôles** sont plus stricts et les **sanctions** plus lourdes (suspension jusqu'à 24 mois). Au **1er janvier 2027**, l'entreprise qui **facture** des travaux aidés devra être RGE, même si elle sous-traite. Au **1er mars 2027**, une nouvelle voie d'accès au label par l'**expérience de chantier** (dite « RGE VAE ») doit ouvrir.

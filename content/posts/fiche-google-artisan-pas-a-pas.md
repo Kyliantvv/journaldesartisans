@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Fiche Google artisan : créer et optimiser son profil"
 seoDescription: "Créer sa fiche d'établissement Google quand on est artisan : nom sans mots-clés, bonne catégorie, zone desservie sans adresse, photos de chantiers, avis. Le guide pas à pas et les erreurs à éviter."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/fiche-google-artisan-pas-a-pas.jpg"
+imageAlt: "Mains qui cherchent un lieu sur une carte affichée sur un smartphone"
+imageCredit: "Photo : Sebastian Hietsch / Unsplash"
 ---
 
 **En bref :** la fiche d'établissement Google (anciennement « Google My Business ») est **gratuite** et c'est elle qui te fait apparaître sur **Google Maps** et dans la carte des résultats quand un client cherche « électricien » ou « couvreur » près de chez lui. Pour un artisan qui se déplace chez ses clients, les règles clés sont simples : ton **vrai nom** sans mots-clés, une **catégorie précise**, une **zone desservie** à la place de ton adresse, des **photos de chantiers** et des **avis** réguliers.

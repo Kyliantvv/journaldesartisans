@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Assurance décennale artisan : obligations et sanctions"
 seoDescription: "Garantie décennale obligatoire pour les artisans du bâtiment : qui est concerné, ce qu'elle couvre, attestation jointe aux devis et factures, activités déclarées, sanctions jusqu'à 75 000 €."
 relatedGuides: ["devenir-artisan-rge-guide-complet"]
+image: "/images/articles/assurance-decennale-artisan.jpg"
+imageAlt: "Charpentier casqué au travail sur l'ossature en bois d'une maison"
+imageCredit: "Photo : Josh Olalde / Unsplash"
 ---
 
 **En bref :** si tu construis, agrandis ou rénoves des bâtiments, l'**assurance décennale est obligatoire**, que tu sois en société ou micro-entrepreneur. Elle couvre pendant **10 ans après la réception** des travaux les dommages qui menacent la solidité de l'ouvrage ou le rendent inutilisable. Elle doit être souscrite **avant le début du chantier**, et ton **attestation** doit être jointe à tes devis et factures. Travailler sans décennale expose à **6 mois de prison et 75 000 € d'amende**.

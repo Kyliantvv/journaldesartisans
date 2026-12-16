@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { getAllGuides, getGuideBySlug, getPostBySlug } from '@/lib/content'
 import { JsonLd } from '@/components/JsonLd'
 import { ArticleCard } from '@/components/ArticleCard'
+import { EditorialMedia } from '@/components/EditorialMedia'
 import { GuideCard } from '@/components/GuideCard'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { EditorialByline } from '@/components/EditorialHeader'
@@ -77,6 +78,20 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           updatedAt={guide.updatedAt}
           html={guide.html}
         />
+        {guide.image && (
+          <figure className="mt-8">
+            <EditorialMedia
+              image={guide.image}
+              alt={guide.imageAlt}
+              className="aspect-[16/9] w-full rounded-xl"
+              sizes="(min-width: 768px) 720px, 100vw"
+              priority
+            />
+            {guide.imageCredit && (
+              <figcaption className="mt-2 text-xs text-muted-foreground">{guide.imageCredit}</figcaption>
+            )}
+          </figure>
+        )}
         <TableOfContents items={guide.toc} />
         <div
           className={PROSE_CLASSES}

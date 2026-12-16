@@ -6,6 +6,9 @@ author: "La rédaction"
 seoTitle: "Digitaliser son activité d'artisan : par où commencer"
 seoDescription: "Fiche d'établissement Google, avis clients, site internet, logiciel de devis et facture électronique, réseaux sociaux, visibilité dans les IA : le guide pas à pas pour les artisans."
 relatedPosts: ["repondre-avis-google-artisan", "5-outils-gestion-artisan", "facturation-electronique-artisans"]
+image: "/images/articles/digitaliser-son-activite-artisan.jpg"
+imageAlt: "Ouvrier en gilet jaune qui consulte son téléphone sur un chantier"
+imageCredit: "Photo : Valerie V / Unsplash"
 ---
 
 **En bref :** pour un artisan, « se digitaliser » ne veut pas dire tout faire d'un coup. Commence par ce qui rapporte des clients tout de suite : une **fiche d'établissement Google** complète et des **avis**. Ensuite, passe à un **logiciel de devis et de facturation**, obligatoire de fait avec la facture électronique en 2027. Le site internet et les réseaux sociaux viennent après, selon ton métier et ton temps.
