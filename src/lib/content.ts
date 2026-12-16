@@ -12,6 +12,65 @@ async function markdownToHtml(markdown: string): Promise<string> {
   return result.toString()
 }
 
+export type TocItem = { id: string; text: string }
+export type FaqItem = { question: string; answer: string }
+
+function stripTags(html: string): string {
+  return html
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&amp;/g, '&')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function slugify(text: string): string {
+  return text
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 60)
+}
+
+/**
+ * Gives every h2 an anchor id (for the table of contents) and pulls the
+ * question/answer pairs out of a « Questions fréquentes » section, so the page
+ * can expose them as FAQPage structured data without extra front matter.
+ */
+function enrichHtml(raw: string): { html: string; toc: TocItem[]; faq: FaqItem[] } {
+  const toc: TocItem[] = []
+  const used = new Set<string>()
+  const html = raw.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, inner: string) => {
+    const text = stripTags(inner)
+    let id = slugify(text) || 'section'
+    while (used.has(id)) id += '-2'
+    used.add(id)
+    toc.push({ id, text })
+    return `<h2 id="${id}">${inner}</h2>`
+  })
+
+  const faq: FaqItem[] = []
+  const faqStart = html.search(/<h2 id="[^"]*">[^<]*(questions fr[ée]quentes|faq)[^<]*<\/h2>/i)
+  if (faqStart !== -1) {
+    const afterHeading = html.indexOf('</h2>', faqStart) + 5
+    const nextH2 = html.indexOf('<h2', afterHeading)
+    const section = html.slice(afterHeading, nextH2 === -1 ? undefined : nextH2)
+    const parts = section.split(/<h3>/).slice(1)
+    for (const part of parts) {
+      const [question, ...rest] = part.split('</h3>')
+      // Stop at a horizontal rule: what follows is the sources footer, not an answer.
+      const answer = stripTags(rest.join('</h3>').split('<hr>')[0])
+      if (question && answer) faq.push({ question: stripTags(question), answer })
+    }
+  }
+
+  return { html, toc, faq }
+}
+
 function readSlugs(dir: string): string[] {
   const full = path.join(CONTENT_DIR, dir)
   if (!fs.existsSync(full)) return []
@@ -28,26 +87,68 @@ function readFile(dir: string, slug: string) {
   return matter(raw)
 }
 
-export type Post = {
+/** Front matter shared by articles and guides. All fields but `title` are optional. */
+type Editorial = {
   slug: string
   title: string
-  category: string
   excerpt?: string
+  /** ISO date (YYYY-MM-DD). */
   publishedAt?: string
+  /** ISO date of the last real update; shown and used as dateModified when set. */
+  updatedAt?: string
+  /** Defaults to « La rédaction ». */
+  author?: string
+  /** Path of a file under /public, e.g. /images/articles/facture.jpg (1600×900 conseillé). */
+  image?: string
+  imageAlt?: string
+  /** Credit line shown under the image (photographer, licence). */
+  imageCredit?: string
   seoTitle?: string
   seoDescription?: string
-  relatedGuides?: string[]
   html: string
+  toc: TocItem[]
+  faq: FaqItem[]
 }
 
-export type Guide = {
-  slug: string
-  title: string
-  excerpt?: string
-  seoTitle?: string
-  seoDescription?: string
+export type Post = Editorial & {
+  category: string
+  relatedGuides?: string[]
+}
+
+export type Guide = Editorial & {
   relatedPosts?: string[]
-  html: string
+}
+
+/** gray-matter turns unquoted YAML dates into Date objects: normalise to ISO strings. */
+function isoDate(value: unknown): string | undefined {
+  if (!value) return undefined
+  if (value instanceof Date) return value.toISOString().slice(0, 10)
+  return String(value)
+}
+
+async function parseEditorial(dir: 'posts' | 'guides', slug: string): Promise<(Editorial & { data: Record<string, unknown> }) | null> {
+  const file = readFile(dir, slug)
+  if (!file) return null
+  const d = file.data
+  const { html, toc, faq } = enrichHtml(await markdownToHtml(file.content))
+  return {
+    slug,
+    title: d.title,
+    excerpt: d.excerpt,
+    publishedAt: isoDate(d.publishedAt),
+    updatedAt: isoDate(d.updatedAt),
+    // « La rédaction » is the default byline: keep it implicit so it renders consistently.
+    author: d.author && !/^la r[ée]daction$/i.test(String(d.author).trim()) ? d.author : undefined,
+    image: d.image,
+    imageAlt: d.imageAlt,
+    imageCredit: d.imageCredit,
+    seoTitle: d.seoTitle,
+    seoDescription: d.seoDescription,
+    html,
+    toc,
+    faq,
+    data: d,
+  }
 }
 
 export type Artisan = {
@@ -61,41 +162,18 @@ export type Artisan = {
   phone?: string
 }
 
-export async function getAllPosts(): Promise<Post[]> {
-  const slugs = readSlugs('posts')
-  const posts = await Promise.all(
-    slugs.map(async (slug) => {
-      const file = readFile('posts', slug)!
-      return {
-        slug,
-        title: file.data.title,
-        category: file.data.category,
-        excerpt: file.data.excerpt,
-        publishedAt: file.data.publishedAt,
-        seoTitle: file.data.seoTitle,
-        seoDescription: file.data.seoDescription,
-        relatedGuides: file.data.relatedGuides ?? [],
-        html: await markdownToHtml(file.content),
-      }
-    })
-  )
-  return posts.sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''))
+export async function getPostBySlug(slug: string): Promise<Post | null> {
+  const base = await parseEditorial('posts', slug)
+  if (!base) return null
+  const { data, ...rest } = base
+  return { ...rest, category: data.category as string, relatedGuides: (data.relatedGuides as string[]) ?? [] }
 }
 
-export async function getPostBySlug(slug: string): Promise<Post | null> {
-  const file = readFile('posts', slug)
-  if (!file) return null
-  return {
-    slug,
-    title: file.data.title,
-    category: file.data.category,
-    excerpt: file.data.excerpt,
-    publishedAt: file.data.publishedAt,
-    seoTitle: file.data.seoTitle,
-    seoDescription: file.data.seoDescription,
-    relatedGuides: file.data.relatedGuides ?? [],
-    html: await markdownToHtml(file.content),
-  }
+export async function getAllPosts(): Promise<Post[]> {
+  const posts = await Promise.all(readSlugs('posts').map((slug) => getPostBySlug(slug)))
+  return posts
+    .filter((p): p is Post => p !== null)
+    .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''))
 }
 
 export async function getPostsByCategory(category: string): Promise<Post[]> {
@@ -120,36 +198,16 @@ export async function getAllCategories(): Promise<string[]> {
   return Array.from(new Set(posts.map((p) => p.category))).filter(Boolean)
 }
 
-export async function getAllGuides(): Promise<Guide[]> {
-  const slugs = readSlugs('guides')
-  return Promise.all(
-    slugs.map(async (slug) => {
-      const file = readFile('guides', slug)!
-      return {
-        slug,
-        title: file.data.title,
-        excerpt: file.data.excerpt,
-        seoTitle: file.data.seoTitle,
-        seoDescription: file.data.seoDescription,
-        relatedPosts: file.data.relatedPosts ?? [],
-        html: await markdownToHtml(file.content),
-      }
-    })
-  )
+export async function getGuideBySlug(slug: string): Promise<Guide | null> {
+  const base = await parseEditorial('guides', slug)
+  if (!base) return null
+  const { data, ...rest } = base
+  return { ...rest, relatedPosts: (data.relatedPosts as string[]) ?? [] }
 }
 
-export async function getGuideBySlug(slug: string): Promise<Guide | null> {
-  const file = readFile('guides', slug)
-  if (!file) return null
-  return {
-    slug,
-    title: file.data.title,
-    excerpt: file.data.excerpt,
-    seoTitle: file.data.seoTitle,
-    seoDescription: file.data.seoDescription,
-    relatedPosts: file.data.relatedPosts ?? [],
-    html: await markdownToHtml(file.content),
-  }
+export async function getAllGuides(): Promise<Guide[]> {
+  const guides = await Promise.all(readSlugs('guides').map((slug) => getGuideBySlug(slug)))
+  return guides.filter((g): g is Guide => g !== null)
 }
 
 export function getAllArtisans(): Artisan[] {

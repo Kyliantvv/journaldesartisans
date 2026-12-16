@@ -6,6 +6,12 @@ import { JsonLd } from '@/components/JsonLd'
 import { ArticleCard } from '@/components/ArticleCard'
 import { GuideCard } from '@/components/GuideCard'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
+import { EditorialByline } from '@/components/EditorialHeader'
+import { TableOfContents } from '@/components/TableOfContents'
+import { articleJsonLd, faqJsonLd } from '@/lib/structured-data'
+import { PROSE_CLASSES } from '@/lib/prose'
+
+export const dynamicParams = false
 
 export async function generateStaticParams() {
   const guides = await getAllGuides()
@@ -45,14 +51,18 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   return (
     <main>
       <JsonLd
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'Article',
-          headline: guide.title,
+        data={articleJsonLd({
+          path: `/guides/${guide.slug}`,
+          title: guide.title,
           description: guide.excerpt,
-          author: { '@type': 'Organization', name: 'Journal des Artisans' },
-        }}
+          publishedAt: guide.publishedAt,
+          updatedAt: guide.updatedAt,
+          author: guide.author,
+          image: guide.image,
+          section: 'Guides',
+        })}
       />
+      {faqJsonLd(guide.faq) && <JsonLd data={faqJsonLd(guide.faq)!} />}
       <article className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
         <Breadcrumbs items={[{ name: 'Guides', href: '/guides' }, { name: guide.title }]} />
         <span className="mt-6 inline-block rounded-md bg-primary px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-primary-foreground">
@@ -61,8 +71,15 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <h1 className="mt-4 font-display text-3xl font-bold leading-tight text-foreground sm:text-[2.6rem]">
           {guide.title}
         </h1>
+        <EditorialByline
+          author={guide.author}
+          publishedAt={guide.publishedAt}
+          updatedAt={guide.updatedAt}
+          html={guide.html}
+        />
+        <TableOfContents items={guide.toc} />
         <div
-          className="prose prose-slate mt-8 max-w-none prose-headings:font-display prose-headings:font-bold prose-h2:mt-10 prose-a:text-link prose-a:font-semibold prose-table:text-sm prose-th:bg-muted prose-th:px-3 prose-td:px-3 prose-p:leading-relaxed"
+          className={PROSE_CLASSES}
           dangerouslySetInnerHTML={{ __html: guide.html }}
         />
         {relatedPosts.length > 0 && (

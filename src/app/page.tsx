@@ -5,7 +5,7 @@ import { getAllPosts, getAllGuides } from '@/lib/content'
 import { ArticleCard, ArticleRow } from '@/components/ArticleCard'
 import { GuideCard } from '@/components/GuideCard'
 import { CategoryLabel } from '@/components/CategoryLabel'
-import { CoverArt } from '@/components/CoverArt'
+import { EditorialMedia } from '@/components/EditorialMedia'
 import { CATEGORY_SLUGS, getCategoryColor, getCategoryIcon, getCategoryLabel } from '@/lib/categories'
 import { formatDate, readingTime } from '@/lib/format'
 import { SITE_DESCRIPTION, SITE_NAME } from '@/lib/site'
@@ -37,10 +37,14 @@ export default async function Home() {
         {une && (
           <section className="grid gap-8 border-b border-border py-10 lg:grid-cols-[1.4fr_1fr] lg:items-center lg:gap-10">
             <Link href={`/blog/${une.slug}`} aria-hidden="true" tabIndex={-1}>
-              <CoverArt
+              <EditorialMedia
+                image={une.image}
+                alt={une.imageAlt}
                 Icon={getCategoryIcon(une.category)}
                 color={getCategoryColor(une.category)}
                 className="h-64 w-full rounded-xl sm:h-96"
+                sizes="(min-width: 1024px) 640px, 100vw"
+                priority
               />
             </Link>
             <div>
@@ -59,7 +63,8 @@ export default async function Home() {
                 </div>
               )}
               <p className="mt-4 text-sm text-muted-foreground">
-                Par la rédaction · {formatDate(une.publishedAt)} · {readingTime(une.html)} min de lecture
+                Par {une.author ?? 'la rédaction'} · {formatDate(une.updatedAt ?? une.publishedAt)} ·{' '}
+                {readingTime(une.html)} min de lecture
               </p>
             </div>
           </section>
