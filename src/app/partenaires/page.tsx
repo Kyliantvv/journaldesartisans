@@ -4,7 +4,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { PartnerCard } from '@/components/PartnerCard'
 import { PartnerCta } from '@/components/PartnerCta'
 import { SponsoredLabel } from '@/components/SponsoredLabel'
-import { getAllPartners, getSectorLabel, PARTNER_SECTORS } from '@/lib/partners'
+import { getAllPartners, getRealPartners, getSectorLabel, PARTNER_SECTORS, SHOW_DEMO_PARTNERS } from '@/lib/partners'
 
 const TITLE = 'Partenaires : des entreprises utiles aux artisans'
 const DESCRIPTION =
@@ -12,7 +12,7 @@ const DESCRIPTION =
 
 export function generateMetadata(): Metadata {
   // Hidden from search engines until the first real partner is online.
-  const isEmpty = getAllPartners().length === 0
+  const isEmpty = getRealPartners().length === 0
   return {
     title: { absolute: TITLE },
     description: DESCRIPTION,
@@ -41,6 +41,14 @@ export default function PartenairesPage() {
           </Link>
         </p>
       </div>
+
+      {SHOW_DEMO_PARTNERS && (
+        <p className="mb-8 rounded-lg border border-dashed border-slate-400 bg-slate-100 px-4 py-3 text-sm text-slate-700">
+          <strong>Aperçu sur ton ordinateur uniquement.</strong> Les fiches marquées « Exemple » sont fictives : elles
+          ne s&apos;affichent pas sur le vrai site, où la rubrique reste cachée tant qu&apos;il n&apos;y a pas de vrai
+          partenaire.
+        </p>
+      )}
 
       {partners.length === 0 ? (
         <div className="mb-12 rounded-xl border border-dashed border-border bg-muted px-6 py-10 text-center">

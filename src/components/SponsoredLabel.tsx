@@ -15,3 +15,14 @@ export function SponsoredLabel({ text = 'Partenaire', className = '' }: { text?:
     </span>
   )
 }
+
+/** Marks the fictitious entries shown only when the site runs locally. */
+export function DemoLabel({ className = '' }: { className?: string }) {
+  return (
+    <span
+      className={`inline-flex items-center rounded-md border border-dashed border-slate-400 bg-slate-100 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-slate-700 ${className}`}
+    >
+      Exemple
+    </span>
+  )
+}

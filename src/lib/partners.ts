@@ -18,6 +18,13 @@ import remarkHtml from 'remark-html'
 
 const PARTNERS_DIR = path.join(process.cwd(), 'content', 'partenaires')
 
+/**
+ * Fictitious partners used only to preview the section on a local machine
+ * (`npm run dev`). They are never read in production builds.
+ */
+const DEMO_DIR = path.join(PARTNERS_DIR, '_exemples')
+export const SHOW_DEMO_PARTNERS = process.env.NODE_ENV === 'development'
+
 /** rel value for every outbound link to a partner: required by Google for paid links. */
 export const SPONSORED_REL = 'sponsored noopener'
 
@@ -55,6 +62,8 @@ export type PartnerSummary = {
   publishedAt?: string
   /** ISO date after which the placement is no longer shown (end of contract). */
   until?: string
+  /** True for the local-only demo entries. */
+  demo?: boolean
 }
 
 export type Partner = PartnerSummary & { html: string }
@@ -65,19 +74,34 @@ function isoDate(value: unknown): string | undefined {
   return String(value)
 }
 
-function readSlugs(): string[] {
-  if (!fs.existsSync(PARTNERS_DIR)) return []
+function listMarkdown(dir: string): string[] {
+  if (!fs.existsSync(dir)) return []
   return fs
-    .readdirSync(PARTNERS_DIR)
+    .readdirSync(dir)
     .filter((f) => f.endsWith('.md') && !f.startsWith('_'))
     .map((f) => f.replace(/\.md$/, ''))
     .filter((slug) => !RESERVED_SLUGS.has(slug))
 }
 
+function readSlugs(): string[] {
+  const real = listMarkdown(PARTNERS_DIR)
+  if (!SHOW_DEMO_PARTNERS) return real
+  return [...real, ...listMarkdown(DEMO_DIR).filter((s) => !real.includes(s))]
+}
+
+function partnerFile(slug: string): { full: string; demo: boolean } | null {
+  const real = path.join(PARTNERS_DIR, `${slug}.md`)
+  if (fs.existsSync(real)) return { full: real, demo: false }
+  const demo = path.join(DEMO_DIR, `${slug}.md`)
+  if (SHOW_DEMO_PARTNERS && fs.existsSync(demo)) return { full: demo, demo: true }
+  return null
+}
+
 function readPartner(slug: string): { summary: PartnerSummary; body: string } | null {
   if (slug.startsWith('_') || RESERVED_SLUGS.has(slug)) return null
-  const full = path.join(PARTNERS_DIR, `${slug}.md`)
-  if (!fs.existsSync(full)) return null
+  const file = partnerFile(slug)
+  if (!file) return null
+  const { full } = file
   const { data: d, content } = matter(fs.readFileSync(full, 'utf8'))
   if (!d.name || !d.website) return null
   const summary: PartnerSummary = {
@@ -90,6 +114,7 @@ function readPartner(slug: string): { summary: PartnerSummary; body: string } | 
     logo: d.logo ? String(d.logo) : undefined,
     publishedAt: isoDate(d.publishedAt),
     until: isoDate(d.until),
+    demo: file.demo,
   }
   const today = new Date().toISOString().slice(0, 10)
   if (summary.until && summary.until < today) return null
@@ -104,9 +129,14 @@ export function getAllPartners(): PartnerSummary[] {
     .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? '') || a.name.localeCompare(b.name))
 }
 
-/** True once at least one real partner is online: drives menus, sitemap and indexing. */
+/** Real partners only: drives sitemap and indexing, never affected by the local demo. */
+export function getRealPartners(): PartnerSummary[] {
+  return getAllPartners().filter((p) => !p.demo)
+}
+
+/** True when the section should appear in the menus: a real partner exists, or local preview. */
 export function hasPartners(): boolean {
-  return getAllPartners().length > 0
+  return SHOW_DEMO_PARTNERS || getRealPartners().length > 0
 }
 
 /**

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { PartnerCta } from '@/components/PartnerCta'
-import { getAllPartners } from '@/lib/partners'
+import { getRealPartners } from '@/lib/partners'
 import { PROSE_CLASSES } from '@/lib/prose'
 
 const TITLE = 'Comment fonctionnent nos partenariats'
@@ -10,7 +10,7 @@ const DESCRIPTION =
   "Qui peut devenir partenaire du Journal des Artisans, comment les contenus sponsorisés sont signalés et ce qui reste indépendant."
 
 export function generateMetadata(): Metadata {
-  const isEmpty = getAllPartners().length === 0
+  const isEmpty = getRealPartners().length === 0
   return {
     title: TITLE,
     description: DESCRIPTION,
