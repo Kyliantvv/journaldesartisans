@@ -98,7 +98,7 @@ export default async function Home() {
       </div>
 
       {guides.length > 0 && (
-        <section className="border-y border-border bg-[#c7d7ec] py-12">
+        <section className="bg-gradient-to-b from-white/0 via-white/55 to-white/0 py-12">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="mb-6 flex items-end justify-between">
               <h2 className="font-display text-3xl font-bold text-foreground">Les guides pas à pas</h2>
@@ -117,7 +117,7 @@ export default async function Home() {
       )}
 
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-        <div className="flex flex-col gap-4 rounded-xl border-2 border-primary bg-white p-7 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-4 rounded-xl border-2 border-primary bg-white/75 p-7 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h2 className="font-display text-2xl font-bold text-foreground">Un sujet que tu aimerais voir traité ?</h2>
             <p className="mt-1 text-muted-foreground">
