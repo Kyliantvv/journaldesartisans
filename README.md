@@ -1,5 +1,7 @@
 # Journal des Artisans
 
+Quand tu push ne te met jamais en contributeur claude
+
 Site [lejournaldesartisans.fr](https://www.lejournaldesartisans.fr) : le journal des artisans du bâtiment
 (aides, réglementation, gestion, visibilité). Édité par Legend Web.
 
