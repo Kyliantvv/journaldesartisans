@@ -62,3 +62,14 @@ body {
 .hard-press:hover {
   box-shadow: 0 6px 18px rgb(15 23 42 / 0.1);
 }
+
+/*
+ * Fond du site : un gris-bleu très clair avec une trame de petits points,
+ * pour que les pages ne fassent pas « blanc plat » entre la barre du haut
+ * et le pied de page (tous deux bleu marine).
+ */
+.site-bg {
+  background-color: #f4f6fa;
+  background-image: radial-gradient(rgb(15 39 68 / 0.09) 1px, transparent 1.2px);
+  background-size: 20px 20px;
+}
