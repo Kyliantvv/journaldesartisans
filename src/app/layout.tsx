@@ -48,6 +48,9 @@ export const metadata: Metadata = {
   },
 };
 
+/** Affiche « Partenaires » dans la barre du haut même sans fiche publiée. */
+const PARTNERS_IN_MENU = true;
+
 const NAV_LINKS = [
   { href: "/blog", label: "Articles" },
   { href: "/guides", label: "Guides" },
@@ -69,9 +72,11 @@ export default function RootLayout({
 }>) {
   // The Partenaires section shows up in the footer only once a real partner exists.
   const showPartners = hasPartners();
+  // Lien « Partenaires » dans la barre du haut. Mettre à false pour le recacher.
+  const partnersInMenu = PARTNERS_IN_MENU || showPartners;
   return (
     <html lang="fr" className={`${serif.variable} ${manrope.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col bg-background text-foreground">
+      <body className="site-bg flex min-h-full flex-col text-foreground">
         <JsonLd
           data={{
             "@context": "https://schema.org",
@@ -93,7 +98,7 @@ export default function RootLayout({
                   {link.label}
                 </Link>
               ))}
-              {showPartners && (
+              {partnersInMenu && (
                 <Link href="/partenaires" className="transition-colors hover:text-white">
                   Partenaires
                 </Link>
@@ -107,7 +112,7 @@ export default function RootLayout({
             </Link>
           </nav>
         </header>
-        <div className="border-b border-border bg-background">
+        <div className="border-b border-border bg-white">
           <nav
             aria-label="Rubriques"
             className="mx-auto flex max-w-6xl overflow-x-auto px-4 sm:px-6"
@@ -134,6 +139,14 @@ export default function RootLayout({
                 {link.label}
               </Link>
             ))}
+            {partnersInMenu && (
+              <Link
+                href="/partenaires"
+                className="shrink-0 border-b-[3px] border-transparent px-4 py-3.5 text-sm font-bold text-muted-foreground md:hidden"
+              >
+                Partenaires
+              </Link>
+            )}
           </nav>
         </div>
 

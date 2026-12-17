@@ -51,7 +51,7 @@ export default function PartenairesPage() {
       )}
 
       {partners.length === 0 ? (
-        <div className="mb-12 rounded-xl border border-dashed border-border bg-muted px-6 py-10 text-center">
+        <div className="mb-12 rounded-xl border border-dashed border-border bg-white px-6 py-10 text-center">
           <p className="font-display text-xl font-bold text-foreground">Les premiers partenaires arrivent bientôt.</p>
           <p className="mt-2 text-muted-foreground">
             En attendant, retrouve nos{' '}
