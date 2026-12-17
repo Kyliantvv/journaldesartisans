@@ -69,7 +69,7 @@ body {
  * et le pied de page (tous deux bleu marine).
  */
 .site-bg {
-  background-color: #f4f6fa;
-  background-image: radial-gradient(rgb(15 39 68 / 0.09) 1px, transparent 1.2px);
-  background-size: 20px 20px;
+  background-color: #eaeff6;
+  background-image: radial-gradient(rgb(15 39 68 / 0.2) 1.3px, transparent 1.6px);
+  background-size: 18px 18px;
 }

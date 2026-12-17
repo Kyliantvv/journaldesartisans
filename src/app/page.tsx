@@ -98,7 +98,7 @@ export default async function Home() {
       </div>
 
       {guides.length > 0 && (
-        <section className="border-y border-border bg-[#e8eef6] py-12">
+        <section className="border-y border-border bg-[#d9e3f0] py-12">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="mb-6 flex items-end justify-between">
               <h2 className="font-display text-3xl font-bold text-foreground">Les guides pas à pas</h2>
