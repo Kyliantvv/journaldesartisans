@@ -112,7 +112,7 @@ export default function RootLayout({
             </Link>
           </nav>
         </header>
-        <div className="border-b border-border bg-white">
+        <div className="border-b border-[#c3d3e8] bg-[#eef3fa]">
           <nav
             aria-label="Rubriques"
             className="mx-auto flex max-w-6xl overflow-x-auto px-4 sm:px-6"
