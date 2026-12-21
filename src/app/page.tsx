@@ -7,7 +7,7 @@ import { GuideCard } from '@/components/GuideCard'
 import { CategoryLabel } from '@/components/CategoryLabel'
 import { EditorialMedia } from '@/components/EditorialMedia'
 import { CATEGORY_SLUGS, getCategoryColor, getCategoryIcon, getCategoryLabel } from '@/lib/categories'
-import { formatDate, readingTime } from '@/lib/format'
+import { readingTime } from '@/lib/format'
 import { SITE_DESCRIPTION, SITE_NAME } from '@/lib/site'
 
 const TITLE = `${SITE_NAME} : aides, réglementation et gestion pour artisans`
@@ -63,8 +63,7 @@ export default async function Home() {
                 </div>
               )}
               <p className="mt-4 text-sm text-muted-foreground">
-                Par {une.author ?? 'la rédaction'} · {formatDate(une.updatedAt ?? une.publishedAt)} ·{' '}
-                {readingTime(une.html)} min de lecture
+                Par {une.author ?? 'la rédaction'} · {readingTime(une.html)} min de lecture
               </p>
             </div>
           </section>

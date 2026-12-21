@@ -162,9 +162,24 @@ export type Artisan = {
   phone?: string
 }
 
+/** Today's date (YYYY-MM-DD) in France, whatever the build server's time zone. */
+function todayInFrance(): string {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date())
+}
+
+/**
+ * An article dated in the future is scheduled: it stays out of the site until
+ * the first build on or after that day (see .github/workflows/deploy.yml).
+ * `npm run dev` shows it, so it can be proofread beforehand.
+ */
+function isScheduled(publishedAt?: string): boolean {
+  if (process.env.NODE_ENV === 'development') return false
+  return Boolean(publishedAt && publishedAt > todayInFrance())
+}
+
 export async function getPostBySlug(slug: string): Promise<Post | null> {
   const base = await parseEditorial('posts', slug)
-  if (!base) return null
+  if (!base || isScheduled(base.publishedAt)) return null
   const { data, ...rest } = base
   return { ...rest, category: data.category as string, relatedGuides: (data.relatedGuides as string[]) ?? [] }
 }

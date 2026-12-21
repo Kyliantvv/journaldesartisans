@@ -3,7 +3,7 @@ title: "Devis d'artisan : les mentions obligatoires et les pièges à éviter"
 category: "gestion"
 excerpt: "Quand le devis est obligatoire, ce qu'il doit contenir, acompte ou arrhes, délai de rétractation : la check-list pour faire des devis carrés et éviter les litiges."
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-21"
 author: "La rédaction"
 seoTitle: "Devis artisan : mentions obligatoires et règles en 2027"
 seoDescription: "Devis obligatoire pour les dépannages, mentions à faire figurer, attestation décennale jointe, déchets, acompte ou arrhes, rétractation de 14 jours : la check-list du devis d'artisan."
@@ -64,7 +64,7 @@ C'est un piège classique, et le mot choisi sur ton devis compte :
 
 ## Le client peut-il se rétracter après avoir signé ?
 
-Oui, dans certains cas. Le client a **14 jours** pour changer d'avis si le devis a été signé **à distance** (par e-mail, en ligne) ou **à son domicile après démarchage**. Il n'y a pas de rétractation si le devis est signé sur place dans tes locaux, ni pour les travaux d'urgence demandés par le client.
+Oui, dans certains cas. Le client a **14 jours** pour changer d'avis si le devis a été signé **à distance** (par e-mail, en ligne) ou **chez lui**, même s'il t'a demandé de venir. Dans ce second cas, tu ne peux pas non plus encaisser d'argent pendant les **7 premiers jours**, rappelle la [répression des fraudes](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vente-hors-etablissement-soyez-vigilant). Il n'y a pas de rétractation si le devis est signé sur place dans tes locaux, ni pour les travaux d'urgence demandés par le client.
 
 **Exemple :** un couvreur qui fait signer un devis de réfection de toiture dans le salon du client, après une visite technique, doit en principe attendre la fin de ce délai de 14 jours avant de commencer. Il ne peut démarrer plus tôt que si le client le demande expressément, par écrit. Même dans ce cas, le client peut encore se rétracter, mais il doit payer la part des travaux déjà réalisés.
 
@@ -92,4 +92,4 @@ Oui, s'il y a des déchets : le devis doit indiquer comment ils sont enlevés et
 
 ---
 
-*Sources consultées le 16 décembre 2026 : service-public.gouv.fr (fiche vérifiée le 16 octobre 2026), entreprendre.service-public.gouv.fr.*
+*Sources consultées le 16 décembre 2026 : service-public.gouv.fr (fiche vérifiée le 16 octobre 2026), entreprendre.service-public.gouv.fr. Mis à jour le 21 décembre 2026 avec la DGCCRF (devis signé chez le client).*
