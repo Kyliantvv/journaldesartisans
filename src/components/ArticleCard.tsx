@@ -2,10 +2,10 @@ import Link from 'next/link'
 import { EditorialMedia } from './EditorialMedia'
 import { CategoryLabel } from './CategoryLabel'
 import { getCategoryColor, getCategoryIcon } from '@/lib/categories'
-import { formatDate, readingTime } from '@/lib/format'
+import { readingTime } from '@/lib/format'
 import type { Post } from '@/lib/content'
 
-type CardPost = Pick<Post, 'slug' | 'title' | 'excerpt' | 'category' | 'publishedAt' | 'html' | 'image' | 'imageAlt'>
+type CardPost = Pick<Post, 'slug' | 'title' | 'excerpt' | 'category' | 'html' | 'image' | 'imageAlt'>
 
 export function ArticleCard({ post, showLabel = true }: { post: CardPost; showLabel?: boolean }) {
   return (
@@ -24,7 +24,7 @@ export function ArticleCard({ post, showLabel = true }: { post: CardPost; showLa
           {post.title}
         </h3>
         <p className="text-sm text-muted-foreground">
-          {[formatDate(post.publishedAt), `${readingTime(post.html)} min de lecture`].filter(Boolean).join(' · ')}
+          {readingTime(post.html)} min de lecture
         </p>
       </div>
     </Link>
