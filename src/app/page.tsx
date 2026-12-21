@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { getAllPosts, getAllGuides } from '@/lib/content'
-import { ArticleCard, ArticleRow } from '@/components/ArticleCard'
+import { ArticleCard, ArticleTile } from '@/components/ArticleCard'
 import { GuideCard } from '@/components/GuideCard'
 import { CategoryLabel } from '@/components/CategoryLabel'
 import { EditorialMedia } from '@/components/EditorialMedia'
@@ -23,13 +23,17 @@ export default async function Home() {
   const [posts, guides] = await Promise.all([getAllPosts(), getAllGuides()])
   const [une, ...rest] = posts
 
-  // One column per rubrique that has articles besides the une, in editorial order.
-  const columns = CATEGORY_SLUGS.map((slug) => ({
-    slug,
-    posts: rest.filter((p) => p.category === slug).slice(0, 3),
-  }))
-    .filter((c) => c.posts.length > 0)
-    .slice(0, 4)
+  const byCategory = CATEGORY_SLUGS.map((slug) => rest.filter((p) => p.category === slug))
+
+  // Latest article of up to four rubriques (besides the une), in editorial order.
+  const leads = byCategory.flatMap((list) => list.slice(0, 1)).slice(0, 4)
+
+  // Then a mix of the others, taking one article per rubrique in turn so none is left out.
+  const remaining = byCategory.map((list) => list.filter((p) => !leads.includes(p)))
+  const longest = Math.max(0, ...remaining.map((list) => list.length))
+  const more = Array.from({ length: longest }, (_, i) => remaining.flatMap((list) => list.slice(i, i + 1)))
+    .flat()
+    .slice(0, 6)
 
   return (
     <main>
@@ -69,29 +73,40 @@ export default async function Home() {
           </section>
         )}
 
-        {columns.length > 0 && (
+        {leads.length > 0 && (
           <section className="grid gap-10 py-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-7">
-            {columns.map(({ slug, posts: colPosts }) => {
-              const color = getCategoryColor(slug)
-              const [first, ...others] = colPosts
+            {leads.map((post) => {
+              const color = getCategoryColor(post.category)
               return (
-                <div key={slug}>
+                <div key={post.slug}>
                   <Link
-                    href={`/categorie/${slug}`}
+                    href={`/categorie/${post.category}`}
                     className="mb-4 block border-b-[3px] pb-2.5 text-sm font-extrabold uppercase tracking-wider hover:opacity-75"
                     style={{ color: color.text, borderColor: color.solid }}
                   >
-                    {getCategoryLabel(slug)}
+                    {getCategoryLabel(post.category)}
                   </Link>
-                  <ArticleCard post={first} showLabel={false} />
-                  <div className="mt-4">
-                    {others.map((p) => (
-                      <ArticleRow key={p.slug} post={p} />
-                    ))}
-                  </div>
+                  <ArticleCard post={post} showLabel={false} />
                 </div>
               )
             })}
+          </section>
+        )}
+
+        {more.length > 0 && (
+          <section className="border-t border-border py-10">
+            <div className="mb-6 flex items-end justify-between gap-4">
+              <h2 className="font-display text-3xl font-bold text-foreground">À lire aussi</h2>
+              <Link href="/blog" className="flex shrink-0 items-center gap-1 text-sm font-bold text-link hover:underline">
+                Tous les articles
+                <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
+              </Link>
+            </div>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
+              {more.map((post) => (
+                <ArticleTile key={post.slug} post={post} />
+              ))}
+            </div>
           </section>
         )}
       </div>

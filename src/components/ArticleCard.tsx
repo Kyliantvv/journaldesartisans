@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { EditorialMedia } from './EditorialMedia'
 import { CategoryLabel } from './CategoryLabel'
-import { getCategoryColor, getCategoryIcon } from '@/lib/categories'
+import { getCategoryColor, getCategoryIcon, getCategoryLabel } from '@/lib/categories'
 import { readingTime } from '@/lib/format'
 import type { Post } from '@/lib/content'
 
@@ -31,14 +31,30 @@ export function ArticleCard({ post, showLabel = true }: { post: CardPost; showLa
   )
 }
 
-/** Compact headline row, used under the first card of a rubrique column. */
-export function ArticleRow({ post }: { post: CardPost }) {
+/** Compact white tile with a small photo, for secondary articles laid out in a grid. */
+export function ArticleTile({ post }: { post: CardPost }) {
   return (
-    <Link href={`/blog/${post.slug}`} className="group block border-t border-border py-4">
-      <h3 className="font-display text-base font-semibold leading-snug text-foreground group-hover:text-link">
-        {post.title}
-      </h3>
-      <p className="mt-1 text-sm text-muted-foreground">{readingTime(post.html)} min de lecture</p>
+    <Link
+      href={`/blog/${post.slug}`}
+      className="hard-shadow hard-press group flex items-start gap-4 border border-border bg-card p-4"
+    >
+      <EditorialMedia
+        image={post.image}
+        alt={post.imageAlt}
+        Icon={getCategoryIcon(post.category)}
+        color={getCategoryColor(post.category)}
+        className="h-24 w-24 shrink-0 rounded-lg"
+        sizes="96px"
+      />
+      <div className="min-w-0">
+        <p className="text-xs font-bold uppercase tracking-wide" style={{ color: getCategoryColor(post.category).text }}>
+          {getCategoryLabel(post.category)}
+        </p>
+        <h3 className="mt-1.5 font-display text-base font-semibold leading-snug text-foreground group-hover:text-link">
+          {post.title}
+        </h3>
+        <p className="mt-1.5 text-sm text-muted-foreground">{readingTime(post.html)} min de lecture</p>
+      </div>
     </Link>
   )
 }
