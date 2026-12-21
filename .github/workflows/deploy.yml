@@ -4,12 +4,12 @@ on:
     branches: [main]
   # Lets anyone with write access redeploy from the Actions tab.
   workflow_dispatch:
-  # Rebuilds the site on publication days (Monday and Wednesday, early morning in
+  # Rebuilds the site on publication days (Monday, Wednesday and Friday, early morning in
   # France) so articles whose publishedAt has arrived go online. The second run is
   # a safety net: GitHub sometimes delays or drops a scheduled run.
   schedule:
-    - cron: "17 4 * * 1,3"
-    - cron: "47 7 * * 1,3"
+    - cron: "17 4 * * 1,3,5"
+    - cron: "47 7 * * 1,3,5"
 jobs:
   deploy:
     # Kylian's own pushes already deploy through the Vercel Git integration.
