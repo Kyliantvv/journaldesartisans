@@ -47,7 +47,7 @@ Automatique :
 - Temps de lecture, sitemap, flux RSS (`/feed.xml`).
 
 **Programmer un article** : mettre une date future dans `publishedAt`. Il reste invisible en ligne (mais visible
-avec `npm run dev`) jusqu'à ce jour-là. Le site est reconstruit automatiquement chaque lundi et mercredi matin
+avec `npm run dev`) jusqu'à ce jour-là. Le site est reconstruit automatiquement chaque lundi, mercredi et vendredi matin
 (`.github/workflows/deploy.yml`) : choisir une date qui tombe un de ces jours. Le dépôt est public, donc le
 texte est lisible sur GitHub avant sa sortie.
 
