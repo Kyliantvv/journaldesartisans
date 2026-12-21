@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Acompte artisan : quel montant et quand le demander ?"
 seoDescription: "Acompte de 20 à 30 %, règle des 7 jours pour un devis signé chez le client, échéancier de paiement, facture d'acompte : ce qu'un artisan doit savoir avant d'encaisser."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/acompte-artisan-combien-quand.jpg"
+imageAlt: "Main qui signe un document au stylo"
+imageCredit: "Photo : Jakub Żerdzicki / Unsplash"
 ---
 
 **En bref :** la loi ne fixe **ni minimum ni maximum** pour l'acompte sur des travaux courants. L'usage se situe **entre 20 et 30 %** du total. Il doit être prévu dans le **devis signé**. Attention au moment : si le devis est signé **chez ton client particulier**, tu ne peux rien encaisser pendant **7 jours**, même s'il t'a lui-même demandé de venir. Seule exception courante : le dépannage urgent.

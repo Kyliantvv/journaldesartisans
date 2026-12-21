@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Micro-entreprise bâtiment 2027 : étapes et cotisations"
 seoDescription: "Qualification obligatoire, décennale, guichet unique, cotisations à 21,2 %, Acre, TVA : comment ouvrir une micro-entreprise d'artisan du bâtiment en 2027."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/ouvrir-micro-entreprise-artisan-batiment.jpg"
+imageAlt: "Mains qui préparent de l'enduit avec deux spatules"
+imageCredit: "Photo : Sasun Bughdaryan / Unsplash"
 ---
 
 **En bref :** pour ouvrir une micro-entreprise dans le bâtiment, il te faut une **qualification** (diplôme ou trois ans d'expérience), une **assurance décennale** avant le premier chantier et une **inscription gratuite en ligne**. Tu paies ensuite **21,2 % de cotisations** sur ce que tu encaisses, plus une petite contribution pour la formation. Le plafond est de **83 600 €** par an pour des travaux. L'inscription prend une heure, mais la préparation demande quelques semaines.

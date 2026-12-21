@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Réception de chantier : PV, réserves et garanties"
 seoDescription: "Procès-verbal de réception, réserves, retenue de garantie de 5 %, garanties de 1, 2 et 10 ans : le mode d'emploi de la réception de travaux pour les artisans."
 relatedGuides: []
+image: "/images/articles/reception-chantier-garanties-artisan.jpg"
+imageAlt: "Main qui tient des clés devant l'entrée d'un logement"
+imageCredit: "Photo : Jakub Żerdzicki / Unsplash"
 ---
 
 **En bref :** la réception, c'est le moment où ton client **accepte les travaux**, avec ou sans réserves. Fais-la toujours par écrit, avec un **procès-verbal daté et signé**. C'est elle qui lance les garanties de **1 an, 2 ans et 10 ans**, qui transfère au client la garde de l'ouvrage et qui rend le solde plus facile à réclamer. Sans date de réception, tu ne sais pas quand tes garanties s'arrêtent.

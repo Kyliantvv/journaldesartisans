@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Client qui ne paie pas : que faire quand on est artisan ?"
 seoDescription: "Facture impayée : relance, mise en demeure, procédure simplifiée jusqu'à 5 000 €, injonction de payer. Les étapes, les délais et les coûts pour un artisan du bâtiment."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/client-qui-ne-paie-pas-artisan.jpg"
+imageAlt: "Pile de factures et de papiers"
+imageCredit: "Photo : Camilo Rueda López / Unsplash"
 ---
 
 **En bref :** commence par une **relance rapide**, puis envoie une **mise en demeure** en recommandé. Si le client ne bouge pas, deux solutions existent sans avocat : la **procédure simplifiée** avec un commissaire de justice (jusqu'à 5 000 €) et l'**injonction de payer** devant le tribunal (sans limite de montant). Face à un particulier, tu as en principe **deux ans** pour agir en justice. Face à une entreprise, c'est cinq ans.

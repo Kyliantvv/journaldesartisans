@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Calculer son taux horaire d'artisan : méthode et exemple"
 seoDescription: "Heures facturables, charges, rémunération, marge : la méthode simple pour calculer ton taux horaire d'artisan du bâtiment, avec un exemple chiffré à 56 € HT."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/calculer-taux-horaire-artisan.jpg"
+imageAlt: "Calculatrice et reçus posés sur une table en bois"
+imageCredit: "Photo : FIN / Unsplash"
 ---
 
 **En bref :** ton taux horaire, c'est **tout ce que ton entreprise te coûte en un an, ta rémunération comprise, divisé par les heures que tu peux vraiment facturer**, plus une marge. Le piège, ce sont les heures : un artisan seul en facture souvent **entre 1 100 et 1 400 par an**, pas 1 800. Dans notre exemple, cela donne **56 € HT** de l'heure. Avec toutes les heures travaillées au calcul, on aurait trouvé 31 €, et travaillé à perte.
