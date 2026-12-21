@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Quel statut pour un artisan : micro, EI, EURL ou SASU ?"
 seoDescription: "Micro-entreprise, entreprise individuelle, EURL ou SASU : comparaison des cotisations, des impôts et de la protection sociale, avec des exemples d'artisans du bâtiment."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/choisir-statut-artisan-micro-ei-eurl-sasu.jpg"
+imageAlt: "Menuisier qui travaille une planche dans son atelier"
+imageCredit: "Photo : Minh Đức / Unsplash"
 ---
 
 **En bref :** pour **démarrer seul avec peu de frais**, la micro-entreprise est la plus simple. Si tu as **beaucoup d'achats** (matériaux, véhicule, outillage), l'entreprise individuelle classique ou l'**EURL** sont souvent plus intéressantes, car tu déduis tes vraies dépenses. La **SASU** te donne une protection sociale proche de celle d'un salarié, mais elle coûte plus cher en cotisations. Dans tous les cas, tu peux changer plus tard.

@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Embaucher un apprenti dans le bâtiment : coût et aide"
 seoDescription: "Salaire minimum d'un apprenti du bâtiment, aide de 5 000 €, maître d'apprentissage, contrat et délais : le guide pour les artisans qui veulent former un jeune."
 relatedGuides: []
+image: "/images/articles/embaucher-apprenti-batiment.jpg"
+imageAlt: "Jeune homme qui utilise une scie électrique en extérieur"
+imageCredit: "Photo : Ryno Marais / Unsplash"
 ---
 
 **En bref :** un apprenti du bâtiment de moins de 18 ans coûte au minimum **40 % du Smic** la première année, soit environ **759 € brut par mois**. Pour un diplôme **jusqu'au niveau bac**, une entreprise de moins de 250 salariés peut recevoir **jusqu'à 5 000 €** la première année. Tu dois désigner un **maître d'apprentissage** et envoyer le contrat à Constructys, l'organisme du secteur, dans les **5 jours ouvrables** après le début.

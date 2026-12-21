@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Site internet d'artisan : est-ce utile, et que mettre ?"
 seoDescription: "Un site internet est-il utile pour un artisan ? Les pages à prévoir, les mentions légales obligatoires, les pièges des contrats et comment se faire trouver sur Google et les IA."
 relatedGuides: ["digitaliser-son-activite-artisan"]
+image: "/images/articles/site-internet-artisan-utile.jpg"
+imageAlt: "Personne devant un ordinateur portable, des papiers à la main"
+imageCredit: "Photo : SumUp / Unsplash"
 ---
 
 **En bref :** un site n'est **pas obligatoire**, et ta fiche Google passe avant. Mais il devient vite utile pour **montrer tes chantiers, rassurer et expliquer où tu interviens**. Cinq pages claires valent mieux que vingt pages creuses. N'oublie pas les **mentions légales** et ton **médiateur de la consommation**. Et avant de signer avec un prestataire, vérifie une chose : **le nom de domaine doit être à toi**.

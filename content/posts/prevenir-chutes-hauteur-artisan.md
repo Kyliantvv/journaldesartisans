@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Travail en hauteur : règles et sécurité pour les artisans"
 seoDescription: "Échelle interdite comme poste de travail, garde-corps entre 1 m et 1,10 m, échafaudage, harnais, subvention TOP BTP : les règles du travail en hauteur pour les artisans."
 relatedGuides: []
+image: "/images/articles/prevenir-chutes-hauteur-artisan.jpg"
+imageAlt: "Ouvrier casqué et équipé d'un harnais sur un échafaudage"
+imageCredit: "Photo : Paul Becker / Unsplash"
 ---
 
 **En bref :** une **échelle sert à monter, pas à travailler**. Dès qu'il y a un risque de chute, la priorité va aux protections collectives : **échafaudage, garde-corps, plateforme**. Le harnais vient en dernier recours. Ces règles valent aussi pour l'artisan **qui travaille seul**. Si tu as au moins un salarié, la subvention **TOP BTP** peut prendre en charge la moitié du prix de certains équipements.

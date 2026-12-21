@@ -8,6 +8,9 @@ author: "La rédaction"
 seoTitle: "Sous-traitance bâtiment : règles, TVA et documents"
 seoDescription: "Attestation de vigilance dès 5 000 €, accord du client, autoliquidation de la TVA, garantie de paiement : les règles de la sous-traitance pour les artisans du bâtiment."
 relatedGuides: []
+image: "/images/articles/sous-traitance-batiment-regles.jpg"
+imageAlt: "Deux couvreurs qui posent des tuiles sur un toit en pente"
+imageCredit: "Photo : Sergej / Unsplash"
 ---
 
 **En bref :** avant de confier une partie de ton chantier, tu dois **faire accepter le sous-traitant par ton client** et vérifier ses papiers. À partir de **5 000 € HT**, l'**attestation de vigilance** de l'Urssaf est obligatoire, à redemander tous les six mois. Dans le bâtiment, le sous-traitant facture **sans TVA** : c'est toi qui la déclares. Et face au client, tu restes responsable de tout le chantier.
