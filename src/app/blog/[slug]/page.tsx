@@ -9,6 +9,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CategoryLabel } from '@/components/CategoryLabel'
 import { EditorialByline } from '@/components/EditorialHeader'
 import { EditorialMedia } from '@/components/EditorialMedia'
+import { QuizCta } from '@/components/QuizCta'
 import { TableOfContents } from '@/components/TableOfContents'
 import { getCategoryLabel } from '@/lib/categories'
 import { articleJsonLd, faqJsonLd } from '@/lib/structured-data'
@@ -110,6 +111,8 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         )}
         <TableOfContents items={post.toc} />
         <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: post.html }} />
+
+        {post.category === 'visibilite' && <QuizCta className="mt-12" />}
 
         {relatedGuides.length > 0 && (
           <aside className="mt-12 border-t border-border pt-8">

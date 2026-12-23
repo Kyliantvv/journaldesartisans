@@ -6,6 +6,7 @@ import { ArticleCard } from '@/components/ArticleCard'
 import { GuideCard } from '@/components/GuideCard'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CategoryNav } from '@/components/CategoryNav'
+import { QuizCta } from '@/components/QuizCta'
 import { CATEGORY_SLUGS, getCategoryMeta } from '@/lib/categories'
 
 export const dynamicParams = false
@@ -64,6 +65,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         <div className="mb-10">
           <CategoryNav activeSlug={slug} />
         </div>
+        {slug === 'visibilite' && <QuizCta className="mb-10" />}
         {posts.length === 0 ? (
           <p className="rounded-lg bg-muted p-6 text-muted-foreground">
             Les premiers articles de cette rubrique arrivent bientôt. En attendant, jette un œil aux{' '}
