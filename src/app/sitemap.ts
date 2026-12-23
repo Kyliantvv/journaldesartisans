@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { getAllPosts, getAllGuides, getAllArtisans, getAllCategories } from '@/lib/content'
 import { SITE_URL as baseUrl } from '@/lib/site'
 import { getRealPartners } from '@/lib/partners'
+import { QUIZ_PATH } from '@/lib/visibility-quiz'
 
 function lastModified(updatedAt?: string, publishedAt?: string) {
   const value = updatedAt ?? publishedAt
@@ -31,6 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(artisans.length > 0
       ? [{ url: `${baseUrl}/annuaire`, changeFrequency: 'weekly' as const, priority: 0.7 }]
       : []),
+    { url: `${baseUrl}${QUIZ_PATH}`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/a-propos`, changeFrequency: 'yearly', priority: 0.4 },
     { url: `${baseUrl}/contact`, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/mentions-legales`, changeFrequency: 'yearly', priority: 0.1 },
