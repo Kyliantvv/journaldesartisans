@@ -16,7 +16,7 @@ import {
  * Les réponses restent dans l'onglet (sessionStorage) : le visiteur retrouve
  * son résultat en revenant d'un article, et rien n'est envoyé au serveur.
  */
-const STORAGE_KEY = 'test-visibilite'
+const STORAGE_KEY = 'quiz-visibilite'
 
 type QuizState = { step: number; answers: Answers }
 
@@ -54,7 +54,7 @@ function setState(next: QuizState) {
   try {
     sessionStorage.setItem(STORAGE_KEY, JSON.stringify(next))
   } catch {
-    // Stockage bloqué par le navigateur : le test marche quand même.
+    // Stockage bloqué par le navigateur : le quiz marche quand même.
   }
   listeners.forEach((listener) => listener())
 }
@@ -187,7 +187,7 @@ function Result({
 
   return (
     <>
-      <p className="text-sm font-bold text-muted-foreground">Ton score, d&apos;après tes réponses</p>
+      <p className="text-sm font-bold text-muted-foreground">Ton score au quiz, d&apos;après tes réponses</p>
       <h2 ref={headingRef} tabIndex={-1} className="mt-2 font-display font-bold outline-none">
         <span className="block text-6xl" style={{ color: level.color }}>
           {score}
@@ -234,7 +234,7 @@ function Result({
         </>
       ) : (
         <p className="mt-10 rounded-lg bg-muted p-5 leading-relaxed text-foreground">
-          Rien à corriger d&apos;après tes réponses, bravo. Refais le test dans quelques mois : les avis et les photos
+          Rien à corriger d&apos;après tes réponses, bravo. Refais le quiz dans quelques mois : les avis et les photos
           vieillissent vite.
         </p>
       )}
@@ -268,7 +268,7 @@ function Result({
         </>
       )}
 
-      <LegendWebBlock hasSite={hasSite} />
+      <LegendWebBlock hasSite={hasSite} missing={100 - score} />
 
       <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold">
         <button type="button" onClick={onBack} className="inline-flex items-center gap-1.5 py-2 text-link hover:underline">
@@ -291,10 +291,15 @@ function AdviceBody({
   advice: QuizResult['advices'][number]
   publishedSlugs: string[]
 }) {
-  const { title, text, link } = advice
+  const { title, text, link, gain } = advice
   return (
     <div className="min-w-0">
-      <p className="font-bold text-foreground">{title}</p>
+      <p className="font-bold text-foreground">
+        {title}{' '}
+        <span className="ml-1 inline-block whitespace-nowrap rounded-full bg-amber-100 px-2 py-0.5 text-xs font-bold text-amber-900">
+          {gain} points à gagner
+        </span>
+      </p>
       <p className="mt-1 leading-relaxed text-foreground/85">{text}</p>
       {link && publishedSlugs.includes(link.slug) && (
         <Link
@@ -310,17 +315,19 @@ function AdviceBody({
 }
 
 /** Suite commerciale, présentée comme telle. L'audit lit un site : sans site, on ne le propose pas. */
-function LegendWebBlock({ hasSite }: { hasSite: boolean }) {
+function LegendWebBlock({ hasSite, missing }: { hasSite: boolean; missing: number }) {
   return (
     <aside className="mt-10 rounded-xl bg-primary p-5 text-primary-foreground sm:p-7">
       <p className="text-sm font-bold text-accent">Proposé par Legend Web, l&apos;éditeur de ce journal</p>
       <h3 className="mt-2 font-display text-2xl font-bold">
-        {hasSite ? 'Fais analyser ton site pour de vrai' : 'Tu préfères te faire aider ?'}
+        {missing === 0 ? 'Et maintenant, un vrai audit de ton site ?' : `Besoin d’aide pour gagner ces ${missing} points ?`}
       </h3>
       <p className="mt-2 leading-relaxed text-slate-300">
+        {missing > 0 &&
+          'La fiche Google, les photos et les avis, tu peux t’en occuper seul. Pour le reste, une agence peut te faire gagner du temps : c’est le métier de Legend Web, sur Google et dans les IA. '}
         {hasSite
-          ? 'Ce test repose sur tes réponses : on n’a pas regardé ton site. L’audit gratuit de Legend Web, lui, l’analyse, pour Google et pour les IA. Il te demande l’adresse de ton site et ton e-mail, et tu reçois le rapport par e-mail.'
-          : 'Sans site, un audit de site ne te servirait à rien : commence par les conseils ci-dessus, tu peux les suivre toi-même. Si tu veux en parler, tu peux écrire à Legend Web, dont le métier est la visibilité sur Google et dans les IA.'}
+          ? 'Ce quiz repose sur tes réponses, on n’a pas regardé ton site. L’audit gratuit de Legend Web, lui, l’analyse : tu donnes l’adresse de ton site et ton e-mail, et tu reçois le rapport par e-mail.'
+          : 'Tu n’as pas encore de site, donc pas besoin d’audit : écris-leur si tu veux en parler.'}
       </p>
       <a
         href={hasSite ? 'https://legendweb.fr/audit-seo-gratuit' : 'https://legendweb.fr/contact'}

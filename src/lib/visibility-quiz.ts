@@ -1,7 +1,8 @@
 /**
- * Mini-test « Es-tu trouvable ? » : questions, barème et conseils.
+ * Quiz « Es-tu trouvable ? » : questions, barème et conseils.
  * Le score vient uniquement des réponses de l'artisan, rien n'est analysé.
- * Les points maximum de toutes les questions font 100.
+ * Les points maximum de toutes les questions font 100. Le quiz est exigeant, mais
+ * juste : chaque point perdu correspond à un conseil que l'artisan peut suivre.
  */
 
 export const QUIZ_PATH = '/outils/es-tu-trouvable'
@@ -48,23 +49,29 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: 'fiche',
     theme: 'fiche',
-    title: 'As-tu une fiche d’établissement Google ?',
-    help: 'C’est l’encadré avec tes horaires, ton téléphone et tes avis, qui apparaît aussi sur Google Maps.',
+    title: 'Où en est ta fiche d’établissement Google ?',
+    help: 'C’est l’encadré avec tes horaires, ton téléphone et tes avis, qui apparaît aussi sur Google Maps. Complète veut dire : validée, bon métier, communes, horaires, téléphone, services et description.',
     options: [
-      { id: 'complete', label: 'Oui, complète et à jour', points: 15 },
-      { id: 'partielle', label: 'Oui, mais incomplète ou pas à jour', points: 7 },
-      { id: 'non', label: 'Non, ou je ne sais pas', points: 0 },
+      { id: 'complete', label: 'Complète, et je l’ai relue ces 3 derniers mois', points: 9 },
+      { id: 'ancienne', label: 'Complète, mais je ne l’ai pas relue depuis longtemps', points: 5 },
+      { id: 'partielle', label: 'Il manque des informations', points: 2 },
+      { id: 'non', label: 'Je n’en ai pas, ou je ne sais pas', points: 0 },
     ],
-    strength: 'Ta fiche Google est complète et à jour.',
+    strength: 'Ta fiche Google est complète et relue récemment.',
     advice: {
       title: 'Complète ta fiche Google',
       text: 'Vérifie ton métier principal, tes communes d’intervention, tes horaires, ton téléphone et la liste de tes services. Google explique qu’une fiche complète et détaillée l’aide à la faire correspondre aux bonnes recherches.',
       link: FICHE_LINK,
     },
     adviceByOption: {
+      ancienne: {
+        title: 'Relis ta fiche Google une fois par trimestre',
+        text: 'Contrôle surtout ton téléphone, tes horaires et tes communes, puis ajoute les services que tu proposes depuis ta dernière visite. Un horaire faux ou un vieux numéro te fait perdre un appel sans que tu le saches.',
+        link: FICHE_LINK,
+      },
       non: {
         title: 'Crée ta fiche Google, c’est la priorité',
-        text: 'Elle est gratuite, et c’est elle qui peut te faire apparaître sur Google Maps. Cherche d’abord le nom de ton entreprise : une fiche existe peut-être déjà, il suffit alors de la revendiquer. Les photos et les avis viendront juste après.',
+        text: 'Elle est gratuite, et c’est elle qui peut te faire apparaître sur Google Maps. Cherche d’abord le nom de ton entreprise : une fiche existe peut-être déjà, il suffit alors de la revendiquer. Ajoute ensuite des photos de chantier et demande tes premiers avis.',
         link: FICHE_LINK,
       },
     },
@@ -72,12 +79,13 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: 'photos',
     theme: 'fiche',
-    title: 'As-tu ajouté des photos de chantier sur ta fiche ces 3 derniers mois ?',
+    title: 'De quand date ta dernière photo de chantier ajoutée sur ta fiche Google ?',
     skipIf: { question: 'fiche', option: 'non' },
     options: [
-      { id: 'oui', label: 'Oui', points: 6 },
-      { id: 'anciennes', label: 'J’ai des photos, mais plus anciennes', points: 3 },
-      { id: 'non', label: 'Non, aucune photo de mes chantiers', points: 0 },
+      { id: 'mois', label: 'Moins d’un mois', points: 5 },
+      { id: 'trimestre', label: 'Entre 1 et 3 mois', points: 3 },
+      { id: 'anciennes', label: 'Plus de 3 mois', points: 1 },
+      { id: 'non', label: 'Je n’ai mis aucune photo de chantier', points: 0 },
     ],
     strength: 'Tu montres tes chantiers récents sur ta fiche.',
     advice: {
@@ -87,19 +95,38 @@ export const QUESTIONS: QuizQuestion[] = [
     },
   },
   {
-    id: 'avis',
+    id: 'avis-nombre',
     theme: 'fiche',
-    title: 'Combien d’avis Google as-tu reçus ces 6 derniers mois ?',
+    title: 'Combien d’avis Google as-tu au total ?',
     skipIf: { question: 'fiche', option: 'non' },
     options: [
-      { id: 'cinq', label: '5 ou plus', points: 12 },
-      { id: 'quelques', label: 'Entre 1 et 4', points: 6 },
-      { id: 'zero', label: 'Aucun, ou je ne sais pas', points: 0 },
+      { id: 'cinquante', label: '50 ou plus', points: 6 },
+      { id: 'vingt', label: 'Entre 20 et 49', points: 4 },
+      { id: 'cinq', label: 'Entre 5 et 19', points: 2 },
+      { id: 'peu', label: 'Moins de 5, ou je ne sais pas', points: 0 },
+    ],
+    strength: 'Tu as un bon nombre d’avis.',
+    advice: {
+      title: 'Fais grimper ton nombre d’avis',
+      text: 'Google tient compte du nombre d’avis dans son classement local. Regarde combien en ont les trois premiers de ta commune : c’est ton vrai objectif. Tu peux aussi écrire à d’anciens clients, sans rien leur offrir en échange, car Google l’interdit.',
+      link: AVIS_LINK,
+    },
+  },
+  {
+    id: 'avis-recents',
+    theme: 'fiche',
+    title: 'De quand date ton dernier avis Google ?',
+    skipIf: { question: 'fiche', option: 'non' },
+    options: [
+      { id: 'mois', label: 'Moins d’un mois', points: 8 },
+      { id: 'trimestre', label: 'Entre 1 et 3 mois', points: 4 },
+      { id: 'annee', label: 'Entre 3 mois et 1 an', points: 1 },
+      { id: 'vieux', label: 'Plus d’un an, aucun avis, ou je ne sais pas', points: 0 },
     ],
     strength: 'Tu reçois des avis régulièrement.',
     advice: {
       title: 'Demande un avis à la fin de chaque chantier',
-      text: 'Envoie le lien direct de ta fiche par SMS le jour où tu termines, quand le client est content. Propose-le à tous tes clients, sans rien offrir en échange et sans dicter le texte. Google tient compte du nombre d’avis dans son classement local.',
+      text: 'Envoie le lien direct de ta fiche par SMS le jour où tu termines, quand le client est content. Propose-le à tous tes clients, sans dicter le texte. Des avis récents rassurent plus qu’une série qui s’arrête il y a deux ans.',
       link: AVIS_LINK,
     },
   },
@@ -109,14 +136,15 @@ export const QUESTIONS: QuizQuestion[] = [
     title: 'Réponds-tu aux avis que tu reçois ?',
     skipIf: { question: 'fiche', option: 'non' },
     options: [
-      { id: 'tous', label: 'Oui, à tous ou presque', points: 5 },
-      { id: 'parfois', label: 'De temps en temps', points: 2 },
+      { id: 'semaine', label: 'À tous, dans la semaine', points: 5 },
+      { id: 'tous', label: 'À tous, mais souvent en retard', points: 3 },
+      { id: 'parfois', label: 'À quelques-uns seulement', points: 1 },
       { id: 'non', label: 'Non, ou je n’ai pas encore d’avis', points: 0 },
     ],
-    strength: 'Tu réponds à tes avis.',
+    strength: 'Tu réponds vite à tous tes avis.',
     advice: {
-      title: 'Réponds à tous tes avis, même les bons',
-      text: 'Deux phrases suffisent : un merci et un mot sur le chantier. Pour un avis négatif, reste calme et propose une solution. Les futurs clients lisent surtout ta façon de répondre.',
+      title: 'Réponds à tous tes avis dans la semaine',
+      text: 'Même aux bons : deux phrases suffisent, un merci et un mot sur le chantier. Pour un avis négatif, reste calme et propose une solution. Les futurs clients lisent aussi ta façon de répondre.',
       link: AVIS_LINK,
     },
   },
@@ -126,14 +154,14 @@ export const QUESTIONS: QuizQuestion[] = [
     title: 'As-tu un site internet pour ton entreprise ?',
     help: 'Une page Facebook ou Instagram ne compte pas comme un site.',
     options: [
-      { id: 'jour', label: 'Oui, et il est à jour', points: 12 },
-      { id: 'ancien', label: 'Oui, mais il est ancien ou pas à jour', points: 6 },
+      { id: 'jour', label: 'Oui, mis à jour ces 6 derniers mois', points: 6 },
+      { id: 'ancien', label: 'Oui, mais personne n’y a touché depuis plus longtemps', points: 2 },
       { id: 'non', label: 'Non', points: 0 },
     ],
     strength: 'Tu as un site à jour.',
     advice: {
       title: 'Remets ton site à jour',
-      text: 'Commence par ce qui fait perdre des clients : téléphone, communes, services que tu ne fais plus. Ajoute ensuite quelques chantiers récents avec photos.',
+      text: 'Commence par ce qui fait perdre des clients : téléphone, communes, services que tu ne fais plus. Ajoute ensuite tes derniers chantiers avec photos.',
       link: SITE_LINK,
     },
     adviceByOption: {
@@ -145,39 +173,62 @@ export const QUESTIONS: QuizQuestion[] = [
     },
   },
   {
-    id: 'contenu',
+    id: 'pages',
     theme: 'site',
-    title: 'Ton site dit-il clairement ton métier, tes communes et montre-t-il tes chantiers ?',
+    title: 'Ton site a-t-il une page pour chacun de tes grands types de travaux ?',
+    help: 'Par exemple, pour un plombier : une page dépannage, une page salle de bain, une page chauffage.',
     skipIf: { question: 'site', option: 'non' },
     options: [
-      { id: 'tout', label: 'Oui, les trois', points: 9 },
-      { id: 'partie', label: 'Seulement une partie', points: 4 },
+      { id: 'toutes', label: 'Oui, une page détaillée pour chacun', points: 8 },
+      { id: 'liste', label: 'Non, une seule page liste tout', points: 2 },
+      { id: 'non', label: 'Mes travaux ne sont pas détaillés, ou je ne sais pas', points: 0 },
+    ],
+    strength: 'Chaque type de travaux a sa page sur ton site.',
+    advice: {
+      title: 'Crée une page par grand type de travaux',
+      text: 'Un client cherche « rénovation salle de bain », pas « plomberie générale ». Sur chaque page, explique ce que tu fais, montre un ou deux chantiers et réponds aux questions qu’on te pose au téléphone : délais, étapes, garanties.',
+      link: SITE_LINK,
+    },
+  },
+  {
+    id: 'communes',
+    theme: 'site',
+    title: 'Ton site montre-t-il dans quelles communes tu travailles ?',
+    skipIf: { question: 'site', option: 'non' },
+    options: [
+      { id: 'chantiers', label: 'Oui, avec des chantiers réalisés et leur commune', points: 6 },
+      { id: 'liste', label: 'Oui, mais juste une liste de communes', points: 2 },
       { id: 'non', label: 'Non, ou je ne sais pas', points: 0 },
     ],
-    strength: 'Ton site dit clairement ce que tu fais et où.',
+    strength: 'Ton site prouve où tu travailles, avec de vrais chantiers.',
     advice: {
-      title: 'Précise tes services et tes communes sur ton site',
-      text: 'Fais une page par grand type de travaux, avec les communes où tu te déplaces vraiment et des photos de tes chantiers. Évite les pages vides copiées pour chaque ville : elles n’aident ni les clients, ni Google.',
+      title: 'Présente tes chantiers avec leur commune',
+      text: 'Une photo, la commune, les travaux faits et la durée : cinq lignes suffisent, sans l’adresse ni le nom du client. C’est plus convaincant qu’une liste de villes. Évite les pages vides copiées pour chaque ville : elles n’aident ni les clients, ni Google.',
       link: SITE_LINK,
     },
   },
   {
     id: 'indexe',
     theme: 'site',
-    title: 'Quand tu tapes « site:tonsite.fr » dans Google, tes pages apparaissent-elles ?',
+    title: 'Quand tu tapes « site:tonsite.fr » dans Google, que vois-tu ?',
     help: 'Remplace tonsite.fr par ton adresse, sans espace après les deux-points. Tu peux faire l’essai maintenant.',
     skipIf: { question: 'site', option: 'non' },
     options: [
-      { id: 'oui', label: 'Oui, je vois mes pages', points: 7 },
-      { id: 'non', label: 'Non, rien ne sort', points: 0 },
+      { id: 'toutes', label: 'Toutes mes pages importantes', points: 5 },
+      { id: 'partie', label: 'Seulement une partie', points: 2 },
+      { id: 'non', label: 'Rien ne sort', points: 0 },
       { id: 'inconnu', label: 'Je n’ai pas vérifié', points: 0 },
     ],
-    strength: 'Google connaît bien ton site.',
+    strength: 'Google affiche bien tes pages importantes.',
     advice: {
       title: 'Vérifie que Google connaît ton site',
       text: 'Tape « site: » suivi de l’adresse de ton site dans Google. Si tes pages sortent, c’est bon signe. Pour une réponse sûre, utilise la Search Console, l’outil gratuit de Google.',
     },
     adviceByOption: {
+      partie: {
+        title: 'Cherche pourquoi il manque des pages dans Google',
+        text: 'Cette recherche ne montre pas toujours tout. Vérifie donc chaque page importante avec l’outil d’inspection de la Search Console, gratuit : il dit si Google la connaît et, sinon, pourquoi. Pense aussi à faire un lien vers ces pages depuis ton accueil.',
+      },
       non: {
         title: 'Cherche pourquoi Google n’affiche pas ton site',
         text: 'Un site très récent peut simplement ne pas encore être passé en revue. Sinon, il est peut-être bloqué par un réglage. L’outil d’inspection de la Search Console, gratuit, t’indique la raison. Demande aussi à la personne qui gère ton site.',
@@ -185,16 +236,34 @@ export const QUESTIONS: QuizQuestion[] = [
     },
   },
   {
+    id: 'mobile',
+    theme: 'site',
+    title: 'Sur un téléphone, ton site s’affiche-t-il vite et peut-on t’appeler en un clic ?',
+    help: 'Fais l’essai en coupant le wifi, comme un client dans la rue.',
+    skipIf: { question: 'site', option: 'non' },
+    options: [
+      { id: 'deux', label: 'Oui, les deux', points: 4 },
+      { id: 'un', label: 'Un seul des deux', points: 1 },
+      { id: 'non', label: 'Non, ou je n’ai pas essayé', points: 0 },
+    ],
+    strength: 'Ton site marche bien sur téléphone.',
+    advice: {
+      title: 'Rends ton site rapide et pratique sur téléphone',
+      text: 'Mets ton numéro en haut de chaque page, sous forme de bouton qui lance l’appel. Si l’affichage traîne, les photos trop lourdes sont souvent en cause. PageSpeed Insights, l’outil gratuit de Google, te dit ce qui ralentit.',
+      link: SITE_LINK,
+    },
+  },
+  {
     id: 'coherence',
     theme: 'ailleurs',
-    title: 'Ton nom, ton téléphone et ton métier sont-ils les mêmes partout en ligne ?',
+    title: 'Ton nom, ton téléphone et ton métier sont-ils identiques partout en ligne ?',
     help: 'Fiche Google, site, Facebook, annuaires…',
     options: [
-      { id: 'oui', label: 'Oui, j’ai vérifié', points: 10 },
-      { id: 'presque', label: 'À peu près, il reste d’anciennes infos', points: 5 },
-      { id: 'inconnu', label: 'Non, ou je ne sais pas', points: 0 },
+      { id: 'verifie', label: 'Oui, j’ai tout vérifié ces 6 derniers mois', points: 8 },
+      { id: 'pense', label: 'Je pense que oui, sans avoir vérifié', points: 3 },
+      { id: 'non', label: 'Non, ou je ne sais pas', points: 0 },
     ],
-    strength: 'Tes informations sont les mêmes partout.',
+    strength: 'Tes informations sont les mêmes partout, et tu l’as vérifié.',
     advice: {
       title: 'Mets les mêmes informations partout',
       text: 'Cherche le nom de ton entreprise, puis ton numéro de téléphone, dans Google. Note chaque page où une information est fausse ou ancienne, et corrige-les une par une. Des informations contradictoires font hésiter les clients, et peuvent tromper les IA.',
@@ -202,18 +271,18 @@ export const QUESTIONS: QuizQuestion[] = [
     },
   },
   {
-    id: 'annuaires',
+    id: 'mentions',
     theme: 'ailleurs',
-    title: 'D’autres sites sérieux parlent-ils de ton entreprise ?',
-    help: 'Annuaire professionnel, liste des artisans RGE, site d’un fournisseur, mairie, presse locale…',
+    title: 'Combien d’autres sites sérieux parlent de ton entreprise ?',
+    help: 'Liste des artisans RGE, organisation professionnelle, site d’un fournisseur, mairie, presse locale…',
     options: [
-      { id: 'plusieurs', label: 'Oui, plusieurs', points: 8 },
-      { id: 'un', label: 'Oui, un seul', points: 4 },
-      { id: 'non', label: 'Non, ou je ne sais pas', points: 0 },
+      { id: 'trois', label: '3 ou plus', points: 8 },
+      { id: 'un', label: '1 ou 2', points: 3 },
+      { id: 'non', label: 'Aucun, ou je ne sais pas', points: 0 },
     ],
-    strength: 'D’autres sites sérieux parlent de toi.',
+    strength: 'Plusieurs sites sérieux parlent de toi.',
     advice: {
-      title: 'Fais parler de toi sur 2 ou 3 sites sérieux',
+      title: 'Fais parler de toi sur au moins 3 sites sérieux',
       text: 'Commence par le plus simple : ton fournisseur, ton organisation professionnelle, la mairie, un club que tu soutiens. Un beau chantier peut aussi intéresser la presse locale. Vise quelques sites de confiance, pas cinquante annuaires inconnus.',
       link: IA_LINK,
     },
@@ -221,18 +290,19 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: 'google',
     theme: 'resultats',
-    title: 'Quand tu cherches ton métier et ta commune sur Google, te trouves-tu ?',
+    title: 'Quand tu cherches ton métier et ta commune sur Google, où sors-tu ?',
     help: 'Par exemple « plombier Angers ». Fais l’essai en navigation privée, pour que ton historique ne fausse pas le résultat.',
     options: [
-      { id: 'premiere', label: 'Oui, sur la carte ou en première page', points: 8 },
-      { id: 'loin', label: 'Oui, mais plus loin', points: 4 },
-      { id: 'non', label: 'Non, je ne me vois pas', points: 0 },
+      { id: 'trois', label: 'Dans les 3 premiers de la carte', points: 9 },
+      { id: 'premiere', label: 'En première page, mais plus bas', points: 4 },
+      { id: 'loin', label: 'Plus loin, il faut me chercher', points: 1 },
+      { id: 'non', label: 'Je ne me vois pas', points: 0 },
       { id: 'jamais', label: 'Je n’ai jamais essayé', points: 0 },
     ],
-    strength: 'On te trouve sur Google avec ton métier et ta commune.',
+    strength: 'Tu sors dans les 3 premiers de la carte dans ta commune.',
     advice: {
-      title: 'Refais la recherche dans deux mois',
-      text: 'Note ta place aujourd’hui avec ton métier et tes trois communes principales, corrige d’abord les points ci-dessus, puis recommence. Google classe les entreprises locales selon la pertinence, la distance et la notoriété : le résultat change selon l’endroit d’où l’on cherche.',
+      title: 'Compare-toi aux trois premiers de la carte',
+      text: 'Regarde leurs avis, leurs photos et leurs services : l’écart avec ta fiche te dit quoi travailler. Corrige-le, puis refais la recherche dans deux mois. Google classe selon la pertinence, la distance et la notoriété : ta place change donc selon l’endroit d’où l’on cherche.',
       link: FICHE_LINK,
     },
     adviceByOption: {
@@ -246,14 +316,15 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: 'ia',
     theme: 'resultats',
-    title: 'Quand on demande un artisan de ton métier et de ta commune à ChatGPT ou Gemini, es-tu cité ?',
+    title: 'Demande un artisan de ton métier dans ta commune à ChatGPT, puis à Gemini : es-tu cité ?',
     help: 'Par exemple : « Quel couvreur me conseilles-tu à Limoges ? »',
     options: [
-      { id: 'oui', label: 'Oui, je suis cité', points: 8 },
-      { id: 'non', label: 'Non, je ne suis pas cité', points: 0 },
+      { id: 'deux', label: 'Oui, par les deux', points: 8 },
+      { id: 'une', label: 'Par une seule', points: 3 },
+      { id: 'non', label: 'Par aucune', points: 0 },
       { id: 'jamais', label: 'Je n’ai jamais essayé', points: 0 },
     ],
-    strength: 'Au moins une IA cite ton entreprise.',
+    strength: 'ChatGPT et Gemini citent ton entreprise.',
     advice: {
       title: 'Donne aux IA de quoi parler de toi',
       text: 'Elles s’appuient sur ce qu’elles trouvent en ligne : sites, fiches, avis, annuaires. Des informations claires et identiques partout augmentent tes chances. Personne ne peut te garantir une place dans leurs réponses, et elles changent d’une fois à l’autre.',
@@ -263,6 +334,36 @@ export const QUESTIONS: QuizQuestion[] = [
       jamais: {
         title: 'Pose la question à ChatGPT et à Gemini',
         text: 'Demande-leur un artisan de ton métier dans ta commune, plusieurs fois et avec des mots différents. Note qui est cité et, si elles sont données, les sources utilisées. Ce sont souvent les sites où il est utile d’apparaître.',
+        link: IA_LINK,
+      },
+    },
+  },
+  {
+    id: 'ia-infos',
+    theme: 'resultats',
+    title: 'Et si tu demandes à ChatGPT ce qu’il sait de ton entreprise ?',
+    help: 'Donne-lui le nom exact et ta commune, puis vérifie ton métier, ton téléphone et tes services.',
+    options: [
+      { id: 'juste', label: 'Tout est juste', points: 5 },
+      { id: 'erreurs', label: 'Il me connaît, avec des erreurs ou des oublis', points: 2 },
+      { id: 'inconnu', label: 'Il ne me connaît pas', points: 0 },
+      { id: 'jamais', label: 'Je n’ai jamais essayé', points: 0 },
+    ],
+    strength: 'ChatGPT décrit correctement ton entreprise.',
+    advice: {
+      title: 'Aide ChatGPT à savoir qui tu es',
+      text: 'S’il ne trouve rien, c’est souvent qu’il y a peu d’informations claires sur toi en ligne. Écris une vraie page « Qui sommes-nous » avec ton nom, ton métier, tes communes et tes qualifications, et vérifie que ton site ne bloque pas OAI-SearchBot, le robot de recherche de ChatGPT.',
+      link: IA_LINK,
+    },
+    adviceByOption: {
+      erreurs: {
+        title: 'Corrige les erreurs à la source',
+        text: 'Demande à ChatGPT d’où vient l’information fausse, puis va la corriger sur le site en question : annuaire, vieille page, ancienne fiche. Refais l’essai quelques semaines plus tard.',
+        link: IA_LINK,
+      },
+      jamais: {
+        title: 'Vérifie ce que ChatGPT dit de toi',
+        text: 'Demande-lui ce qu’il sait de ton entreprise, avec son nom exact et ta commune. Contrôle ton métier, ton téléphone et tes services. Si quelque chose est faux, corrige-le sur le site d’où vient l’information.',
         link: IA_LINK,
       },
     },
@@ -294,15 +395,21 @@ export type Level = { min: number; label: string; text: string; color: string }
 /** Du plus haut au plus bas. */
 export const LEVELS: Level[] = [
   {
-    min: 70,
-    label: 'Tu as de bonnes bases',
-    text: 'D’après tes réponses, un client a de bonnes chances de tomber sur toi. Garde le rythme : c’est la régularité qui compte.',
+    min: 80,
+    label: 'Tu es bien trouvable',
+    text: 'D’après tes réponses, tu fais ce qu’il faut. Garde le rythme : c’est la régularité qui compte.',
     color: '#166534',
   },
   {
-    min: 40,
-    label: 'Tu es sur la bonne voie',
-    text: 'D’après tes réponses, on peut te trouver, mais des clients peuvent encore passer à côté. Quelques actions simples peuvent aider.',
+    min: 60,
+    label: 'Tu as des bases solides',
+    text: 'D’après tes réponses, on peut te trouver, mais il reste des points à corriger pour passer devant.',
+    color: '#4d7c0f',
+  },
+  {
+    min: 35,
+    label: 'Des clients peuvent passer à côté de toi',
+    text: 'D’après tes réponses, tu as commencé, mais il manque encore plusieurs choses pour qu’on te trouve facilement.',
     color: '#b45309',
   },
   {
@@ -318,8 +425,8 @@ export type QuizResult = {
   level: Level
   themes: { id: ThemeId; label: string; points: number; max: number }[]
   strengths: string[]
-  /** Conseils, du plus utile au moins utile. */
-  advices: (Advice & { id: string })[]
+  /** Conseils, du plus utile au moins utile. `gain` : points à récupérer ; leur somme fait 100 − score. */
+  advices: (Advice & { id: string; gain: number })[]
 }
 
 export function computeResult(answers: Answers): QuizResult {
@@ -353,6 +460,6 @@ export function computeResult(answers: Answers): QuizResult {
         (a, b) =>
           Number(a.theme === 'resultats') - Number(b.theme === 'resultats') || lostPoints(b) - lostPoints(a)
       )
-      .map((q) => ({ id: q.id, ...(q.adviceByOption?.[answers[q.id]] ?? q.advice) })),
+      .map((q) => ({ id: q.id, gain: lostPoints(q), ...(q.adviceByOption?.[answers[q.id]] ?? q.advice) })),
   }
 }

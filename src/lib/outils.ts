@@ -7,7 +7,7 @@ export type Outil = {
   /** Une phrase : ce que l'artisan obtient. */
   description: string
   icon: LucideIcon
-  /** Pastille au-dessus du titre, ex. « Calculateur », « Mini-test », « Modèle ». */
+  /** Pastille au-dessus du titre, ex. « Calculateur », « Quiz », « Modèle ». */
   type: string
   couleur: { soft: string; text: string }
 }
@@ -43,10 +43,10 @@ export const OUTILS: Outil[] = [
   },
   {
     slug: 'es-tu-trouvable',
-    titre: 'Es-tu trouvable sur Google et dans les IA ?',
-    description: 'Quelques questions, un score sur 100 et tes trois priorités.',
+    titre: 'Quiz\u00a0: es-tu trouvable sur Google et dans les IA\u00a0?',
+    description: '15 questions exigeantes, un score sur 100 et tes trois priorités.',
     icon: Radar,
-    type: 'Mini-test',
+    type: 'Quiz',
     couleur: { soft: '#f3e8ff', text: '#6b21a8' },
   },
 ]

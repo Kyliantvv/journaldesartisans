@@ -9,10 +9,10 @@ import { SITE_NAME, SITE_URL } from '@/lib/site'
 import { faqJsonLd, PUBLISHER } from '@/lib/structured-data'
 import { maxPoints, QUESTIONS, QUIZ_PATH, THEMES } from '@/lib/visibility-quiz'
 
-const TITLE = 'Es-tu trouvable sur Google et dans les IA ?'
-const SEO_TITLE = 'Test gratuit : ton entreprise d’artisan est-elle trouvable ?'
+const TITLE = 'Quiz\u00a0: es-tu trouvable sur Google et dans les IA\u00a0?'
+const SEO_TITLE = 'Quiz gratuit : ton entreprise d’artisan est-elle trouvable ?'
 const DESCRIPTION =
-  'Fiche Google, avis, site, annuaires, ChatGPT : réponds à 11 questions maximum et reçois un score sur 100 avec des conseils concrets pour ton entreprise.'
+  'Fiche Google, avis, site, annuaires, ChatGPT : 15 questions exigeantes, un score sur 100 et des conseils concrets pour qu’on trouve ton entreprise.'
 
 export const metadata: Metadata = {
   title: { absolute: SEO_TITLE },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 
 const FAQ: FaqItem[] = [
   {
-    question: 'Est-ce que ce test analyse mon site ou ma fiche Google ?',
+    question: 'Est-ce que ce quiz analyse mon site ou ma fiche Google ?',
     answer:
       'Non. Le score est calculé uniquement à partir de tes réponses. On ne visite pas ton site, on ne consulte pas ta fiche Google et on n’interroge aucune IA. Plus tes réponses sont honnêtes, plus les conseils te seront utiles.',
   },
@@ -50,7 +50,7 @@ export default async function EsTuTrouvablePage() {
         data={{
           '@context': 'https://schema.org',
           '@type': 'WebApplication',
-          name: `${TITLE} Le mini-test du ${SITE_NAME}`,
+          name: `${TITLE} ${SITE_NAME}`,
           url: `${SITE_URL}${QUIZ_PATH}`,
           description: DESCRIPTION,
           applicationCategory: 'BusinessApplication',
@@ -62,14 +62,14 @@ export default async function EsTuTrouvablePage() {
       />
       {faq && <JsonLd data={faq} />}
       <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-        <Breadcrumbs items={[{ name: 'Outils', href: '/outils' }, { name: 'Es-tu trouvable ?' }]} />
+        <Breadcrumbs items={[{ name: 'Outils', href: '/outils' }, { name: 'Quiz : es-tu trouvable ?' }]} />
         <h1 className="mt-6 font-display text-3xl font-bold leading-tight text-foreground sm:text-[2.6rem]">{TITLE}</h1>
         <p className="mt-3 text-lg leading-relaxed text-foreground/80">
-          Réponds à quelques questions sur ton entreprise : tu obtiens un score sur 100 et les trois choses à faire en
+          {QUESTIONS.length} questions exigeantes sur ton entreprise, un score sur 100 et les trois choses à faire en
           premier. C&apos;est gratuit, sans e-mail à laisser.
         </p>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          Le score vient seulement de tes réponses, on n&apos;analyse pas ton site. Ce journal est{' '}
+          C&apos;est un quiz, pas un audit : le score vient seulement de tes réponses, on n&apos;analyse pas ton site. Ce journal est{' '}
           <Link href="/a-propos" className="font-semibold text-link underline underline-offset-2">
             édité par Legend Web
           </Link>
@@ -79,14 +79,14 @@ export default async function EsTuTrouvablePage() {
         <VisibilityQuiz publishedSlugs={posts.map((p) => p.slug)} />
         <noscript>
           <p className="mt-4 rounded-lg bg-card p-5">
-            Le test a besoin de JavaScript pour fonctionner. Active-le dans ton navigateur, puis recharge la page.
+            Le quiz a besoin de JavaScript pour fonctionner. Active-le dans ton navigateur, puis recharge la page.
           </p>
         </noscript>
 
         <div className={PROSE_CLASSES}>
           <h2>Comment le score est-il calculé ?</h2>
           <p>
-            Le test compte 100 points, répartis sur quatre sujets. C&apos;est un barème de la rédaction, fait pour
+            Le quiz compte 100 points, répartis sur quatre sujets. C&apos;est un barème de la rédaction, fait pour
             t&apos;aider à choisir tes priorités : ce n&apos;est pas une note de Google.
           </p>
           <ul>
@@ -103,6 +103,12 @@ export default async function EsTuTrouvablePage() {
             zéro. Une réponse « je ne sais pas » vaut aussi zéro : c&apos;est un point à vérifier.
           </p>
 
+          <p>
+            Le quiz est volontairement exigeant : avoir une fiche ou un site ne suffit pas, il faut qu&apos;ils soient
+            complets et à jour. Ne t&apos;inquiète donc pas d&apos;un score moyen. Chaque point perdu correspond à un
+            conseil affiché dans ton résultat, avec le nombre de points à gagner.
+          </p>
+
           <h2>Questions fréquentes</h2>
           {FAQ.map(({ question, answer }) => (
             <div key={question}>
@@ -112,11 +118,12 @@ export default async function EsTuTrouvablePage() {
           ))}
           <hr />
           <p className="text-sm text-muted-foreground">
-            Sources consultées le 23 décembre 2026 :{' '}
+            Sources consultées le 24 décembre 2026 :{' '}
             <a href="https://support.google.com/business/answer/7091?hl=fr">
               conseils de Google sur le classement local
             </a>
             ,{' '}
+            <a href="https://support.google.com/business/answer/3474122?hl=fr">ses règles sur les avis</a>,{' '}
             <a href="https://support.google.com/webmasters/answer/9012289?hl=fr">
               aide de la Search Console sur l&apos;inspection d&apos;URL
             </a>
