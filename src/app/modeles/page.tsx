@@ -3,6 +3,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { JsonLd } from '@/components/JsonLd'
 import { ModeleCard } from '@/components/ModeleCard'
 import { formatDate } from '@/lib/format'
+import { shareMetadata } from '@/lib/metadata'
 import { MODELES, MODELES_CHECKED_AT, MODELES_PATH } from '@/lib/modeles'
 import { SITE_URL } from '@/lib/site'
 
@@ -15,8 +16,7 @@ export const metadata: Metadata = {
   title: { absolute: SEO_TITLE },
   description: DESCRIPTION,
   alternates: { canonical: MODELES_PATH },
-  openGraph: { url: MODELES_PATH, title: SEO_TITLE, description: DESCRIPTION },
-  twitter: { card: 'summary_large_image', title: SEO_TITLE, description: DESCRIPTION },
+  ...shareMetadata({ path: MODELES_PATH, title: SEO_TITLE, description: DESCRIPTION }),
 }
 
 export default function ModelesPage() {

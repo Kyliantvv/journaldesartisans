@@ -10,6 +10,7 @@ import { CopyText } from '@/components/CopyText'
 import { JsonLd } from '@/components/JsonLd'
 import { getPostBySlug } from '@/lib/content'
 import { formatDate } from '@/lib/format'
+import { OPEN_GRAPH_BASE } from '@/lib/metadata'
 import { getModele, MODELES, MODELES_CHECKED_AT, MODELES_PATH } from '@/lib/modeles'
 import { PROSE_CLASSES } from '@/lib/prose'
 import { SITE_URL } from '@/lib/site'
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: title },
     description,
     alternates: { canonical: url },
-    openGraph: { url, title, description },
+    openGraph: { ...OPEN_GRAPH_BASE, type: 'website', url, title, description },
     twitter: { card: 'summary_large_image', title, description },
   }
 }
