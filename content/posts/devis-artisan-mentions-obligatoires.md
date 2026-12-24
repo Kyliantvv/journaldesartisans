@@ -6,7 +6,7 @@ publishedAt: "2026-12-16"
 updatedAt: "2026-12-21"
 author: "La rédaction"
 seoTitle: "Devis artisan : mentions obligatoires et règles en 2027"
-seoDescription: "Devis obligatoire pour les dépannages, mentions à faire figurer, attestation décennale jointe, déchets, acompte ou arrhes, rétractation de 14 jours : la check-list du devis d'artisan."
+seoDescription: "Devis obligatoire ou non, mentions à faire figurer, attestation décennale, déchets, acompte ou arrhes, rétractation de 14 jours : la check-list de l'artisan."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/devis-artisan-mentions-obligatoires.jpg"
 imageAlt: "Professionnel qui trace un plan sur une table, avec une règle"
@@ -54,7 +54,7 @@ Oui, mais seulement si tu **préviens le client avant**. En général, le devis 
 
 C'est un piège classique, et le mot choisi sur ton devis compte :
 
-| | Acompte | Arrhes |
+| Situation | Acompte | Arrhes |
 | --- | --- | --- |
 | Engagement | Ferme, des deux côtés | Chacun peut se dédire |
 | Si le client annule | Il reste redevable de la totalité, en principe | Il perd les arrhes versées |

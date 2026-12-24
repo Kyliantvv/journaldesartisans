@@ -3,10 +3,10 @@ title: "Fiche Google d'artisan : la créer et la remplir pas à pas"
 category: "visibilite"
 excerpt: "Nom, catégorie, zone d'intervention, photos, avis : comment créer et bien remplir ta fiche d'établissement Google pour apparaître sur la carte quand un client cherche un artisan près de chez lui."
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Fiche Google artisan : créer et optimiser son profil"
-seoDescription: "Créer sa fiche d'établissement Google quand on est artisan : nom sans mots-clés, bonne catégorie, zone desservie sans adresse, photos de chantiers, avis. Le guide pas à pas et les erreurs à éviter."
+seoDescription: "Créer sa fiche Google d'artisan : nom sans mots-clés, bonne catégorie, zone desservie, photos de chantiers, avis. Le pas à pas et les erreurs à éviter."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/fiche-google-artisan-pas-a-pas.jpg"
 imageAlt: "Mains qui cherchent un lieu sur une carte affichée sur un smartphone"
@@ -76,7 +76,7 @@ Ajoute-en régulièrement, par exemple **deux ou trois à chaque fin de chantier
 
 ## Étape 7 : faire vivre la fiche avec des avis
 
-Les avis sont le moteur de la fiche. Demande un avis à **chaque client satisfait**, avec le lien direct que Google te fournit, et **réponds à tous les avis**. On a tout détaillé dans [comment répondre aux avis Google](/blog/repondre-avis-google-artisan), avec des exemples de réponses et ce qui est interdit.
+Les avis sont le moteur de la fiche. Demande un avis à **chaque client** (Google interdit de ne solliciter que les clients satisfaits), avec le lien direct que Google te fournit, et **réponds à tous les avis**. On a tout détaillé dans [comment répondre aux avis Google](/blog/repondre-avis-google-artisan), avec des exemples de réponses et ce qui est interdit.
 
 ## Les erreurs qui font perdre des clients
 

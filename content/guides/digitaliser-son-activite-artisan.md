@@ -1,10 +1,10 @@
 ---
 title: "Digitaliser son activité d'artisan : le guide pas à pas"
 excerpt: "Fiche Google, avis, site, devis et factures, réseaux sociaux, IA : par quoi commencer pour être trouvé par les clients et gagner du temps, sans y passer tes soirées."
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Digitaliser son activité d'artisan : par où commencer"
-seoDescription: "Fiche d'établissement Google, avis clients, site internet, logiciel de devis et facture électronique, réseaux sociaux, visibilité dans les IA : le guide pas à pas pour les artisans."
+seoDescription: "Fiche Google, avis clients, site internet, devis et facture électronique, réseaux sociaux, IA : le guide pas à pas pour digitaliser son activité d'artisan."
 relatedPosts: ["repondre-avis-google-artisan", "5-outils-gestion-artisan", "facturation-electronique-artisans"]
 image: "/images/articles/digitaliser-son-activite-artisan.jpg"
 imageAlt: "Ouvrier en gilet jaune qui consulte son téléphone sur un chantier"
@@ -31,7 +31,7 @@ Ce qu'il faut remplir, au minimum :
 
 ## Étape 2 : comment avoir des avis clients ?
 
-Les avis sont la première chose que regarde un client qui hésite entre deux artisans. La règle d'or : **demande un avis à chaque fin de chantier réussi**, avec un lien direct envoyé par SMS. Et **réponds à tous les avis**, y compris les négatifs.
+Les avis sont la première chose que regarde un client qui hésite entre deux artisans. La règle d'or : **demande un avis à la fin de chaque chantier**, avec un lien direct envoyé par SMS. Et **réponds à tous les avis**, y compris les négatifs.
 
 On a écrit un article complet avec des exemples de réponses et les règles à respecter : [comment répondre aux avis Google quand on est artisan](/blog/repondre-avis-google-artisan).
 
@@ -55,7 +55,7 @@ Un site simple de quelques pages suffit : accueil, prestations, réalisations, c
 
 Avoir une fiche et un site ne suffit pas toujours : encore faut-il qu'ils sortent quand un client cherche. C'est le **référencement** (SEO). Et depuis peu, une partie des clients ne passe même plus par Google : ils demandent directement à ChatGPT, Gemini ou Perplexity « un bon menuisier près de chez moi ». On parle alors de **GEO**, l'art d'être cité par les IA.
 
-Ces outils s'appuient sur des informations **cohérentes et répétées** à plusieurs endroits : même nom, même adresse, même téléphone et même métier sur ta fiche Google, ton site, les annuaires (Pages Jaunes, [l'annuaire du Journal](/annuaire)…) et les sites d'avis.
+Ces outils s'appuient sur des informations **cohérentes et répétées** à plusieurs endroits : même nom, même adresse, même téléphone et même métier sur ta fiche Google, ton site, les annuaires (Pages Jaunes, annuaire de ta CMA…) et les sites d'avis.
 
 Pour savoir où tu en es, tu peux commencer par taper toi-même ton métier et ta ville dans Google et dans ChatGPT, et regarder qui ressort. Des outils spécialisés font ce diagnostic plus finement : par exemple [Legend Web](https://legendweb.fr), l'éditeur de ce journal, propose de mesurer la visibilité d'une entreprise sur Google et dans les IA. D'autres solutions existent, comme les audits proposés par certaines CMA ou par des consultants indépendants.
 
@@ -75,7 +75,7 @@ Certaines **régions et CMA** financent une partie des dépenses numériques des
 
 ### Par quoi commencer si je n'ai qu'une heure ?
 
-Crée ou complète ta fiche d'établissement Google, ajoute cinq photos de chantiers, et envoie un lien d'avis à tes trois derniers clients satisfaits.
+Crée ou complète ta fiche d'établissement Google, ajoute cinq photos de chantiers, et envoie un lien d'avis à tes trois derniers clients.
 
 ### Faut-il payer pour apparaître sur Google ?
 
@@ -91,4 +91,4 @@ Si ton logiciel actuel n'est pas relié à une plateforme agréée, oui, avant l
 
 ---
 
-*Guide mis à jour le 16 décembre 2026. Le Journal des Artisans est édité par Legend Web.*
+*Guide mis à jour le 24 décembre 2026. Le Journal des Artisans est édité par Legend Web.*

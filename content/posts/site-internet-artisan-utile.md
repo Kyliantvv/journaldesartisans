@@ -6,7 +6,7 @@ publishedAt: "2027-01-08"
 updatedAt: "2027-01-08"
 author: "La rédaction"
 seoTitle: "Site internet d'artisan : est-ce utile, et que mettre ?"
-seoDescription: "Un site internet est-il utile pour un artisan ? Les pages à prévoir, les mentions légales obligatoires, les pièges des contrats et comment se faire trouver sur Google et les IA."
+seoDescription: "Un site est-il utile pour un artisan ? Les pages à prévoir, les mentions légales, les pièges des contrats et comment être trouvé sur Google et dans les IA."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/site-internet-artisan-utile.jpg"
 imageAlt: "Personne devant un ordinateur portable, des papiers à la main"
@@ -73,7 +73,7 @@ Ajoute deux choses :
 
 ## Le faire soi-même ou payer quelqu'un ?
 
-| | Le faire toi-même | Passer par un prestataire |
+| Critère | Le faire toi-même | Passer par un prestataire |
 | --- | --- | --- |
 | Avantage | Peu cher, tu modifies quand tu veux | Gain de temps, résultat plus soigné |
 | Inconvénient | Plusieurs soirées de travail | Plus cher, qualité très variable |

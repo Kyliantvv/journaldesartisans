@@ -6,7 +6,7 @@ publishedAt: "2026-01-28"
 updatedAt: "2026-12-16"
 author: "La rédaction"
 seoTitle: "Réforme RGE 2026-2027 : contrôles, sanctions, VAE"
-seoDescription: "Arrêté du 23 juin 2026, sous-traitance au 1er janvier 2027, RGE par l'expérience au 1er mars 2027 : toutes les évolutions du label RGE expliquées simplement aux artisans."
+seoDescription: "Contrôles renforcés, sous-traitance au 1er janvier 2027, RGE par l'expérience au 1er mars 2027 : la réforme du label RGE expliquée simplement aux artisans."
 relatedGuides: ["devenir-artisan-rge-guide-complet"]
 image: "/images/articles/rge-obligations-2026.jpg"
 imageAlt: "Installateur qui pose un panneau solaire sur un toit"

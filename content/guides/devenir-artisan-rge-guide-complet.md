@@ -1,10 +1,10 @@
 ---
 title: "Devenir artisan RGE : le guide complet, étape par étape"
 excerpt: "Choisir sa qualification, suivre la formation FEEBat, monter le dossier, passer les audits : tout le parcours pour obtenir le label RGE, avec les nouveautés 2027."
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Devenir artisan RGE en 2027 : étapes, formation, audits"
-seoDescription: "Le parcours complet pour obtenir le label RGE : choix de l'organisme (Qualibat, Qualit'EnR, Qualifelec), formation FEEBat RENOPERF, dossier, audits, renouvellement et RGE par l'expérience."
+seoDescription: "Obtenir le label RGE étape par étape : choix de l'organisme, formation FEEBat RENOPERF, dossier, audits, renouvellement et nouvelle voie par l'expérience."
 relatedPosts: ["rge-obligations-2026", "maprimerenov-2027-ce-qui-change-artisans", "5-aides-financieres-artisans-2026"]
 image: "/images/articles/devenir-artisan-rge-guide-complet.jpg"
 imageAlt: "Mains gantées qui fixent un rail et des câbles sur un toit en tuiles"
@@ -77,7 +77,7 @@ Environ **quatre ans**, avec des audits de suivi pendant cette période. Au reno
 
 ## Le RGE vaut-il le coup avec la fin de MaPrimeRénov' par geste ?
 
-C'est la vraie question pour 2027. MaPrimeRénov' ne devrait plus financer que les rénovations d'ampleur, mais le RGE reste exigé pour ces chantiers globaux, pour l'éco-prêt à taux zéro et pour les primes CEE, qui prennent le relais des aides par geste. Le label reste donc un passage obligé pour travailler dans la rénovation énergétique aidée. On détaille ces changements dans [MaPrimeRénov' 2027 : ce qui change pour les artisans](/blog/maprimerenov-2027-ce-qui-change-artisans).
+C'est la vraie question pour 2027. MaPrimeRénov' ne finance plus que les rénovations d'ampleur, mais le RGE reste exigé pour ces chantiers globaux, pour l'éco-prêt à taux zéro et pour les primes CEE, qui prennent le relais des aides par geste. Le label reste donc un passage obligé pour travailler dans la rénovation énergétique aidée. On détaille ces changements dans [MaPrimeRénov' 2027 : ce qui change pour les artisans](/blog/maprimerenov-2027-ce-qui-change-artisans).
 
 ## Questions fréquentes
 
@@ -99,4 +99,4 @@ Le sous-traitant qui réalise les travaux doit être RGE. Et à partir du 1er ja
 
 ---
 
-*Guide mis à jour le 16 décembre 2026. Sources : Capeb, Qualit'EnR, Selectra, service-public.gouv.fr.*
+*Guide mis à jour le 24 décembre 2026. Sources : Capeb, Qualit'EnR, Selectra, service-public.gouv.fr.*

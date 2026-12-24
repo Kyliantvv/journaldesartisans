@@ -6,7 +6,7 @@ publishedAt: "2026-12-28"
 updatedAt: "2026-12-28"
 author: "La rédaction"
 seoTitle: "Acompte artisan : quel montant et quand le demander ?"
-seoDescription: "Acompte de 20 à 30 %, règle des 7 jours pour un devis signé chez le client, échéancier de paiement, facture d'acompte : ce qu'un artisan doit savoir avant d'encaisser."
+seoDescription: "Acompte de 20 à 30 %, règle des 7 jours pour un devis signé chez le client, échéancier, facture d'acompte : ce qu'un artisan doit savoir avant d'encaisser."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/acompte-artisan-combien-quand.jpg"
 imageAlt: "Main qui signe un document au stylo"

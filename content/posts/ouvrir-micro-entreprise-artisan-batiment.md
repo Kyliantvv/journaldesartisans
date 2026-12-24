@@ -56,7 +56,7 @@ Elle **n'est plus automatique**. Il faut :
 
 Tu déclares chaque mois ou chaque trimestre ce que tu as **encaissé**, même si c'est zéro. Pour un artisan qui vend des travaux :
 
-| | Taux |
+| Ce que tu paies | Taux |
 | --- | --- |
 | Cotisations sociales | 21,2 % |
 | Contribution à la formation | 0,3 % |
