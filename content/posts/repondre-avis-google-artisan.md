@@ -3,10 +3,10 @@ title: "Avis Google : comment y répondre (et en obtenir plus) quand on est arti
 category: "visibilite"
 excerpt: "Merci, excuses, mise au point : comment répondre à un avis Google positif ou négatif, comment en demander sans enfreindre les règles, et ce que tu risques avec de faux avis."
 publishedAt: "2026-02-03"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Répondre aux avis Google quand on est artisan : méthode"
-seoDescription: "Avis positif ou négatif : exemples de réponses pour artisans, comment demander des avis sans enfreindre les règles de Google, et les sanctions prévues pour les faux avis."
+seoDescription: "Avis positif ou négatif : des exemples de réponses pour artisans, comment demander des avis dans les règles, et les sanctions prévues pour les faux avis."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/repondre-avis-google-artisan.jpg"
 imageAlt: "Homme en chemise blanche qui utilise son smartphone"
@@ -62,7 +62,7 @@ Si un avis est diffamatoire, tu peux aussi agir en justice, mais c'est long et c
 
 ## Comment obtenir plus d'avis sans enfreindre les règles ?
 
-Le meilleur moment, c'est **juste après la fin du chantier**, quand le client est content. Concrètement :
+Le meilleur moment, c'est **juste après la fin du chantier**. Demande à **tous** tes clients, pas seulement aux plus contents. Concrètement :
 
 - récupère le **lien direct** vers ta fiche depuis ton profil d'établissement Google (option « Demander des avis ») ;
 - envoie-le **par SMS** le jour même, avec un message personnel ;
@@ -104,7 +104,7 @@ Réponds poliment que tu ne retrouves pas de chantier à ce nom et invite la per
 
 ### Je n'ai pas encore de fiche Google, par où commencer ?
 
-Crée ton profil d'établissement gratuitement sur Google, complète-le (horaires, zone d'intervention, photos de chantiers), puis demande un avis à tes trois derniers clients satisfaits. Tu peux aussi t'inscrire dans [l'annuaire des artisans](/annuaire).
+Crée ton profil d'établissement gratuitement sur Google, complète-le (horaires, zone d'intervention, photos de chantiers), puis demande un avis à tes trois derniers clients. Tout est expliqué dans notre article sur la [fiche Google pas à pas](/blog/fiche-google-artisan-pas-a-pas).
 
 ---
 

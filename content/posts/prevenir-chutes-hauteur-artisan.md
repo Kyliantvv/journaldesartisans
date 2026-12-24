@@ -6,7 +6,7 @@ publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 author: "La rédaction"
 seoTitle: "Travail en hauteur : règles et sécurité pour les artisans"
-seoDescription: "Échelle interdite comme poste de travail, garde-corps entre 1 m et 1,10 m, échafaudage, harnais, subvention TOP BTP : les règles du travail en hauteur pour les artisans."
+seoDescription: "Échelle interdite comme poste de travail, garde-corps, échafaudage, harnais, subvention TOP BTP : les règles du travail en hauteur pour les artisans."
 relatedGuides: []
 image: "/images/articles/prevenir-chutes-hauteur-artisan.jpg"
 imageAlt: "Ouvrier casqué et équipé d'un harnais sur un échafaudage"

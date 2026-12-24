@@ -3,10 +3,10 @@ title: "Artisans : comment être recommandé par ChatGPT et les autres IA ?"
 category: "visibilite"
 excerpt: "Près d'un Français sur deux utilise l'IA générative, d'abord pour chercher des informations. Comment ces outils choisissent les artisans qu'ils recommandent, et ce que tu peux faire pour en faire partie."
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Être recommandé par ChatGPT quand on est artisan"
-seoDescription: "ChatGPT, Gemini, Perplexity : comment les IA choisissent les artisans qu'elles citent, et 6 actions concrètes pour être recommandé (fiche Google, avis, site, annuaires, cohérence des infos)."
+seoDescription: "Comment ChatGPT, Gemini et Perplexity choisissent les artisans qu'ils citent, et 6 actions concrètes pour être recommandé : fiche Google, avis, site, annuaires."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/etre-cite-par-chatgpt-artisan.jpg"
 imageAlt: "Personne qui tape une question sur son smartphone"
@@ -54,7 +54,7 @@ Un site simple, mais qui dit clairement **qui tu es, ce que tu fais, où tu inte
 
 ### 5. Des mentions ailleurs que chez toi
 
-Un article dans la presse locale sur un beau chantier, une interview dans le bulletin de ta CMA, une inscription dans des annuaires sérieux ([comme le nôtre](/annuaire)), un label ou une qualification visible (RGE, Qualibat…) : ce sont autant de sources indépendantes qui confirment que ton entreprise existe et travaille bien.
+Un article dans la presse locale sur un beau chantier, une interview dans le bulletin de ta CMA, une inscription dans des annuaires sérieux (Pages Jaunes, fédérations, organismes de qualification), un label ou une qualification visible (RGE, Qualibat…) : ce sont autant de sources indépendantes qui confirment que ton entreprise existe et travaille bien.
 
 ### 6. Tester régulièrement
 

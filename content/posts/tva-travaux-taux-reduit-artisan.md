@@ -3,10 +3,10 @@ title: "TVA à 5,5 %, 10 % ou 20 % : quel taux pour quels travaux ?"
 category: "gestion"
 excerpt: "Rénovation énergétique, amélioration, neuf, chaudière gaz : le bon taux de TVA selon les travaux, et la mention qui remplace l'attestation du client depuis 2025."
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Taux de TVA travaux 2026 : 5,5 %, 10 % ou 20 % ?"
-seoDescription: "TVA 5,5 % rénovation énergétique, 10 % amélioration et entretien, 20 % neuf et chaudières fossiles : les règles pour les artisans, et la mention sur devis qui remplace l'attestation depuis 2025."
+seoDescription: "5,5 % pour la rénovation énergétique, 10 % pour l'amélioration et l'entretien, 20 % pour le neuf : quel taux de TVA facturer, et la mention à mettre au devis."
 relatedGuides: ["devenir-artisan-rge-guide-complet"]
 image: "/images/articles/tva-travaux-taux-reduit-artisan.jpg"
 imageAlt: "Cuisine en rénovation, meubles protégés par des bâches"
@@ -21,7 +21,7 @@ Le taux de 5,5 % est réservé à la **rénovation énergétique**. D'après [im
 
 - à l'**isolation thermique** (murs, toiture, planchers, portes d'entrée donnant sur l'extérieur, volets isolants) ;
 - aux équipements de **chauffage et d'eau chaude à énergie renouvelable** (pompe à chaleur, chauffe-eau thermodynamique ou solaire, poêle à bois…) ;
-- à la **VMC double flux** ;
+- à la **ventilation** performante (double flux, ou simple flux hygroréglable) ;
 - à la **régulation** et à l'individualisation des frais de chauffage ;
 - à l'**entretien** des chaudières à très haute performance énergétique ;
 - et aux travaux **induits**, indispensables à ces travaux (par exemple refaire une partie de l'électricité pour poser une pompe à chaleur).
@@ -92,4 +92,4 @@ Oui, depuis le 1er mars 2025, la fourniture et la pose de chaudières pouvant ut
 
 ---
 
-*Sources consultées le 16 décembre 2026 : impots.gouv.fr, Capeb, Code général des impôts (articles 278-0 bis A et 279-0 bis).*
+*Sources consultées le 24 décembre 2026 : impots.gouv.fr, Capeb, Code général des impôts (articles 278-0 bis A et 279-0 bis).*

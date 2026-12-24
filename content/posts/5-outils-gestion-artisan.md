@@ -6,7 +6,7 @@ publishedAt: "2025-12-18"
 updatedAt: "2026-12-16"
 author: "La rédaction"
 seoTitle: "5 outils de gestion pour artisans : devis, planning, compta"
-seoDescription: "Logiciel de devis et facture compatible facture électronique, planning chantier, photos, comptabilité, prise de rendez-vous : les 5 outils qui font gagner du temps aux artisans, et comment les choisir."
+seoDescription: "Devis et factures, planning, photos de chantier, comptabilité, rendez-vous en ligne : 5 outils qui font gagner du temps aux artisans, et comment les choisir."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/5-outils-gestion-artisan.jpg"
 imageAlt: "Mains sur un ordinateur portable au milieu des outils d'un atelier"
@@ -31,7 +31,7 @@ Parce que c'est là que tu perds le plus de temps, et bientôt de l'argent si tu
 3. Fonctionne-t-il bien **sur téléphone**, pour faire un devis chez le client ?
 4. Peux-tu **exporter tes données** si tu changes d'outil ?
 
-Il existe des logiciels pensés pour le bâtiment, comme Obat, Tolteck ou Batappli, et des outils plus généralistes. On ne recommande pas un nom en particulier : teste deux ou trois versions d'essai avec un vrai devis de ton métier avant de t'engager. La liste officielle des plateformes agréées est publiée sur [entreprendre.service-public.gouv.fr](https://entreprendre.service-public.gouv.fr/actualites/A18759). Pour tout comprendre sur le calendrier, lis notre article sur [la facturation électronique](/blog/facturation-electronique-artisans).
+Il existe des logiciels pensés pour le bâtiment, comme Obat, Tolteck ou Batappli, et des outils plus généralistes. On ne recommande pas un nom en particulier : teste deux ou trois versions d'essai avec un vrai devis de ton métier avant de t'engager. La liste officielle des plateformes agréées est publiée sur [impots.gouv.fr](https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees). Pour tout comprendre sur le calendrier, lis notre article sur [la facturation électronique](/blog/facturation-electronique-artisans).
 
 ## 2. Comment organiser son planning de chantiers ?
 

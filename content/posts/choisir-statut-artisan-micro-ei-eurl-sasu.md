@@ -6,7 +6,7 @@ publishedAt: "2027-01-04"
 updatedAt: "2027-01-04"
 author: "La rédaction"
 seoTitle: "Quel statut pour un artisan : micro, EI, EURL ou SASU ?"
-seoDescription: "Micro-entreprise, entreprise individuelle, EURL ou SASU : comparaison des cotisations, des impôts et de la protection sociale, avec des exemples d'artisans du bâtiment."
+seoDescription: "Micro-entreprise, entreprise individuelle, EURL ou SASU : cotisations, impôts et protection sociale comparés, avec des exemples d'artisans du bâtiment."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/choisir-statut-artisan-micro-ei-eurl-sasu.jpg"
 imageAlt: "Menuisier qui travaille une planche dans son atelier"
@@ -17,7 +17,7 @@ imageCredit: "Photo : Minh Đức / Unsplash"
 
 ## Les quatre statuts en un tableau
 
-| | Micro-entreprise | EI classique | EURL | SASU |
+| Critère | Micro-entreprise | EI classique | EURL | SASU |
 | --- | --- | --- | --- | --- |
 | Création | En ligne, sans statuts | En ligne, sans statuts | Statuts et annonce légale | Statuts et annonce légale |
 | Cotisations | 21,2 % du chiffre d'affaires | Environ 35 à 45 % du revenu | Environ 35 à 45 % du revenu | Environ 65 à 75 % du salaire net |

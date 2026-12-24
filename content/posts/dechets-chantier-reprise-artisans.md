@@ -3,17 +3,17 @@ title: "Déchets de chantier : où les déposer, combien ça coûte, et ce qui p
 category: "reglementation"
 excerpt: "Reprise sans frais des déchets triés, éco-contributions en hausse, refonte de la filière bâtiment encore en suspens : le point pour les artisans, et les bons réflexes dès maintenant."
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Déchets de chantier artisan : reprise, coûts et REP 2027"
-seoDescription: "Filière REP bâtiment (PMCB) : reprise sans frais des déchets triés, matériaux matures et non matures, hausse des éco-contributions, mention des déchets sur le devis. Ce que les artisans doivent savoir."
+seoDescription: "Où déposer ses déchets de chantier, ce qui est repris sans frais s'il est trié, et ce que la refonte de la REP bâtiment pourrait changer en 2027."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/dechets-chantier-reprise-artisans.jpg"
 imageAlt: "Pelleteuse devant des tas de gravats et de ferraille"
 imageCredit: "Photo : Marek Studzinski / Unsplash"
 ---
 
-**En bref :** depuis 2023, une filière dite « REP bâtiment » (ou REP PMCB) organise la reprise des déchets de chantier, financée par une **éco-contribution** payée sur les matériaux neufs. Aujourd'hui, les déchets **triés** peuvent être repris **sans frais** dans les points de collecte partenaires des éco-organismes. Une **refonte** de la filière est prévue pour 2027 : elle rendrait la reprise **payante pour le bois, les métaux, les gravats et le plâtre**, mais elle la garderait gratuite pour les isolants, plastiques et vitrages. À la mi-décembre 2026, les textes ne semblaient pas encore publiés : vérifie auprès de ton point de collecte avant chaque gros chantier.
+**En bref :** depuis 2023, une filière dite « REP bâtiment » (ou REP PMCB) organise la reprise des déchets de chantier, financée par une **éco-contribution** payée sur les matériaux neufs. Aujourd'hui, les déchets **triés** peuvent être repris **sans frais** dans les points de collecte partenaires des éco-organismes. Une **refonte** de la filière est prévue pour 2027 : elle rendrait la reprise **payante pour le bois, les métaux, les gravats et le plâtre**, mais elle la garderait gratuite pour les isolants, plastiques et vitrages. Au 16 décembre 2026, les textes n'étaient pas publiés : vérifie auprès de ton point de collecte avant chaque gros chantier.
 
 ## C'est quoi la REP bâtiment ?
 
@@ -49,9 +49,9 @@ Prévoir deux ou trois big-bags étiquetés dans le fourgon ou sur le chantier s
 
 ## Qu'est-ce qui pourrait changer en 2027 ?
 
-Le gouvernement a annoncé en février 2026 une refondation de la filière, détaillée par [Maire-info](https://www.maire-info.com/da©chets/filiere-rep-du-batiment-le-gouvernement-annonce-enfin-son-scenario-de-refondation-article-30518). Son idée centrale : distinguer deux familles de matériaux.
+Le gouvernement a annoncé en février 2026 une refondation de la filière, détaillée par [Maire-info](https://www.maire-info.com/dechets/filiere-rep-du-batiment-le-gouvernement-annonce-enfin-son-scenario-de-refondation-article-30518). Son idée centrale : distinguer deux familles de matériaux.
 
-| | Matériaux « matures » | Matériaux « non matures » |
+| Point comparé | Matériaux « matures » | Matériaux « non matures » |
 | --- | --- | --- |
 | Exemples | Gravats et inertes, bois, métaux, plâtre | Laines minérales, plastiques, verre plat, membranes bitumineuses |
 | Reprise prévue | Payante | Sans frais |
@@ -59,11 +59,11 @@ Le gouvernement a annoncé en février 2026 une refondation de la filière, dét
 
 D'après la Capeb, la gratuité de reprise des petits volumes de matériaux « matures » ne serait maintenue que jusqu'à fin 2026. L'organisation a vivement contesté ce point : plus d'un millier d'entreprises artisanales ont répondu à la consultation publique pour défendre la [reprise sans frais](https://www.capeb.fr/actualites/dechets-du-batiment-les-artisans-disent-non-a-la-fin-de-la-reprise-sans-frais).
 
-**Où en est-on ?** Fin septembre 2026, aucun décret ni arrêté n'était publié au Journal officiel, selon Projet Celsius, et les agréments actuels des éco-organismes courent jusqu'au 31 décembre 2027. Tant que les nouveaux textes ne sont pas publiés, ce sont les règles actuelles qui s'appliquent. On mettra cet article à jour dès leur parution.
+**Où en est-on ?** Au 16 décembre 2026, aucun décret ni arrêté n'était publié, selon [Projet Celsius](https://projetcelsius.com/blog/rep-pmcb-refonte-2027/). Le ministre a proposé un texte de compromis le 14 décembre, sans date de publication. Les agréments actuels des éco-organismes courent jusqu'au 31 décembre 2027. Tant que les nouveaux textes ne sont pas publiés, ce sont les règles actuelles qui s'appliquent. On mettra cet article à jour dès leur parution.
 
 ## Et les éco-contributions, elles augmentent ?
 
-Oui, pour une partie des matériaux. Ecomaison a augmenté ses barèmes au 1er juillet 2026 sur les matériaux non matures, de +30 % à +72 % selon les produits. Par exemple, l'éco-contribution sur la laine de roche est passée d'environ 34 € à 58 € la tonne, d'après Projet Celsius. Tes négoces ont dû t'en informer par courrier. Sur les matériaux matures, les éco-contributions devraient au contraire baisser si la refonte entre en vigueur.
+Oui, pour une partie des matériaux. Ecomaison a augmenté ses barèmes au 1er juillet 2026 sur les matériaux non matures, de +30 % à +72 % selon les produits. Par exemple, l'éco-contribution sur la laine de roche est passée d'environ 34 € à 58 € la tonne, et elle monte à 66,70 € au 1er janvier 2027, d'après Projet Celsius. Tes négoces ont dû t'en informer par courrier. Sur les matériaux matures, les éco-contributions devraient au contraire baisser si la refonte entre en vigueur.
 
 **Conseil :** vérifie que tes prix de fournitures dans ton logiciel de devis sont à jour, surtout sur les isolants.
 
@@ -97,4 +97,4 @@ Oui. Même avec de petits volumes, un tri simple (bois, plâtre, gravats, le res
 
 ---
 
-*Sources consultées le 16 décembre 2026 : Maire-info (24 février 2026), Capeb (mai et juin 2026), Projet Celsius (septembre-octobre 2026), service-public.gouv.fr. La refonte de la filière étant en cours, cet article sera mis à jour.*
+*Sources consultées le 24 décembre 2026 : Maire-info (24 février 2026), Capeb (mai et juin 2026), Projet Celsius (décembre 2026), service-public.gouv.fr. La refonte de la filière étant en cours, cet article sera mis à jour.*
