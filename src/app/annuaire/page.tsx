@@ -6,6 +6,7 @@ import { ArtisanCard } from '@/components/ArtisanCard'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { Icon } from '@/components/Icon'
 import { getMetierIcon } from '@/lib/metiers'
+import { shareMetadata } from '@/lib/metadata'
 
 const TITLE = 'Annuaire des artisans en France par métier et région'
 const DESCRIPTION =
@@ -18,7 +19,7 @@ export function generateMetadata(): Metadata {
     title: { absolute: TITLE },
     description: DESCRIPTION,
     alternates: { canonical: '/annuaire' },
-    openGraph: { url: '/annuaire', title: TITLE, description: DESCRIPTION },
+    ...shareMetadata({ path: '/annuaire', title: TITLE, description: DESCRIPTION }),
     ...(isEmpty && { robots: { index: false, follow: true } }),
   }
 }
@@ -33,12 +34,7 @@ export default function AnnuairePage() {
       <div className="mb-10 mt-4">
         <h1 className="font-display text-3xl font-bold text-foreground sm:text-4xl">Annuaire des artisans</h1>
         <p className="mt-2 max-w-2xl text-muted-foreground">
-          Trouvez un artisan de confiance près de chez vous. Vous êtes artisan et souhaitez y
-          figurer ?{' '}
-          <Link href="/contact" className="font-bold text-link hover:underline">
-            Écrivez-nous
-          </Link>
-          .
+          Les artisans du bâtiment, par métier et par région.
         </p>
       </div>
 
@@ -84,7 +80,7 @@ export default function AnnuairePage() {
 
       <p className="mt-12 flex items-center gap-2 text-sm text-muted-foreground">
         <MapPin className="h-4 w-4 shrink-0" strokeWidth={2} />
-        Besoin de conseils pour développer votre activité ? Consultez nos{' '}
+        Besoin de conseils pour développer ton activité ? Consulte nos{' '}
         <Link href="/guides" className="font-bold text-link hover:underline">
           guides
         </Link>{' '}

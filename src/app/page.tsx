@@ -5,10 +5,13 @@ import { getAllPosts, getAllGuides } from '@/lib/content'
 import { ArticleCard, ArticleTile } from '@/components/ArticleCard'
 import { GuideCard } from '@/components/GuideCard'
 import { CategoryLabel } from '@/components/CategoryLabel'
+import { JsonLd } from '@/components/JsonLd'
 import { EditorialMedia } from '@/components/EditorialMedia'
 import { CATEGORY_SLUGS, getCategoryColor, getCategoryIcon, getCategoryLabel } from '@/lib/categories'
 import { readingTime } from '@/lib/format'
-import { SITE_DESCRIPTION, SITE_NAME } from '@/lib/site'
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/site'
+import { PUBLISHER } from '@/lib/structured-data'
+import { shareMetadata } from '@/lib/metadata'
 
 const TITLE = `${SITE_NAME} : aides, réglementation et gestion pour artisans`
 
@@ -16,7 +19,7 @@ export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: SITE_DESCRIPTION,
   alternates: { canonical: '/' },
-  openGraph: { url: '/', title: TITLE, description: SITE_DESCRIPTION },
+  ...shareMetadata({ path: '/', title: TITLE, description: SITE_DESCRIPTION }),
 }
 
 export default async function Home() {
@@ -37,6 +40,17 @@ export default async function Home() {
 
   return (
     <main>
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: SITE_NAME,
+          url: SITE_URL,
+          description: SITE_DESCRIPTION,
+          inLanguage: 'fr-FR',
+          publisher: PUBLISHER,
+        }}
+      />
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         {une && (
           <section className="grid gap-8 border-b border-border py-10 lg:grid-cols-[1.4fr_1fr] lg:items-center lg:gap-10">
@@ -48,7 +62,7 @@ export default async function Home() {
                 color={getCategoryColor(une.category)}
                 className="h-64 w-full rounded-xl sm:h-96"
                 sizes="(min-width: 1024px) 640px, 100vw"
-                priority
+                preload
               />
             </Link>
             <div>
@@ -75,6 +89,7 @@ export default async function Home() {
 
         {leads.length > 0 && (
           <section className="grid gap-10 py-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-7">
+            <h2 className="sr-only">Les derniers articles par rubrique</h2>
             {leads.map((post) => {
               const color = getCategoryColor(post.category)
               return (

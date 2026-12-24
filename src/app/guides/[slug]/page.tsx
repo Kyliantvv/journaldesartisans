@@ -9,6 +9,7 @@ import { GuideCard } from '@/components/GuideCard'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { EditorialByline } from '@/components/EditorialHeader'
 import { TableOfContents } from '@/components/TableOfContents'
+import { OPEN_GRAPH_BASE } from '@/lib/metadata'
 import { articleJsonLd, faqJsonLd } from '@/lib/structured-data'
 import { PROSE_CLASSES } from '@/lib/prose'
 
@@ -31,7 +32,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: title },
     description,
     alternates: { canonical: `/guides/${slug}` },
-    openGraph: { type: 'article', url: `/guides/${slug}`, title, description },
+    openGraph: {
+      ...OPEN_GRAPH_BASE,
+      type: 'article',
+      url: `/guides/${slug}`,
+      title,
+      description,
+      modifiedTime: guide.updatedAt ?? guide.publishedAt,
+    },
     twitter: { card: 'summary_large_image', title, description },
   }
 }
@@ -85,7 +93,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               alt={guide.imageAlt}
               className="aspect-[16/9] w-full rounded-xl"
               sizes="(min-width: 768px) 720px, 100vw"
-              priority
+              preload
             />
             {guide.imageCredit && (
               <figcaption className="mt-2 text-xs text-muted-foreground">{guide.imageCredit}</figcaption>

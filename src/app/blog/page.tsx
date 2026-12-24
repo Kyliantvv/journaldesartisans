@@ -6,16 +6,17 @@ import { ArticleCard } from '@/components/ArticleCard'
 import { GuideCard } from '@/components/GuideCard'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CategoryNav } from '@/components/CategoryNav'
+import { shareMetadata } from '@/lib/metadata'
 
 const TITLE = 'Blog artisans : actualités, aides et conseils pratiques'
 const DESCRIPTION =
-  "Tous les articles du Journal des Artisans : aides financières, réglementation RGE, facturation électronique, marketing local et outils numériques."
+  "Tous les articles du Journal des Artisans : aides, label RGE, facture électronique, devis, avis Google et outils numériques."
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: '/blog' },
-  openGraph: { url: '/blog', title: TITLE, description: DESCRIPTION },
+  ...shareMetadata({ path: '/blog', title: TITLE, description: DESCRIPTION }),
 }
 
 export default async function BlogPage() {
@@ -41,6 +42,7 @@ export default async function BlogPage() {
         <p className="text-muted-foreground">Aucun article publié pour le moment.</p>
       ) : (
         <div className="grid gap-x-7 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+          <h2 className="sr-only">Liste des articles</h2>
           {posts.map((post) => (
             <ArticleCard key={post.slug} post={post} />
           ))}

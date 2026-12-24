@@ -31,6 +31,8 @@ export const metadata: Metadata = {
   alternates: {
     types: { "application/rss+xml": [{ url: "/feed.xml", title: `${SITE_NAME} : derniers articles` }] },
   },
+  // Lets Google show the large photo of an article in its results and in Discover.
+  robots: { index: true, follow: true, "max-image-preview": "large" },
   // No `alternates.canonical` here on purpose: a canonical set on the root
   // layout is inherited by every page that does not override it, which would
   // point whole sections at the homepage. Each page declares its own.
@@ -88,6 +90,12 @@ export default function RootLayout({
             parentOrganization: { "@type": "Organization", name: "Legend Web", url: "https://legendweb.fr" },
           }}
         />
+        <a
+          href="#contenu"
+          className="sr-only rounded-lg bg-accent font-bold text-accent-foreground focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:px-4 focus:py-2"
+        >
+          Aller au contenu
+        </a>
         <header className="bg-primary text-primary-foreground">
           <nav className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
             <Link href="/" aria-label="Accueil du Journal des Artisans">
@@ -151,7 +159,9 @@ export default function RootLayout({
           </nav>
         </div>
 
-        <div className="flex-1">{children}</div>
+        <div id="contenu" tabIndex={-1} className="flex-1 outline-none">
+          {children}
+        </div>
 
         <footer className="bg-primary text-slate-300">
           <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">

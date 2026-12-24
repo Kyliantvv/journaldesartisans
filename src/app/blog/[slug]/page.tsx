@@ -12,6 +12,7 @@ import { EditorialMedia } from '@/components/EditorialMedia'
 import { QuizCta } from '@/components/QuizCta'
 import { TableOfContents } from '@/components/TableOfContents'
 import { getCategoryLabel } from '@/lib/categories'
+import { OPEN_GRAPH_BASE } from '@/lib/metadata'
 import { articleJsonLd, faqJsonLd } from '@/lib/structured-data'
 import { PROSE_CLASSES } from '@/lib/prose'
 
@@ -35,6 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: {
+      ...OPEN_GRAPH_BASE,
       type: 'article',
       url: `/blog/${slug}`,
       title,
@@ -102,7 +104,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               alt={post.imageAlt}
               className="aspect-[16/9] w-full rounded-xl"
               sizes="(min-width: 768px) 720px, 100vw"
-              priority
+              preload
             />
             {post.imageCredit && (
               <figcaption className="mt-2 text-xs text-muted-foreground">{post.imageCredit}</figcaption>

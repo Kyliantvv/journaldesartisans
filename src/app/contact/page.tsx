@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Mail } from 'lucide-react'
 import { CONTACT_EMAIL } from '@/lib/site'
+import { shareMetadata } from '@/lib/metadata'
 
 const TITLE = 'Contact'
 const DESCRIPTION =
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: '/contact' },
-  openGraph: { url: '/contact', title: `${TITLE} | Journal des Artisans`, description: DESCRIPTION },
+  ...shareMetadata({ path: '/contact', title: `${TITLE} | Journal des Artisans`, description: DESCRIPTION }),
 }
 
 export default function ContactPage() {
