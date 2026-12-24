@@ -62,7 +62,7 @@ export default async function EsTuTrouvablePage() {
       />
       {faq && <JsonLd data={faq} />}
       <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-        <Breadcrumbs items={[{ name: 'Es-tu trouvable ?' }]} />
+        <Breadcrumbs items={[{ name: 'Outils', href: '/outils' }, { name: 'Es-tu trouvable ?' }]} />
         <h1 className="mt-6 font-display text-3xl font-bold leading-tight text-foreground sm:text-[2.6rem]">{TITLE}</h1>
         <p className="mt-3 text-lg leading-relaxed text-foreground/80">
           Réponds à quelques questions sur ton entreprise : tu obtiens un score sur 100 et les trois choses à faire en
