@@ -13,7 +13,7 @@ export function EditorialMedia({
   color,
   className = '',
   sizes,
-  priority = false,
+  preload = false,
 }: {
   image?: string
   alt?: string
@@ -21,12 +21,21 @@ export function EditorialMedia({
   color?: { soft: string; text: string }
   className?: string
   sizes: string
-  priority?: boolean
+  /** For the main photo at the top of a page: loaded first, ahead of the other images. */
+  preload?: boolean
 }) {
   if (image && image.startsWith('/')) {
     return (
       <div className={`relative overflow-hidden bg-muted ${className}`}>
-        <Image src={image} alt={alt ?? ''} fill sizes={sizes} priority={priority} className="object-cover" />
+        <Image
+          src={image}
+          alt={alt ?? ''}
+          fill
+          sizes={sizes}
+          preload={preload}
+          fetchPriority={preload ? 'high' : undefined}
+          className="object-cover"
+        />
       </div>
     )
   }

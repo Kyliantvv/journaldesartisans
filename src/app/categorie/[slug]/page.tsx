@@ -8,6 +8,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CategoryNav } from '@/components/CategoryNav'
 import { QuizCta } from '@/components/QuizCta'
 import { CATEGORY_SLUGS, getCategoryMeta } from '@/lib/categories'
+import { shareMetadata } from '@/lib/metadata'
 
 export const dynamicParams = false
 
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: seoTitle },
     description: seoDescription,
     alternates: { canonical: `/categorie/${slug}` },
-    openGraph: { url: `/categorie/${slug}`, title: seoTitle, description: seoDescription },
+    ...shareMetadata({ path: `/categorie/${slug}`, title: seoTitle, description: seoDescription }),
     // A rubrique with no article yet is a thin page: keep it out of the index.
     ...(posts.length === 0 && { robots: { index: false, follow: true } }),
   }
@@ -76,6 +77,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
           </p>
         ) : (
           <div className="grid gap-x-7 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+            <h2 className="sr-only">Articles de la rubrique</h2>
             {posts.map((post) => (
               <ArticleCard key={post.slug} post={post} showLabel={false} />
             ))}

@@ -54,9 +54,9 @@ const CATEGORY_META: Record<string, CategoryMeta> = {
   },
   metiers: {
     label: 'Métiers et chantiers',
-    seoTitle: 'Métiers du bâtiment : prix, tendances et chantiers',
+    seoTitle: 'Métiers du bâtiment : recrutement et vie de chantier',
     seoDescription:
-      'Prix moyens, matériaux, tendances et retours de chantier, métier par métier : plombier, électricien, maçon, menuisier, peintre…',
+      'Recruter, organiser ses chantiers, faire face aux intempéries : des repères concrets pour les plombiers, électriciens, maçons, menuisiers et peintres.',
     icon: HardHat,
     color: { soft: '#ffedd5', text: '#9a3412', solid: '#ea580c' },
   },

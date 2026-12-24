@@ -4,6 +4,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { PartnerCta } from '@/components/PartnerCta'
 import { getRealPartners } from '@/lib/partners'
 import { PROSE_CLASSES } from '@/lib/prose'
+import { shareMetadata } from '@/lib/metadata'
 
 const TITLE = 'Comment fonctionnent nos partenariats'
 const DESCRIPTION =
@@ -15,7 +16,7 @@ export function generateMetadata(): Metadata {
     title: TITLE,
     description: DESCRIPTION,
     alternates: { canonical: '/partenaires/comment-ca-marche' },
-    openGraph: { url: '/partenaires/comment-ca-marche', title: TITLE, description: DESCRIPTION },
+    ...shareMetadata({ path: '/partenaires/comment-ca-marche', title: TITLE, description: DESCRIPTION }),
     ...(isEmpty && { robots: { index: false, follow: false } }),
   }
 }

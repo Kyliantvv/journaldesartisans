@@ -4,6 +4,7 @@ import matter from 'gray-matter'
 import { remark } from 'remark'
 import remarkGfm from 'remark-gfm'
 import remarkHtml from 'remark-html'
+import { frenchSpacing, frenchSpacingHtml } from './format'
 
 const CONTENT_DIR = path.join(process.cwd(), 'content')
 
@@ -44,7 +45,11 @@ function slugify(text: string): string {
 function enrichHtml(raw: string): { html: string; toc: TocItem[]; faq: FaqItem[] } {
   const toc: TocItem[] = []
   const used = new Set<string>()
-  const html = raw.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, inner: string) => {
+  // Wide tables scroll inside their own box on phones instead of stretching the page.
+  const withTables = raw
+    .replace(/<table>/g, '<div class="table-scroll" role="group" aria-label="Tableau" tabindex="0"><table>')
+    .replace(/<\/table>/g, '</table></div>')
+  const html = withTables.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, inner: string) => {
     const text = stripTags(inner)
     let id = slugify(text) || 'section'
     while (used.has(id)) id += '-2'
@@ -130,11 +135,11 @@ async function parseEditorial(dir: 'posts' | 'guides', slug: string): Promise<(E
   const file = readFile(dir, slug)
   if (!file) return null
   const d = file.data
-  const { html, toc, faq } = enrichHtml(await markdownToHtml(file.content))
+  const { html, toc, faq } = enrichHtml(frenchSpacingHtml(await markdownToHtml(file.content)))
   return {
     slug,
-    title: d.title,
-    excerpt: d.excerpt,
+    title: frenchSpacing(d.title),
+    excerpt: d.excerpt && frenchSpacing(d.excerpt),
     publishedAt: isoDate(d.publishedAt),
     updatedAt: isoDate(d.updatedAt),
     // « La rédaction » is the default byline: keep it implicit so it renders consistently.

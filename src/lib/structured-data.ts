@@ -35,7 +35,8 @@ export function articleJsonLd({
     url,
     mainEntityOfPage: url,
     inLanguage: 'fr-FR',
-    ...(publishedAt && { datePublished: publishedAt, dateModified: updatedAt ?? publishedAt }),
+    ...(publishedAt && { datePublished: publishedAt }),
+    ...((updatedAt ?? publishedAt) && { dateModified: updatedAt ?? publishedAt }),
     ...(section && { articleSection: section }),
     image: image ? `${SITE_URL}${image}` : `${url}/opengraph-image`,
     author: author

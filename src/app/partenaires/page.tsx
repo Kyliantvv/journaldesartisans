@@ -5,6 +5,7 @@ import { PartnerCard } from '@/components/PartnerCard'
 import { PartnerCta } from '@/components/PartnerCta'
 import { SponsoredLabel } from '@/components/SponsoredLabel'
 import { getAllPartners, getRealPartners, getSectorLabel, PARTNER_SECTORS, SHOW_DEMO_PARTNERS } from '@/lib/partners'
+import { shareMetadata } from '@/lib/metadata'
 
 const TITLE = 'Partenaires : des entreprises utiles aux artisans'
 const DESCRIPTION =
@@ -17,7 +18,7 @@ export function generateMetadata(): Metadata {
     title: { absolute: TITLE },
     description: DESCRIPTION,
     alternates: { canonical: '/partenaires' },
-    openGraph: { url: '/partenaires', title: TITLE, description: DESCRIPTION },
+    ...shareMetadata({ path: '/partenaires', title: TITLE, description: DESCRIPTION }),
     ...(isEmpty && { robots: { index: false, follow: false } }),
   }
 }

@@ -4,6 +4,7 @@ import { getAllGuides } from '@/lib/content'
 import { GuideCard } from '@/components/GuideCard'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CategoryNav } from '@/components/CategoryNav'
+import { shareMetadata } from '@/lib/metadata'
 
 const TITLE = 'Guides pour artisans : RGE, digitalisation, gestion'
 const DESCRIPTION =
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: '/guides' },
-  openGraph: { url: '/guides', title: TITLE, description: DESCRIPTION },
+  ...shareMetadata({ path: '/guides', title: TITLE, description: DESCRIPTION }),
 }
 
 export default async function GuidesPage() {
@@ -37,6 +38,7 @@ export default async function GuidesPage() {
         <p className="text-muted-foreground">Aucun guide publié pour le moment.</p>
       ) : (
         <div className="grid gap-6 sm:grid-cols-2">
+          <h2 className="sr-only">Liste des guides</h2>
           {guides.map((guide) => (
             <GuideCard key={guide.slug} guide={guide} />
           ))}

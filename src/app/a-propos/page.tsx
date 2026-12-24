@@ -2,23 +2,24 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { BadgeCheck, CalendarClock, Users } from 'lucide-react'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
+import { shareMetadata } from '@/lib/metadata'
 
 const TITLE = 'Qui sommes-nous ? Le Journal des Artisans, édité par Legend Web'
 const DESCRIPTION =
-  "Le Journal des Artisans est un média gratuit pour les artisans du bâtiment, édité par Legend Web : aides, réglementation, gestion et visibilité, vérifiées sur les sources officielles."
+  "Le Journal des Artisans est un média gratuit pour les artisans du bâtiment, édité par Legend Web : aides, réglementation, gestion et visibilité."
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: '/a-propos' },
-  openGraph: { url: '/a-propos', title: TITLE, description: DESCRIPTION },
+  ...shareMetadata({ path: '/a-propos', title: TITLE, description: DESCRIPTION }),
 }
 
 const PRINCIPES = [
   {
     icon: BadgeCheck,
     title: 'Des infos vérifiées',
-    text: "Chaque chiffre, date ou montant est vérifié sur une source officielle (service-public.fr, impots.gouv.fr, URSSAF, Bpifrance…), citée en bas d'article.",
+    text: "Les chiffres, dates et montants sont vérifiés d'abord sur les sources officielles (service-public.gouv.fr, impots.gouv.fr, Urssaf, Bpifrance…), puis dans la presse et chez les organisations professionnelles. Les sources sont citées dans l'article.",
   },
   {
     icon: CalendarClock,

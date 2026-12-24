@@ -8,6 +8,7 @@ import { PartnerCta } from '@/components/PartnerCta'
 import { DemoLabel, SponsoredLabel } from '@/components/SponsoredLabel'
 import { getAllPartners, getPartnerBySlug, getSectorLabel, SPONSORED_REL } from '@/lib/partners'
 import { PROSE_CLASSES } from '@/lib/prose'
+import { shareMetadata } from '@/lib/metadata'
 
 export const dynamicParams = false
 
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: title },
     description,
     alternates: { canonical: `/partenaires/${slug}` },
-    openGraph: { url: `/partenaires/${slug}`, title, description },
+    ...shareMetadata({ path: `/partenaires/${slug}`, title, description }),
     ...(partner.demo && { robots: { index: false, follow: false } }),
   }
 }
