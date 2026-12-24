@@ -3,10 +3,10 @@ title: "Recruter dans le bâtiment : les métiers les plus durs à pourvoir et c
 category: "metiers"
 excerpt: "Deux recrutements sur trois sont jugés difficiles dans la construction. Les métiers en tension selon France Travail, et les pistes concrètes pour un artisan qui cherche un compagnon ou un apprenti."
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Recrutement BTP 2026 : métiers en tension et solutions"
-seoDescription: "Enquête BMO 2026 de France Travail : 65 % des recrutements jugés difficiles dans la construction, couvreurs et charpentiers parmi les plus durs à trouver. Les solutions pour recruter quand on est artisan."
+seoDescription: "65 % des recrutements jugés difficiles dans la construction en 2026 : les métiers les plus durs à pourvoir et les solutions pour recruter quand on est artisan."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/metiers-batiment-recrutement-2026.jpg"
 imageAlt: "Équipe d'ouvriers casqués vue de dos, en train de monter un escalier"
@@ -86,7 +86,7 @@ Oui. Un contrat d'apprentissage peut commencer jusqu'à trois mois avant ou apr�
 
 ### Les aides à l'embauche d'apprentis continuent-elles en 2027 ?
 
-Le gouvernement a annoncé vouloir les maintenir au niveau de 2026, mais le budget 2027 n'est pas encore définitivement voté. On mettra à jour [notre article sur les aides](/blog/5-aides-financieres-artisans-2026) dès que ce sera le cas.
+Le gouvernement a annoncé vouloir les maintenir au niveau de 2026, mais le décret qui fixe les montants 2027 n'est pas encore paru au 24 décembre 2026. On mettra à jour [notre article sur les aides](/blog/5-aides-financieres-artisans-2026) dès que ce sera le cas.
 
 ---
 

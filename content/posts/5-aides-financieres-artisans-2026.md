@@ -3,10 +3,10 @@ title: "Aides financières pour artisans : celles qui existent vraiment fin 2026
 category: "aides-financement"
 excerpt: "Apprenti, création d'entreprise, prêt à taux zéro, aides de ta région : les aides encore ouvertes aux artisans, leurs montants vérifiés, et celles qui ont disparu."
 publishedAt: "2026-01-15"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Aides financières artisans fin 2026 : montants et conditions"
-seoDescription: "Aide à l'embauche d'un apprenti (jusqu'à 5 000 €), ACRE recentrée, prêt d'honneur à 0 %, aides régionales : les aides vérifiées pour les artisans fin 2026, et ce qui change en 2027."
+seoDescription: "Embauche d'un apprenti (jusqu'à 5 000 €), Acre recentrée, prêt d'honneur à 0 %, aides régionales : les aides vérifiées pour les artisans, et ce qui change."
 relatedGuides: ["devenir-artisan-rge-guide-complet", "digitaliser-son-activite-artisan"]
 image: "/images/articles/5-aides-financieres-artisans-2026.jpg"
 imageAlt: "Portefeuille, pièces et billets en euros posés sur un plateau en bois"
@@ -15,7 +15,7 @@ imageCredit: "Photo : Jakub Żerdzicki / Unsplash"
 
 **En bref :** fin 2026, les aides les plus utiles pour un artisan sont l'**aide à l'embauche d'un apprenti** (jusqu'à 5 000 € la première année pour un CAP ou un bac pro dans une entreprise de moins de 250 salariés), le **prêt d'honneur à taux zéro** pour créer ou reprendre une entreprise, l'**ACRE** (désormais réservée à certains créateurs) et les **aides de ta région**. Attention : plusieurs aides ont été réduites ou supprimées ces deux dernières années. Le crédit d'impôt pour la formation des dirigeants, par exemple, n'existe plus.
 
-Les montants ci-dessous ont été vérifiés le 16 décembre 2026 sur des sources officielles. Le budget 2027 n'étant pas encore définitivement adopté, certaines aides peuvent encore bouger en janvier : on met cet article à jour dès que les textes sont publiés.
+Les montants ci-dessous ont été vérifiés le 24 décembre 2026. Le budget 2027 a été adopté le 18 décembre, mais plusieurs décrets, dont celui sur l'apprentissage, ne sont pas encore parus : on met cet article à jour dès qu'ils sont publiés.
 
 ## Combien touche-t-on pour l'embauche d'un apprenti ?
 
@@ -28,7 +28,7 @@ C'est l'aide la plus intéressante pour un artisan du bâtiment, qui forme souve
 | Licence, master (niveaux 6 et 7) | 2 000 € la 1re année | jusqu'à 750 € |
 | Apprenti reconnu travailleur handicapé | jusqu'à 6 000 € | jusqu'à 6 000 € |
 
-Ces montants viennent du décret du 6 mars 2026 et s'appliquent aux contrats signés jusqu'au 31 décembre 2026, comme le résume [la Banque des Territoires](https://www.banquedesterritoires.fr/les-aides-aux-employeurs-dapprentis-reduites-en-formation-post-bac). Pour 2027, le ministère du Travail a indiqué cet été vouloir maintenir les aides à leur niveau de 2026, selon [les Éditions Tissot](https://www.editions-tissot.fr/actualite/droit-du-travail/apprentissage-les-aides-a-lembauche-preservees-pour-le-budget-2027), mais rien n'est voté à l'heure où on écrit.
+Ces montants viennent du décret du 6 mars 2026 et s'appliquent aux contrats signés jusqu'au 31 décembre 2026, comme le résume [la Banque des Territoires](https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/les-aides-aux-employeurs-dapprentis-reduites-en-formation-post-bac). Pour 2027, le ministère du Travail a indiqué cet été vouloir maintenir les aides à leur niveau de 2026, selon [les Éditions Tissot](https://www.editions-tissot.fr/actualite/droit-du-travail/apprentissage-les-aides-a-lembauche-preservees-pour-le-budget-2027), mais le décret qui fixe les montants 2027 n'est pas encore paru au 24 décembre 2026.
 
 **Exemple :** un plombier seul qui prend un apprenti en CAP monteur en installations sanitaires touche 5 000 € la première année. C'est versé automatiquement chaque mois par l'ASP une fois le contrat déposé par l'opérateur de compétences (OPCO) : tu n'as pas de dossier à part à remplir.
 
@@ -75,13 +75,13 @@ Il reste deux pistes :
 
 ## Et MaPrimeRénov', ça me concerne ?
 
-MaPrimeRénov' n'est pas une aide pour l'artisan, mais pour ton client. Elle compte pourtant beaucoup pour ton carnet de commandes si tu fais de la rénovation énergétique. Et elle change en profondeur en 2027 : les travaux « par geste » (une pompe à chaleur seule, une isolation de combles seule…) ne devraient plus être financés. On fait le point dans un article dédié : [MaPrimeRénov' 2027, ce qui change pour les artisans](/blog/maprimerenov-2027-ce-qui-change-artisans). Pour proposer ces aides à tes clients, il faut aussi être [qualifié RGE](/guides/devenir-artisan-rge-guide-complet).
+MaPrimeRénov' n'est pas une aide pour l'artisan, mais pour ton client. Elle compte pourtant beaucoup pour ton carnet de commandes si tu fais de la rénovation énergétique. Et elle vient de changer en profondeur : depuis le 9 décembre 2026, elle n'accepte plus de nouveaux dossiers pour les travaux « par geste » (une pompe à chaleur seule, par exemple). On fait le point dans un article dédié : [MaPrimeRénov' 2027, ce qui change pour les artisans](/blog/maprimerenov-2027-ce-qui-change-artisans). Pour proposer ces aides à tes clients, il faut aussi être [qualifié RGE](/guides/devenir-artisan-rge-guide-complet).
 
 ## Questions fréquentes
 
 ### Les aides à l'apprentissage sont-elles maintenues en 2027 ?
 
-Le gouvernement a annoncé vouloir les garder au niveau de 2026, mais le budget 2027 n'est pas encore définitivement adopté. Pour un contrat signé en janvier 2027, vérifie le montant sur le [portail de l'alternance](https://www.alternance.emploi.gouv.fr) au moment de la signature.
+Le gouvernement a annoncé vouloir les garder au niveau de 2026, mais le décret n'est pas encore paru. Pour un contrat qui commence en janvier 2027, vérifie le montant auprès de [Constructys](https://www.constructys.fr/aides-embauche-alternance-1-jeune-1-solution/), l'organisme de formation du bâtiment, avant de signer.
 
 ### Je suis micro-entrepreneur, j'ai droit à ces aides ?
 
@@ -97,4 +97,4 @@ Sur [aides-entreprises.fr](https://aides-entreprises.fr) et auprès de ta chambr
 
 ---
 
-*Sources consultées le 16 décembre 2026 : entreprendre.service-public.gouv.fr, Banque des Territoires (Localtis), Éditions Tissot, CCI Paris Île-de-France, Initiative France. Les montants peuvent évoluer avec la loi de finances 2027.*
+*Sources consultées le 24 décembre 2026 : entreprendre.service-public.gouv.fr, Banque des Territoires (Localtis), Éditions Tissot, CCI Paris Île-de-France, Initiative France. Les montants peuvent évoluer avec les décrets de 2027.*

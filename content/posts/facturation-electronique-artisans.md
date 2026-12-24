@@ -3,8 +3,9 @@ title: "Facturation électronique : ce que les artisans doivent faire avant sept
 category: "reglementation"
 excerpt: "Depuis le 1er septembre 2026, tu dois pouvoir recevoir des factures électroniques. Au 1er septembre 2027, tu devras aussi en envoyer. Le point, étape par étape."
 publishedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 seoTitle: "Facturation électronique artisan : dates et démarches 2027"
-seoDescription: "Réception obligatoire depuis septembre 2026, émission au 1er septembre 2027 pour les TPE et micro-entreprises : ce que la facture électronique change pour un artisan et comment s'y préparer."
+seoDescription: "Réception obligatoire depuis septembre 2026, émission au 1er septembre 2027 pour les TPE et micro-entreprises, amendes : ce que ça change pour un artisan."
 relatedGuides: ["digitaliser-son-activite-artisan"]
 image: "/images/articles/facturation-electronique-artisans.jpg"
 imageAlt: "Personne qui tient des factures papier devant un ordinateur portable"
@@ -44,7 +45,7 @@ Tu n'enverras pas de facture électronique à un particulier : tu peux continuer
 
 C'est un prestataire immatriculé par l'administration fiscale, par lequel passent toutes tes factures électroniques. Chaque entreprise doit **choisir sa plateforme**, directement ou à travers un logiciel compatible.
 
-Bon à savoir : il n'existe **pas de portail public gratuit** pour émettre ses factures. Le projet a été abandonné : tout passe par les plateformes agréées privées. Beaucoup de logiciels de devis et de facturation, de banques et d'experts-comptables proposent déjà un raccordement à une plateforme. La liste officielle des plateformes immatriculées est publiée sur [entreprendre.service-public.gouv.fr](https://entreprendre.service-public.gouv.fr/actualites/A18759).
+Bon à savoir : il n'existe **pas de portail public gratuit** pour émettre ses factures. Le projet a été abandonné : tout passe par les plateformes agréées privées. Beaucoup de logiciels de devis et de facturation, de banques et d'experts-comptables proposent déjà un raccordement à une plateforme. La liste officielle des plateformes immatriculées est publiée sur [impots.gouv.fr](https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees).
 
 ## Quelles nouvelles mentions faut-il sur les factures ?
 
@@ -59,7 +60,15 @@ Tes factures électroniques devront être conservées **6 ans**.
 
 ## Que risque-t-on si on ne s'y met pas ?
 
-La loi prévoit une amende par facture qui n'est pas émise au format électronique (15 € par facture, dans la limite de 15 000 € par an, selon l'article 1737 du Code général des impôts), et des amendes en cas d'oubli du e-reporting. Pour la réception via une plateforme agréée, l'administration envoie d'abord une mise en demeure avec un délai de trois mois pour se mettre en règle.
+La loi de finances 2026 a nettement augmenté les amendes. Voici les montants publiés par [entreprendre.service-public.gouv.fr](https://entreprendre.service-public.gouv.fr/actualites/A18802) :
+
+| Manquement | Amende |
+| --- | --- |
+| Facture non émise au format électronique | 50 € par facture, 15 000 € par an au maximum |
+| Oubli d'une transmission de e-reporting | 500 € par transmission, 15 000 € par an au maximum |
+| Pas de plateforme agréée | 500 €, puis 1 000 € tous les trois mois tant que rien n'est fait |
+
+Pour la plateforme agréée, l'administration envoie d'abord une **mise en demeure**, avec trois mois pour te mettre en règle. Et tu as **droit à l'erreur** : pas d'amende pour une première infraction (sur l'année en cours et les trois précédentes) si tu la corriges de toi-même, ou dans les 30 jours après la première demande de l'administration.
 
 Au-delà de l'amende, le vrai risque est pratique : un client professionnel ou un fournisseur qui ne peut plus traiter tes factures, et donc des paiements qui traînent.
 
@@ -93,4 +102,4 @@ L'administration a mis en place une assistance téléphonique au 0 806 807 807 (
 
 ---
 
-*Sources : [Entreprendre Service Public, « Facturation électronique : c'est pour bientôt ! »](https://entreprendre.service-public.gouv.fr/actualites/A17450) (mis à jour le 27 février 2026) ; [impots.gouv.fr, « Je n'émets pas de factures ou je facture sans TVA, suis-je concerné ? »](https://www.impots.gouv.fr/professionnel/questions/je-nemets-pas-de-factures-ou-je-facture-sans-tva-suis-je-concerne) ; [DGFiP, guide pratique de démarrage de la facturation électronique](https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf) (juillet 2026). Article vérifié le 16 décembre 2026.*
+*Sources : [Entreprendre Service Public, « Facturation électronique : c'est pour bientôt ! »](https://entreprendre.service-public.gouv.fr/actualites/A17450) (mis à jour le 27 février 2026) et [« Facturation électronique : les sanctions »](https://entreprendre.service-public.gouv.fr/actualites/A18802) (20 février 2026) ; [impots.gouv.fr, « Je n'émets pas de factures ou je facture sans TVA, suis-je concerné ? »](https://www.impots.gouv.fr/professionnel/questions/je-nemets-pas-de-factures-ou-je-facture-sans-tva-suis-je-concerne) ; [DGFiP, guide pratique de démarrage de la facturation électronique](https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf) (juillet 2026). Article vérifié le 24 décembre 2026.*

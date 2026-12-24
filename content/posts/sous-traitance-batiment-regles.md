@@ -6,7 +6,7 @@ publishedAt: "2027-01-01"
 updatedAt: "2027-01-01"
 author: "La rédaction"
 seoTitle: "Sous-traitance bâtiment : règles, TVA et documents"
-seoDescription: "Attestation de vigilance dès 5 000 €, accord du client, autoliquidation de la TVA, garantie de paiement : les règles de la sous-traitance pour les artisans du bâtiment."
+seoDescription: "Attestation de vigilance dès 5 000 €, accord du client, autoliquidation de la TVA, garantie de paiement : les règles de la sous-traitance dans le bâtiment."
 relatedGuides: []
 image: "/images/articles/sous-traitance-batiment-regles.jpg"
 imageAlt: "Deux couvreurs qui posent des tuiles sur un toit en pente"
@@ -37,7 +37,7 @@ Dès que le contrat atteint **5 000 € HT**, en additionnant les commandes pour
 - un **justificatif d'immatriculation** ;
 - la **liste des salariés étrangers** soumis à autorisation de travail, s'il y en a.
 
-La demande se refait **tous les six mois** jusqu'à la fin du contrat. Vérifie aussi que l'attestation est authentique, grâce au code de sécurité inscrit dessus. Si tu ne le fais pas et que ton sous-traitant fait du travail dissimulé, tu peux devoir payer une partie de ses cotisations, impôts et salaires, rappellent les [services de l'État](https://auvergne-rhone-alpes.dreets.gouv.fr/sites/auvergne-rhone-alpes.dreets.gouv.fr/IMG/pdf/recours_a_un_sous-traitant_francais.pdf).
+La demande se refait **tous les six mois** jusqu'à la fin du contrat. Vérifie aussi que l'attestation est authentique, grâce au code de sécurité inscrit dessus. Si tu ne le fais pas et que ton sous-traitant fait du travail dissimulé, tu peux devoir payer une partie de ses cotisations, impôts et salaires, rappelle [WebLex](https://www.weblex.fr/articles/artisan-sous-traitance-et-obligation-de-vigilance-ce-qu-il-faut-savoir). La liste des documents est détaillée par les [services de l'État](https://bretagne.dreets.gouv.fr/sites/bretagne.dreets.gouv.fr/IMG/pdf/2024_uracti_bretagne_-_recours_a_un_prestataire_francais.pdf).
 
 En dessous de 5 000 €, demande quand même ces papiers. Ça prend cinq minutes.
 
@@ -107,4 +107,4 @@ Oui, un client particulier peut aussi être sollicité par un sous-traitant impa
 
 ---
 
-*Sources consultées le 21 décembre 2026 : Dreets Auvergne-Rhône-Alpes, WebLex, Obat, Keobat (loi n° 75-1334 du 31 décembre 1975, articles 3, 12, 13 et 14). Pour un contrat important, fais relire le document par ta fédération ou un avocat.*
+*Sources consultées le 21 décembre 2026 : Dreets Bretagne, WebLex, Obat, Keobat (loi n° 75-1334 du 31 décembre 1975, articles 3, 12, 13 et 14). Pour un contrat important, fais relire le document par ta fédération ou un avocat.*
