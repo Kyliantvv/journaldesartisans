@@ -77,6 +77,8 @@ L'acompte ne suffit pas sur un chantier de plusieurs semaines. Prévois des paie
 
 Note cet échéancier sur le devis, avec le montant en euros de chaque paiement.
 
+Notre [calculateur d'acompte](/outils/calculateur-acompte) le prépare pour toi : montants, dates d'encaissement et texte à copier sur ton devis.
+
 ## Quelle phrase mettre sur le devis ?
 
 Tu peux partir de ce modèle, à adapter :

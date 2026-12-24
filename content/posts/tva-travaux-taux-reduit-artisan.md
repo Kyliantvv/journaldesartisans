@@ -3,7 +3,7 @@ title: "TVA à 5,5 %, 10 % ou 20 % : quel taux pour quels travaux ?"
 category: "gestion"
 excerpt: "Rénovation énergétique, amélioration, neuf, chaudière gaz : le bon taux de TVA selon les travaux, et la mention qui remplace l'attestation du client depuis 2025."
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 author: "La rédaction"
 seoTitle: "Taux de TVA travaux 2026 : 5,5 %, 10 % ou 20 % ?"
 seoDescription: "TVA 5,5 % rénovation énergétique, 10 % amélioration et entretien, 20 % neuf et chaudières fossiles : les règles pour les artisans, et la mention sur devis qui remplace l'attestation depuis 2025."
@@ -15,16 +15,21 @@ imageCredit: "Photo : immo RENOVATION / Unsplash"
 
 **En bref :** dans un logement achevé depuis **plus de deux ans**, tu factures en général la TVA à **10 %** pour les travaux d'amélioration, d'aménagement et d'entretien, et à **5,5 %** pour les travaux de **rénovation énergétique** (isolation, pompe à chaleur, chauffe-eau solaire…). Le taux normal de **20 %** s'applique au neuf, aux agrandissements et, depuis le 1er mars 2025, aux **chaudières à énergie fossile**. Depuis février 2025, l'attestation TVA du client est **supprimée** : elle est remplacée par une **mention sur le devis ou la facture**.
 
+**Un devis à préparer ?** Notre [calculateur de TVA travaux](/outils/calculateur-tva-travaux) te donne le taux de chaque poste, le total et la mention à faire signer.
+
 ## Quels travaux à 5,5 % ?
 
 Le taux de 5,5 % est réservé à la **rénovation énergétique**. D'après [impots.gouv.fr](https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements), il s'applique notamment :
 
 - à l'**isolation thermique** (murs, toiture, planchers, portes d'entrée donnant sur l'extérieur, volets isolants) ;
 - aux équipements de **chauffage et d'eau chaude à énergie renouvelable** (pompe à chaleur, chauffe-eau thermodynamique ou solaire, poêle à bois…) ;
-- à la **VMC double flux** ;
+- à la **VMC double flux ou hygroréglable** ;
+- à la **climatisation réversible fixe** (pompe à chaleur air/air), depuis le 18 juillet 2026, si l'appareil remplit les critères de performance ;
 - à la **régulation** et à l'individualisation des frais de chauffage ;
 - à l'**entretien** des chaudières à très haute performance énergétique ;
 - et aux travaux **induits**, indispensables à ces travaux (par exemple refaire une partie de l'électricité pour poser une pompe à chaleur).
+
+Les **panneaux solaires** jusqu'à 9 kWc, en autoconsommation, sont aussi à 5,5 % depuis le 1er octobre 2025, même en logement neuf, avec des panneaux conformes et un [installateur qualifié](https://entreprendre.service-public.gouv.fr/vosdroits/F23568).
 
 **Exemple :** un plaquiste qui isole les combles perdus d'une maison des années 1980 facture 5,5 %. S'il refait en même temps le placo d'une chambre sans lien avec l'isolation, cette partie est à 10 %.
 
@@ -61,7 +66,7 @@ Non. Les attestations normale et simplifiée (formulaires 1300-SD et 1301-SD) on
 **Ce que tu dois faire :**
 
 1. Ajouter cette mention à tes **modèles de devis** (ta fédération et la plupart des logiciels de devis proposent un modèle).
-2. Faire **signer** le devis par le client.
+2. Faire **signer** le devis par le client. Pour un entretien ou une réparation de moins de 1 000 € TTC, la mention n'est [pas exigée](https://bofip.impots.gouv.fr/bofip/1742-PGP.html/identifiant=BOI-TVA-LIQ-30-20-90-40-20260909), si ta facture précise l'adresse, la nature des travaux et que le logement a plus de deux ans.
 3. **Conserver** le devis signé et la facture avec ta comptabilité.
 
 Le client, lui, doit garder une copie jusqu'au 31 décembre de la cinquième année après les travaux. Si les informations qu'il a certifiées sont fausses, il est **solidairement tenu** de payer le complément de TVA.
@@ -92,4 +97,4 @@ Oui, depuis le 1er mars 2025, la fourniture et la pose de chaudières pouvant ut
 
 ---
 
-*Sources consultées le 16 décembre 2026 : impots.gouv.fr, Capeb, Code général des impôts (articles 278-0 bis A et 279-0 bis).*
+*Sources consultées le 24 décembre 2026 : impots.gouv.fr, BOFiP, entreprendre.service-public.gouv.fr, Capeb, Code général des impôts (articles 278-0 bis A et 279-0 bis).*
