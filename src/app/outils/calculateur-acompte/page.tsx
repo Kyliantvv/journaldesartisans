@@ -12,22 +12,22 @@ export const metadata = metadataOutil(SEO)
 
 const FAQ = [
   {
-    question: 'Quel est le montant maximum d’un acompte ?',
+    question: 'Quel est le montant maximum d’un acompte ?',
     answer:
       'Pour des travaux courants, la loi ne fixe ni minimum ni maximum. L’usage est de 20 à 30 %. Exiger la totalité avant les travaux peut être jugé abusif face à un particulier. La construction d’une maison individuelle suit ses propres règles.',
   },
   {
-    question: 'Quand puis-je encaisser l’acompte d’un devis signé chez le client ?',
+    question: 'Quand puis-je encaisser l’acompte d’un devis signé chez le client ?',
     answer:
       'Après 7 jours complets. Un devis signé un lundi permet un premier paiement le mardi de la semaine suivante. La règle vaut aussi pour un chèque non encaissé, et même si le client t’a demandé de venir.',
   },
   {
-    question: 'Faut-il faire une facture d’acompte ?',
+    question: 'Faut-il faire une facture d’acompte ?',
     answer:
       'Oui, pour chaque acompte reçu, avec la TVA si tu y es soumis. La facture finale reprend le total et déduit les sommes déjà payées.',
   },
   {
-    question: 'Mon devis a plusieurs taux de TVA, comment faire ?',
+    question: 'Mon devis a plusieurs taux de TVA, comment faire ?',
     answer:
       'L’acompte se répartit entre les taux dans les mêmes proportions que le devis. Fais le calcul pour chaque taux séparément, puis additionne.',
   },
@@ -60,7 +60,7 @@ export default function Page() {
         </>
       }
     >
-      <h2>Comment les dates sont-elles calculées ?</h2>
+      <h2>Comment les dates sont-elles calculées ?</h2>
       <ul>
         <li>
           <strong>Les 7 jours sans paiement :</strong> le jour de la signature ne compte pas. On ajoute 7 jours complets, et
@@ -76,7 +76,7 @@ export default function Page() {
         <strong>par écrit</strong>. Et même dans ce cas, attends la fin des 7 jours pour te faire payer.
       </p>
 
-      <h2>Quel échéancier choisir ?</h2>
+      <h2>Quel échéancier choisir ?</h2>
       <table>
         <thead>
           <tr>
@@ -100,7 +100,7 @@ export default function Page() {
         </tbody>
       </table>
       <p>
-        Choisis des étapes que le client peut <strong>voir</strong> : la livraison du matériel, la fin des cloisons. Écris bien
+        Choisis des étapes que le client peut <strong>voir</strong> : la livraison du matériel, la fin des cloisons. Écris bien
         le mot « acompte », et pas « arrhes » : avec des arrhes, le client peut annuler en perdant seulement la somme versée.
       </p>
     </OutilPage>

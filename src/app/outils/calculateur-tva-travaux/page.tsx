@@ -3,7 +3,7 @@ import { metadataOutil, OutilPage } from '@/components/outils/OutilPage'
 
 const SEO = {
   slug: 'calculateur-tva-travaux',
-  titre: 'Calculateur TVA travaux 2027 : 5,5 %, 10 % ou 20 % ?',
+  titre: 'Calculateur TVA travaux 2027 : 5,5 %, 10 % ou 20 % ?',
   description:
     'Trouve le taux de TVA de chaque poste de travaux, calcule ton devis HT et TTC, et copie la mention à faire signer au client. Règles à jour pour 2027.',
 }
@@ -12,27 +12,27 @@ export const metadata = metadataOutil(SEO)
 
 const FAQ = [
   {
-    question: 'Quel taux de TVA pour des travaux dans une maison de plus de 2 ans ?',
+    question: 'Quel taux de TVA pour des travaux dans une maison de plus de 2 ans ?',
     answer:
       '10 % pour l’amélioration, l’aménagement et l’entretien. 5,5 % pour la rénovation énergétique, si le matériel atteint les performances demandées. 20 % pour les chaudières gaz ou fioul, l’électroménager, les espaces verts et les agrandissements de plus de 10 %.',
   },
   {
-    question: 'Faut-il être RGE pour facturer à 5,5 % ?',
+    question: 'Faut-il être RGE pour facturer à 5,5 % ?',
     answer:
       'Non, le label RGE n’est pas exigé pour la TVA à 5,5 % sur la rénovation énergétique. Il l’est en revanche pour que ton client touche des aides comme MaPrimeRénov’. Pour les panneaux solaires, l’installateur doit être certifié ou qualifié.',
   },
   {
-    question: 'Le client a acheté le matériel lui-même : quelle TVA ?',
+    question: 'Le client a acheté le matériel lui-même : quelle TVA ?',
     answer:
       'Il paie 20 % sur son achat. Toi, tu factures seulement la pose, au taux réduit si le logement et les travaux y donnent droit.',
   },
   {
-    question: 'Quelle TVA quand je suis sous-traitant ?',
+    question: 'Quelle TVA quand je suis sous-traitant ?',
     answer:
       'Le plus souvent, tu factures sans TVA et tu écris « autoliquidation » sur ta facture : c’est l’entreprise principale, si elle est soumise à la TVA, qui la déclare. Ce calculateur sert aux factures adressées au client final.',
   },
   {
-    question: 'Qui paie si le taux réduit a été appliqué à tort ?',
+    question: 'Qui paie si le taux réduit a été appliqué à tort ?',
     answer:
       'L’administration te réclame la différence. Si l’erreur vient d’une information fausse que le client a signée, il est tenu de payer avec toi. Garde donc le devis signé avec ta comptabilité.',
   },
@@ -68,14 +68,14 @@ export default function Page() {
         </>
       }
     >
-      <h2>Quels taux au 1er janvier 2027 ?</h2>
+      <h2>Quels taux au 1er janvier 2027 ?</h2>
       <p>
         <strong>Les taux des travaux ne changent pas.</strong> Au 24 décembre 2026, la loi de finances pour 2027 est votée
         mais encore examinée par le Conseil constitutionnel, et nous n&apos;y avons trouvé aucune mesure annoncée sur la TVA
         des travaux de rénovation. On mettra cette page à jour si cela bouge.
       </p>
       <p>
-        Ce qui change, c&apos;est la <strong>numérotation des textes</strong> : la TVA passe du Code général des impôts au
+        Ce qui change, c&apos;est la <strong>numérotation des textes</strong> : la TVA passe du Code général des impôts au
         Code des impositions sur les biens et services. Tes anciennes mentions restent acceptées jusqu&apos;au 30 juin 2028.
       </p>
       <table>
@@ -109,7 +109,7 @@ export default function Page() {
         particulier : vérifie avec ton comptable.
       </p>
 
-      <h2>Pourquoi séparer les lignes du devis ?</h2>
+      <h2>Pourquoi séparer les lignes du devis ?</h2>
       <p>
         Parce que chaque poste garde son taux. Si tu mélanges tout sur une seule ligne, tu risques d&apos;appliquer le taux le
         plus haut à l&apos;ensemble, ou de te faire redresser. Le calculateur additionne les postes par taux, comme sur une

@@ -12,22 +12,22 @@ export const metadata = metadataOutil(SEO)
 
 const FAQ = [
   {
-    question: 'Combien d’heures un artisan seul peut-il facturer par an ?',
+    question: 'Combien d’heures un artisan seul peut-il facturer par an ?',
     answer:
       'Souvent entre 1 100 et 1 400 heures, alors qu’il en travaille 1 800 ou plus. Le reste part dans les devis, les trajets, les achats et l’administratif. Note tes heures pendant un mois pour connaître ton vrai chiffre.',
   },
   {
-    question: 'Pourquoi diviser par 0,90 pour une marge de 10 % ?',
+    question: 'Pourquoi diviser par 0,90 pour une marge de 10 % ?',
     answer:
       'Pour que la marge représente bien 10 % de ton prix de vente. Avec un coût de 50 €, 50 ÷ 0,90 donne 55,56 €. En multipliant par 1,10, tu obtiendrais 55 €, soit une marge réelle de 9 %.',
   },
   {
-    question: 'Les matériaux sont-ils compris dans le taux horaire ?',
+    question: 'Les matériaux sont-ils compris dans le taux horaire ?',
     answer:
       'Non. Les matériaux revendus au client se chiffrent à part dans le devis. Le taux horaire couvre ta main-d’œuvre et les frais de ton entreprise.',
   },
   {
-    question: 'À quel moment refaire le calcul ?',
+    question: 'À quel moment refaire le calcul ?',
     answer:
       'Une fois par an, et à chaque grosse dépense nouvelle : un camion, une embauche, une assurance qui augmente.',
   },
@@ -57,7 +57,7 @@ export default function Page() {
         </>
       }
     >
-      <h2>Comment le calcul est-il fait ?</h2>
+      <h2>Comment le calcul est-il fait ?</h2>
       <ol>
         <li>
           <strong>Heures facturables</strong> = heures travaillées − temps non facturé.
@@ -77,7 +77,7 @@ export default function Page() {
         56 € HT de l&apos;heure.
       </p>
 
-      <h2>Et en micro-entreprise ?</h2>
+      <h2>Et en micro-entreprise ?</h2>
       <p>
         Tes cotisations se calculent sur ce que tu <strong>encaisses</strong>, marge comprise, et pas sur ton bénéfice. Le
         calculateur en tient compte : à dépenses égales, ton taux conseillé est un peu plus haut.
@@ -88,7 +88,7 @@ export default function Page() {
         libératoire de l&apos;impôt.
       </p>
 
-      <h2>Qu&apos;est-ce qui change au 1er janvier 2027 ?</h2>
+      <h2>Qu&apos;est-ce qui change au 1er janvier 2027 ?</h2>
       <p>
         Pour la micro-entreprise artisanale, les chiffres utilisés ici restent les mêmes : <strong>21,2 %</strong> de
         cotisations, <strong>83 600 €</strong> de plafond annuel pour les prestations et <strong>37 500 €</strong> pour la
