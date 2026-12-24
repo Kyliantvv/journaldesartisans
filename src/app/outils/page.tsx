@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { JsonLd } from '@/components/JsonLd'
 import { OutilCard } from '@/components/outils/OutilCard'
+import { ModeleCard } from '@/components/ModeleCard'
+import { MODELES } from '@/lib/modeles'
 import { OUTILS } from '@/lib/outils'
 import { SITE_URL } from '@/lib/site'
 
@@ -46,6 +48,17 @@ export default function OutilsPage() {
           <OutilCard key={outil.slug} outil={outil} />
         ))}
       </div>
+      <section className="mt-14">
+        <h2 className="font-display text-2xl font-bold text-foreground sm:text-3xl">Les modèles à télécharger</h2>
+        <p className="mt-2 max-w-2xl text-lg leading-relaxed text-foreground/80">
+          Devis, facture, relances, réception de chantier : des documents prêts à remplir, avec les mentions déjà prévues.
+        </p>
+        <div className="mt-6 grid gap-6 sm:grid-cols-2">
+          {MODELES.map((modele) => (
+            <ModeleCard key={modele.slug} modele={modele} />
+          ))}
+        </div>
+      </section>
     </main>
   )
 }

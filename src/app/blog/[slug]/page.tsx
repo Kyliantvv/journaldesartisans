@@ -9,10 +9,12 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CategoryLabel } from '@/components/CategoryLabel'
 import { EditorialByline } from '@/components/EditorialHeader'
 import { EditorialMedia } from '@/components/EditorialMedia'
+import { ModeleCta } from '@/components/ModeleCta'
 import { QuizCta } from '@/components/QuizCta'
 import { TableOfContents } from '@/components/TableOfContents'
 import { getCategoryLabel } from '@/lib/categories'
 import { OPEN_GRAPH_BASE } from '@/lib/metadata'
+import { getModeleForPost } from '@/lib/modeles'
 import { articleJsonLd, faqJsonLd } from '@/lib/structured-data'
 import { PROSE_CLASSES } from '@/lib/prose'
 
@@ -61,6 +63,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     getRelatedPosts(post.slug, post.category, 3),
   ])
   const faq = faqJsonLd(post.faq)
+  const modele = getModeleForPost(post.slug)
 
   return (
     <main>
@@ -113,6 +116,8 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         )}
         <TableOfContents items={post.toc} />
         <div className={PROSE_CLASSES} dangerouslySetInnerHTML={{ __html: post.html }} />
+
+        {modele && <ModeleCta modele={modele} className="mt-12" />}
 
         {post.category === 'visibilite' && <QuizCta className="mt-12" />}
 

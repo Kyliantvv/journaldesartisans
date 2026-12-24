@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getAllPosts, getAllGuides, getAllArtisans, getAllCategories } from '@/lib/content'
 import { SITE_URL as baseUrl } from '@/lib/site'
+import { MODELES, MODELES_CHECKED_AT, MODELES_PATH } from '@/lib/modeles'
 import { getRealPartners } from '@/lib/partners'
 import { OUTILS } from '@/lib/outils'
 
@@ -38,6 +39,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(artisans.length > 0
       ? [{ url: `${baseUrl}/annuaire`, changeFrequency: 'weekly' as const, priority: 0.7 }]
       : []),
+    ...[MODELES_PATH, ...MODELES.map((m) => `${MODELES_PATH}/${m.slug}`)].map((path) => ({
+      url: `${baseUrl}${path}`,
+      lastModified: new Date(MODELES_CHECKED_AT),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
     { url: `${baseUrl}/a-propos`, changeFrequency: 'yearly', priority: 0.4 },
     { url: `${baseUrl}/contact`, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/mentions-legales`, changeFrequency: 'yearly', priority: 0.1 },
