@@ -15,6 +15,8 @@ imageCredit: "Photo : FIN / Unsplash"
 
 **En bref :** ton taux horaire, c'est **tout ce que ton entreprise te coûte en un an, ta rémunération comprise, divisé par les heures que tu peux vraiment facturer**, plus une marge. Le piège, ce sont les heures : un artisan seul en facture souvent **entre 1 100 et 1 400 par an**, pas 1 800. Dans notre exemple, cela donne **56 € HT** de l'heure. Avec toutes les heures travaillées au calcul, on aurait trouvé 31 €, et travaillé à perte.
 
+**Envie d'aller vite ?** Fais le calcul avec tes chiffres dans notre [calculateur de taux horaire](/outils/calculateur-taux-horaire), gratuit et sans inscription.
+
 ## Pourquoi ne pas copier le prix du voisin ?
 
 Les tarifs du secteur sont un bon repère, pas une réponse. L'éditeur de logiciels [Obat](https://www.obat.fr/blog/tarifs-btp/) donne par exemple ces fourchettes indicatives pour 2026, hors taxes :
@@ -126,7 +128,7 @@ Vérifie d'abord tes heures non facturées : regrouper les visites et préparer 
 
 ### Existe-t-il des outils gratuits ?
 
-La Capeb propose à ses adhérents le logiciel Calculab. Un simple tableur avec les deux tableaux de cet article suffit aussi pour commencer.
+Oui, notre [calculateur de taux horaire](/outils/calculateur-taux-horaire) reprend la méthode de cet article : tu remplaces les chiffres de Karim par les tiens. La Capeb propose à ses adhérents le logiciel Calculab. Un simple tableur avec les deux tableaux de cet article suffit aussi pour commencer.
 
 ---
 

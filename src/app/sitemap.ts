@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next'
 import { getAllPosts, getAllGuides, getAllArtisans, getAllCategories } from '@/lib/content'
 import { SITE_URL as baseUrl } from '@/lib/site'
 import { getRealPartners } from '@/lib/partners'
-import { QUIZ_PATH } from '@/lib/visibility-quiz'
+import { OUTILS } from '@/lib/outils'
 
 function lastModified(updatedAt?: string, publishedAt?: string) {
   const value = updatedAt ?? publishedAt
@@ -29,10 +29,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: baseUrl, lastModified: latest, changeFrequency: 'daily', priority: 1 },
     { url: `${baseUrl}/blog`, lastModified: latest, changeFrequency: 'daily', priority: 0.8 },
     { url: `${baseUrl}/guides`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/outils`, changeFrequency: 'monthly', priority: 0.8 },
+    ...OUTILS.map((outil) => ({
+      url: `${baseUrl}/outils/${outil.slug}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
     ...(artisans.length > 0
       ? [{ url: `${baseUrl}/annuaire`, changeFrequency: 'weekly' as const, priority: 0.7 }]
       : []),
-    { url: `${baseUrl}${QUIZ_PATH}`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/a-propos`, changeFrequency: 'yearly', priority: 0.4 },
     { url: `${baseUrl}/contact`, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/mentions-legales`, changeFrequency: 'yearly', priority: 0.1 },

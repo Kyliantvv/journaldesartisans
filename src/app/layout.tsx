@@ -54,6 +54,7 @@ const PARTNERS_IN_MENU = true;
 const NAV_LINKS = [
   { href: "/blog", label: "Articles" },
   { href: "/guides", label: "Guides" },
+  { href: "/outils", label: "Outils" },
   { href: "/a-propos", label: "À propos" },
 ];
 
@@ -130,7 +131,7 @@ export default function RootLayout({
                 </Link>
               );
             })}
-            {NAV_LINKS.slice(0, 2).map((link) => (
+            {NAV_LINKS.slice(0, 3).map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
