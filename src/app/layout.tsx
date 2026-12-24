@@ -186,6 +186,9 @@ export default function RootLayout({
                       {link.label}
                     </Link>
                   ))}
+                  <Link href="/modeles" className="hover:text-white">
+                    Modèles gratuits
+                  </Link>
                   <Link href="/contact" className="hover:text-white">
                     Contact
                   </Link>
