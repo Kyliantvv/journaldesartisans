@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { LegalPage } from '@/components/LegalPage'
 import { CONTACT_EMAIL, LEGAL, SITE_NAME } from '@/lib/site'
 
@@ -18,7 +19,8 @@ export default function ConfidentialitePage() {
 
       <h2>Responsable du traitement</h2>
       <p>
-        {LEGAL.publisher}, éditeur du site. Contact : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+        {LEGAL.publisher}, éditeur du site (coordonnées dans les{' '}
+        <Link href="/mentions-legales">mentions légales</Link>). Contact : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
       </p>
 
       <h2>Mesure d&apos;audience</h2>
