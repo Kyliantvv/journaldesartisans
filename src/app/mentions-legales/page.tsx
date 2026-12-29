@@ -9,37 +9,25 @@ export const metadata: Metadata = {
   alternates: { canonical: '/mentions-legales' },
 }
 
-function Field({ value }: { value: string }) {
-  return value ? <>{value}</> : <em>en cours de mise à jour</em>
-}
-
 export default function MentionsLegalesPage() {
   return (
     <LegalPage title="Mentions légales" updated={LEGAL.lastUpdated}>
       <h2>Éditeur du site</h2>
       <p>
-        Le site <a href={SITE_URL}>{SITE_URL.replace('https://', '')}</a> ({SITE_NAME}) est édité par{' '}
-        <a href={LEGAL.publisherUrl}>{LEGAL.publisher}</a>.
+        Le site <a href={SITE_URL}>{SITE_URL.replace('https://', '')}</a> ({SITE_NAME}) est édité par {LEGAL.owner},
+        sous le nom commercial <a href={LEGAL.publisherUrl}>{LEGAL.publisher}</a>.
       </p>
       <ul>
-        <li>
-          Forme juridique et capital : <Field value={[LEGAL.legalForm, LEGAL.capital].filter(Boolean).join(', ')} />
-        </li>
-        <li>
-          SIRET : <Field value={LEGAL.siret} />
-        </li>
-        <li>
-          Adresse : <Field value={LEGAL.address} />
-        </li>
+        <li>Forme juridique : {LEGAL.legalForm}</li>
+        <li>SIRET : {LEGAL.siret}</li>
+        <li>Adresse : {LEGAL.address}</li>
         <li>
           Contact : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
         </li>
       </ul>
 
       <h2>Directeur de la publication</h2>
-      <p>
-        <Field value={LEGAL.publicationDirector} />
-      </p>
+      <p>{LEGAL.publicationDirector}</p>
 
       <h2>Hébergeur</h2>
       <p>

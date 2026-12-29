@@ -12,21 +12,21 @@ export const SITE_DESCRIPTION =
 export const CONTACT_EMAIL = 'contact@lejournaldesartisans.fr'
 
 /**
- * Legal notice data. Fields left empty are shown as « en cours de mise à jour »
- * on /mentions-legales until the publisher sends them.
+ * Legal notice data, same as https://legendweb.fr/mentions-legales.
+ * Update both sites together if the publisher's status or address changes.
  */
 export const LEGAL = {
   publisher: 'Legend Web',
   publisherUrl: 'https://legendweb.fr',
-  legalForm: '',
-  capital: '',
-  siret: '',
-  address: '',
-  publicationDirector: '',
+  owner: 'Kylian Guillermier',
+  legalForm: 'entrepreneur individuel (EI), micro-entreprise immatriculée au Registre national des entreprises (RNE)',
+  siret: '108 858 622 00013',
+  address: '80 avenue Charles de Gaulle, 92350 Le Plessis-Robinson, France',
+  publicationDirector: 'Kylian Guillermier',
   host: {
     name: 'Vercel Inc.',
     address: '440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis',
     url: 'https://vercel.com',
   },
-  lastUpdated: '2026-12-16',
+  lastUpdated: '2026-12-29',
 }
